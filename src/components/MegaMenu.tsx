@@ -40,6 +40,11 @@ export const MegaMenu: React.FC<MegaMenuProps> = ({ isOpen, onClose }) => {
               </Link>
             </li>
             <li>
+              <Link to="/catalog?category=Lavaplatos" onClick={onClose} className="hover:text-brand-black hover:font-medium transition-colors">
+                Lavaplatos de Cocina
+              </Link>
+            </li>
+            <li>
               <Link to="/catalog?category=Cuadros" onClick={onClose} className="hover:text-brand-black hover:font-medium transition-colors">
                 Cuadros & Arte Mural
               </Link>

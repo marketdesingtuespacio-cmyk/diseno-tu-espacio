@@ -175,14 +175,18 @@ const enrichProduct = (p: Product, localLookupMap?: Map<string, Product>): Produ
   };
 };
 
-const SESSION_PRODUCTS_CACHE_KEY = 'dte_products_session_cache_v6';
+const SESSION_PRODUCTS_CACHE_KEY = 'dte_products_session_cache_v7';
+const SESSION_CACHE_TTL_MS = 20 * 1000; // Revalidar automáticamente con Supabase cada 20s
 
-const loadSessionCache = (): Product[] | null => {
+const loadSessionCache = (): { items: Product[]; ts: number } | null => {
   try {
     const raw = sessionStorage.getItem(SESSION_PRODUCTS_CACHE_KEY);
     if (!raw) return null;
     const parsed = JSON.parse(raw);
-    return Array.isArray(parsed) && parsed.length > 0 ? parsed : null;
+    if (parsed && Array.isArray(parsed.items) && parsed.items.length > 0) {
+      return { items: parsed.items, ts: Number(parsed.ts) || 0 };
+    }
+    return null;
   } catch {
     return null;
   }
@@ -190,18 +194,21 @@ const loadSessionCache = (): Product[] | null => {
 
 const saveSessionCache = (items: Product[]) => {
   try {
-    sessionStorage.setItem(SESSION_PRODUCTS_CACHE_KEY, JSON.stringify(items));
+    sessionStorage.setItem(SESSION_PRODUCTS_CACHE_KEY, JSON.stringify({ items, ts: Date.now() }));
   } catch {
     // ignore storage quota errors in sessionStorage
   }
 };
 
-let memoryProductsCache: Product[] | null = loadSessionCache();
+const initialCache = loadSessionCache();
+let memoryProductsCache: Product[] | null = initialCache ? initialCache.items : null;
+let lastFetchedAtMs: number = initialCache ? initialCache.ts : 0;
 let productsFetchPromise: Promise<Product[]> | null = null;
 let isProductRealtimeSubscribed = false;
 
 export const clearProductCache = () => {
   memoryProductsCache = null;
+  lastFetchedAtMs = 0;
   productsFetchPromise = null;
   try {
     sessionStorage.removeItem(SESSION_PRODUCTS_CACHE_KEY);
@@ -308,9 +315,10 @@ export const productService = {
   },
 
   async getProducts(filters?: Partial<ProductFilterState>, includePrivate: boolean = false, forceRefresh: boolean = false): Promise<Product[]> {
-    // Respuesta instantánea (0ms) si la caché en memoria ya está hidratada
-    if (memoryProductsCache && memoryProductsCache.length > 0 && !forceRefresh) {
-      return applyProductFilters(memoryProductsCache, filters, includePrivate);
+    const isCacheFresh = memoryProductsCache && memoryProductsCache.length > 0 && (Date.now() - lastFetchedAtMs) < SESSION_CACHE_TTL_MS;
+    // Respuesta instantánea (0ms) si la caché en memoria está fresca (< 20s)
+    if (isCacheFresh && !forceRefresh) {
+      return applyProductFilters(memoryProductsCache!, filters, includePrivate);
     }
 
     if (productsFetchPromise && !forceRefresh) {
@@ -361,6 +369,7 @@ export const productService = {
       if (fetchedProducts.length === 0) {
         fetchedProducts = memoryProductsCache || [];
       } else {
+        lastFetchedAtMs = Date.now();
         saveSessionCache(fetchedProducts);
       }
 

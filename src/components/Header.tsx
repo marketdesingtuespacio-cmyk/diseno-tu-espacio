@@ -77,6 +77,7 @@ export const Header: React.FC = () => {
     { label: 'ESPEJOS', path: '/catalog?category=Espejos' },
     { label: 'PAPEL DE COLGADURA', path: '/catalog?category=Papel de Colgadura' },
     { label: 'LAVAMANOS', path: '/catalog?category=Lavamanos' },
+    { label: 'LAVAPLATOS', path: '/catalog?category=Lavaplatos' },
     { label: 'CUADROS', path: '/catalog?category=Cuadros' },
     { label: 'REVESTIMIENTOS', path: '/catalog?category=Revestimientos' },
     { label: 'OFERTAS', path: '/catalog?filter=ofertas', isSpecialOffer: true },

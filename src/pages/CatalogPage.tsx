@@ -7,7 +7,7 @@ import { ProductCard } from '../components/ProductCard';
 import { ProductCardSkeleton } from '../components/ProductCardSkeleton';
 import { useCurrency } from '../context/CurrencyContext';
 
-const DEFAULT_CATEGORIES = ['all', 'Espejos', 'Papel de Colgadura', 'Lavamanos', 'Cuadros', 'Revestimientos'];
+const DEFAULT_CATEGORIES = ['all', 'Espejos', 'Papel de Colgadura', 'Lavamanos', 'Lavaplatos', 'Cuadros', 'Revestimientos'];
 const STYLES = ['all', 'Minimalista', 'Contemporáneo', 'Bauhaus', 'Nórdico', 'Orgánico Moderno', 'Galería Contemporánea', 'Arquitectónico'];
 const DEFAULT_MAX_PRICE = 20000000; // $20.000.000 COP default max threshold
 

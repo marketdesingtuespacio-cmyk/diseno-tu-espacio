@@ -42,7 +42,7 @@ const CURATED_CATEGORIES: CategoryItem[] = [
     id: 'cat-lavaplatos',
     name: 'LAVAPLATOS',
     categoryFilter: 'Lavaplatos',
-    image: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=1000'
+    image: 'https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_10046-BLACK_1795882519699.jpeg'
   },
   {
     id: 'cat-cuadros',
@@ -111,7 +111,7 @@ export const CategoryCarousel: React.FC = () => {
     // Si aún están cargando los productos desde la red, mostrar provisionalmente solo las categorías con inventario comprobado
     if (products.length === 0) {
       return CURATED_CATEGORIES.filter(item => 
-        item.isNewCard || ['Espejos', 'Papel de Colgadura', 'Lavamanos', 'Cuadros', 'Revestimientos'].includes(item.categoryFilter || '')
+        item.isNewCard || ['Espejos', 'Papel de Colgadura', 'Lavamanos', 'Lavaplatos', 'Cuadros', 'Revestimientos'].includes(item.categoryFilter || '')
       );
     }
 
