@@ -36,6 +36,22 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>A691-CBKUG04-M</g:id>
+      <g:title>Lavamanos A691-CBKUG04-M</g:title>
+      <g:description>Pieza de autor Lavamanos A691CBKUG04M referencia SKU A691CBKUG04M. Acabados de lujo y garantía de 5 años.</g:description>
+      <g:link>https://disenotuespacio.com/product/prod-25-a691cbkug04m</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/studio_fcfbf8/A691-CBKUG04-M_studio_1796408793062.jpg</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A691CBKUG04M_2.jpg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A691CBKUG04M_3.jpg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>739321 COP</g:price>
+      <g:brand>Diseño Tu Espacio Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
+      <g:product_type>Lavamanos</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>MD681511</g:id>
       <g:title>Papel de colgadura MD681511</g:title>
       <g:description>Exclusivo papel de colgadura en PVC, con delicados relieves ornamentales y acabado en tonos plateados y grises perlados. Su diseño sofisticado aporta textura, elegancia y lujo a cualquier espacio</g:description>
@@ -49,22 +65,6 @@
       <g:brand>Diseño Tu Espacio Collection</g:brand>
       <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Wallpaper</g:google_product_category>
       <g:product_type>Papel de Colgadura</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>A691-CBKUG04-M</g:id>
-      <g:title>Lavamanos A691-CBKUG04-M</g:title>
-      <g:description>Pieza de autor Lavamanos A691CBKUG04M referencia SKU A691CBKUG04M. Acabados de lujo y garantía de 5 años.</g:description>
-      <g:link>https://disenotuespacio.com/product/prod-25-a691cbkug04m</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A691CBKUG04M_1.jpg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A691CBKUG04M_2.jpg</g:additional_image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A691CBKUG04M_3.jpg</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>739321 COP</g:price>
-      <g:brand>Diseño Tu Espacio Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
-      <g:product_type>Lavamanos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -243,11 +243,12 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>400B-BLACK</g:id>
-      <g:title>Lavamanos 400B-BLACK</g:title>
-      <g:description>Lavamanos 400B-BLACK (Ref. SKU: 400B-BLACK). Acabado Negro Mate. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavamanos-400b-black</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_400B-BLACK_1795872922976.jpeg</g:image_link>
+      <g:id>400B-ROSE</g:id>
+      <g:title>Lavamanos 400B-ROSE</g:title>
+      <g:description>Lavamanos 400B-ROSE (Ref. SKU: 400B-ROSE). Acabado Oro Rosa / Cobre. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavamanos-400b-rose</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/studio_fcfbf8/400B-ROSE_studio_1796408793062.jpg</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_400B-ROSE_1795881906203.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
       <g:price>890000 COP</g:price>
@@ -272,18 +273,18 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>400B-ROSE</g:id>
-      <g:title>Lavamanos 400B-ROSE</g:title>
-      <g:description>Lavamanos 400B-ROSE (Ref. SKU: 400B-ROSE). Acabado Oro Rosa / Cobre. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavamanos-400b-rose</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_400B-ROSE_1795873072975.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_400B-ROSE_1795881906203.jpeg</g:additional_image_link>
+      <g:id>KAS04 Travertine-Flexible-Stone-Panel-(Travertine)-3</g:id>
+      <g:title>Travertine Flexible Stone Panel（Travertine)-3 Travertine-Flexible-Stone-Panel-(Travertine)-3</g:title>
+      <g:description>Pieza de autor Travertine Flexible Stone Panel（Travertine)-3 Travertine-Flexible-Stone-Panel-(Travertine)-3 referencia SKU Travertine-Flexible-Stone-Panel-(Travertine)-3. Acabados de lujo y garantía de 73 años.</g:description>
+      <g:link>https://disenotuespacio.com/product/prod-97-travertineflexiblestonepaneltravertine3</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Travertine_Flexible_Stone_Panel_Travertine_-3_Travertine-Flexible-Stone-Panel-_Travertine_-3_1791490045956.jpeg</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Travertine_Flexible_Stone_Panel_Travertine_-3_Travertine-Flexible-Stone-Panel-_Travertine_-3_1791489832647.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>890000 COP</g:price>
-      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
-      <g:product_type>Lavamanos</g:product_type>
+      <g:price>290100 COP</g:price>
+      <g:brand>Diseño Tu Espacio Collection</g:brand>
+      <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Wallpaper</g:google_product_category>
+      <g:product_type>Revestimientos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -303,11 +304,25 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>400B-GOLD</g:id>
+      <g:title>Lavamanos 400B-GOLD</g:title>
+      <g:description>Lavamanos 400B-GOLD (Ref. SKU: 400B-GOLD). Acabado Dorado Cepillado. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavamanos-400b-gold</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/studio_fcfbf8/400B-GOLD_studio_1796408793062.jpg</g:image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>890000 COP</g:price>
+      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
+      <g:product_type>Lavamanos</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>400A-BLACK</g:id>
       <g:title>Lavamanos 400A-BLACK</g:title>
       <g:description>Lavamanos 400A-BLACK (Ref. SKU: 400A-BLACK). Acabado Negro Mate. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.</g:description>
       <g:link>https://disenotuespacio.com/product/lavamanos-400a-black</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_400A-BLACK_1795873529723.jpeg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/studio_fcfbf8/400A-BLACK_studio_1796408746045.jpg</g:image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_400A-BLACK_1795881947962.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
@@ -318,26 +333,11 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>KAS04 Travertine-Flexible-Stone-Panel-(Travertine)-3</g:id>
-      <g:title>Travertine Flexible Stone Panel（Travertine)-3 Travertine-Flexible-Stone-Panel-(Travertine)-3</g:title>
-      <g:description>Pieza de autor Travertine Flexible Stone Panel（Travertine)-3 Travertine-Flexible-Stone-Panel-(Travertine)-3 referencia SKU Travertine-Flexible-Stone-Panel-(Travertine)-3. Acabados de lujo y garantía de 73 años.</g:description>
-      <g:link>https://disenotuespacio.com/product/prod-97-travertineflexiblestonepaneltravertine3</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Travertine_Flexible_Stone_Panel_Travertine_-3_Travertine-Flexible-Stone-Panel-_Travertine_-3_1791490045956.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Travertine_Flexible_Stone_Panel_Travertine_-3_Travertine-Flexible-Stone-Panel-_Travertine_-3_1791489832647.jpeg</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>290100 COP</g:price>
-      <g:brand>Diseño Tu Espacio Collection</g:brand>
-      <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Wallpaper</g:google_product_category>
-      <g:product_type>Revestimientos</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>400B-GOLD</g:id>
-      <g:title>Lavamanos 400B-GOLD</g:title>
-      <g:description>Lavamanos 400B-GOLD (Ref. SKU: 400B-GOLD). Acabado Dorado Cepillado. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavamanos-400b-gold</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_400B-GOLD_1795872879240.jpeg</g:image_link>
+      <g:id>400B-BLACK</g:id>
+      <g:title>Lavamanos 400B-BLACK</g:title>
+      <g:description>Lavamanos 400B-BLACK (Ref. SKU: 400B-BLACK). Acabado Negro Mate. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavamanos-400b-black</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/studio_fcfbf8/400B-BLACK_studio_1796408793062.jpg</g:image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
       <g:price>890000 COP</g:price>
@@ -392,6 +392,21 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>010-60--03</g:id>
+      <g:title>Lavamanos en Piedra 010-60--03</g:title>
+      <g:description>Lavamanos en Piedra 010-60--03 (Ref. SKU: 010-60--03). Acabado Piedra Natural Antracita. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavamanos-010-60--03</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_010-60--03_1796051408659.jpeg</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_010-60--03_1796051409116.jpeg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>890000 COP</g:price>
+      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
+      <g:product_type>Lavamanos</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>MD680510-B</g:id>
       <g:title>Papel de colgadura MD680510-B</g:title>
       <g:description>Exclusivo papel de colgadura en PVC, con delicados relieves ornamentales y acabado en tonos plateados y grises perlados. Su diseño sofisticado aporta textura, elegancia y lujo a cualquier espacio</g:description>
@@ -439,18 +454,18 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>010-60--03</g:id>
-      <g:title>Lavamanos en Piedra 010-60--03</g:title>
-      <g:description>Lavamanos en Piedra 010-60--03 (Ref. SKU: 010-60--03). Acabado Piedra Natural Antracita. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavamanos-010-60--03</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_010-60--03_1796051408659.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_010-60--03_1796051409116.jpeg</g:additional_image_link>
+      <g:id>10046-BLACK</g:id>
+      <g:title>Lavaplatos 10046-BLACK</g:title>
+      <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 10046-BLACK (Ref. SKU: 10046-BLACK). Acabado Negro Mate, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavaplatos-10046-black</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_10046-BLACK_1795882519699.jpeg</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_10046-BLACK_1795882583114.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>890000 COP</g:price>
-      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
-      <g:product_type>Lavamanos</g:product_type>
+      <g:price>1011500 COP</g:price>
+      <g:brand>Diseño Tu Espacio Kitchen Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Kitchen &amp; Utility Sinks</g:google_product_category>
+      <g:product_type>Lavaplatos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -497,21 +512,6 @@
       <g:brand>Diseño Tu Espacio Collection</g:brand>
       <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Wallpaper</g:google_product_category>
       <g:product_type>Revestimientos</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>10046-BLACK</g:id>
-      <g:title>Lavaplatos 10046-BLACK</g:title>
-      <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 10046-BLACK (Ref. SKU: 10046-BLACK). Acabado Negro Mate, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavaplatos-10046-black</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_10046-BLACK_1795882519699.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_10046-BLACK_1795882583114.jpeg</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>1011500 COP</g:price>
-      <g:brand>Diseño Tu Espacio Kitchen Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Kitchen &amp; Utility Sinks</g:google_product_category>
-      <g:product_type>Lavaplatos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -865,7 +865,7 @@
       <g:title>Lavamanos 400C-GOLD</g:title>
       <g:description>Lavamanos 400C-GOLD (Ref. SKU: 400C-GOLD). Acabado Dorado Cepillado. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.</g:description>
       <g:link>https://disenotuespacio.com/product/lavamanos-400c-gold</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_400C-GOLD_1795874056275.jpeg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/studio_fcfbf8/400C-GOLD_studio_1796408793062.jpg</g:image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
       <g:price>890000 COP</g:price>
@@ -981,21 +981,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>7546E-BLACK</g:id>
-      <g:title>Lavaplatos 7546E-BLACK</g:title>
-      <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 7546E-BLACK (Ref. SKU: 7546E-BLACK). Acabado Negro Mate, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavaplatos-7546e-black</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_7546E-BLACK_1795814177089.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_7546E-BLACK_1795814178381.jpeg</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>975800 COP</g:price>
-      <g:brand>Diseño Tu Espacio Kitchen Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Kitchen &amp; Utility Sinks</g:google_product_category>
-      <g:product_type>Lavaplatos</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>6846C-GOLD</g:id>
       <g:title>Lavaplatos 6846C-GOLD</g:title>
       <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 6846C-GOLD (Ref. SKU: 6846C-GOLD). Acabado Dorado Cepillado, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
@@ -1011,15 +996,15 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>7546C-GOLD</g:id>
-      <g:title>Lavaplatos 7546C-GOLD</g:title>
-      <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 7546C-GOLD (Ref. SKU: 7546C-GOLD). Acabado Dorado Cepillado, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavaplatos-7546c-gold</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_7546C-GOLD_1795873498139.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_7546C-GOLD_1795873498626.jpeg</g:additional_image_link>
+      <g:id>7546E-BLACK</g:id>
+      <g:title>Lavaplatos 7546E-BLACK</g:title>
+      <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 7546E-BLACK (Ref. SKU: 7546E-BLACK). Acabado Negro Mate, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavaplatos-7546e-black</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_7546E-BLACK_1795814177089.jpeg</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_7546E-BLACK_1795814178381.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>773500 COP</g:price>
+      <g:price>975800 COP</g:price>
       <g:brand>Diseño Tu Espacio Kitchen Collection</g:brand>
       <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Kitchen &amp; Utility Sinks</g:google_product_category>
       <g:product_type>Lavaplatos</g:product_type>
@@ -1050,6 +1035,21 @@
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
       <g:price>618800 COP</g:price>
+      <g:brand>Diseño Tu Espacio Kitchen Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Kitchen &amp; Utility Sinks</g:google_product_category>
+      <g:product_type>Lavaplatos</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>7546C-GOLD</g:id>
+      <g:title>Lavaplatos 7546C-GOLD</g:title>
+      <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 7546C-GOLD (Ref. SKU: 7546C-GOLD). Acabado Dorado Cepillado, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavaplatos-7546c-gold</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_7546C-GOLD_1795873498139.jpeg</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_7546C-GOLD_1795873498626.jpeg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>773500 COP</g:price>
       <g:brand>Diseño Tu Espacio Kitchen Collection</g:brand>
       <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Kitchen &amp; Utility Sinks</g:google_product_category>
       <g:product_type>Lavaplatos</g:product_type>
@@ -1147,18 +1147,18 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>6045C-GRAY</g:id>
-      <g:title>Lavaplatos 6045C-GRAY</g:title>
-      <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 6045C-GRAY (Ref. SKU: 6045C-GRAY). Acabado Gris Grafito / Titanio, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavaplatos-6045c-gray</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_6045C-GRAY_1795874196730.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_6045C-GRAY_1795874197372.jpeg</g:additional_image_link>
+      <g:id>011-80-03</g:id>
+      <g:title>Lavamanos en Piedra 011-80-03</g:title>
+      <g:description>Lavamanos en Piedra 011-80-03 (Ref. SKU: 011-80-03). Acabado Piedra Natural Gris. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavamanos-011-80-03</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_011-80-03_1796051284915.jpeg</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_011-80-03_1796051285517.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>595000 COP</g:price>
-      <g:brand>Diseño Tu Espacio Kitchen Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Kitchen &amp; Utility Sinks</g:google_product_category>
-      <g:product_type>Lavaplatos</g:product_type>
+      <g:price>890000 COP</g:price>
+      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
+      <g:product_type>Lavamanos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -1166,7 +1166,8 @@
       <g:title>Lavaplatos 8550A-BLACK</g:title>
       <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 8550A-BLACK (Ref. SKU: 8550A-BLACK). Acabado Negro Mate, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
       <g:link>https://disenotuespacio.com/product/lavaplatos-8550a-black</g:link>
-      <g:image_link>https://disenotuespacio.com/images/cat_mesa_1787548081162.jpg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_8550A-BLACK_1796403040147.jpeg</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_8550A-BLACK_1796403041243.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
       <g:price>892500 COP</g:price>
@@ -1191,33 +1192,18 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>5045A-BLACK</g:id>
-      <g:title>Lavaplatos 5045A-BLACK</g:title>
-      <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 5045A-BLACK (Ref. SKU: 5045A-BLACK). Acabado Negro Mate, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavaplatos-5045a-black</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_5045A-BLACK_1795874544717.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_5045A-BLACK_1795874545332.jpeg</g:additional_image_link>
+      <g:id>6045C-GRAY</g:id>
+      <g:title>Lavaplatos 6045C-GRAY</g:title>
+      <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 6045C-GRAY (Ref. SKU: 6045C-GRAY). Acabado Gris Grafito / Titanio, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavaplatos-6045c-gray</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_6045C-GRAY_1795874196730.jpeg</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_6045C-GRAY_1795874197372.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
       <g:price>595000 COP</g:price>
       <g:brand>Diseño Tu Espacio Kitchen Collection</g:brand>
       <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Kitchen &amp; Utility Sinks</g:google_product_category>
       <g:product_type>Lavaplatos</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>011-80-03</g:id>
-      <g:title>Lavamanos en Piedra 011-80-03</g:title>
-      <g:description>Lavamanos en Piedra 011-80-03 (Ref. SKU: 011-80-03). Acabado Piedra Natural Gris. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavamanos-011-80-03</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_011-80-03_1796051284915.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_011-80-03_1796051285517.jpeg</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>890000 COP</g:price>
-      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
-      <g:product_type>Lavamanos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -1237,18 +1223,18 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>011-80-01</g:id>
-      <g:title>Lavamanos en Piedra 011-80-01</g:title>
-      <g:description>Lavamanos en Piedra 011-80-01 (Ref. SKU: 011-80-01). Acabado Piedra Natural Mármol Blanco. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavamanos-011-80-01</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_011-80-01_1796060394082.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_011-80-01_1796060394519.jpeg</g:additional_image_link>
+      <g:id>5045A-BLACK</g:id>
+      <g:title>Lavaplatos 5045A-BLACK</g:title>
+      <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 5045A-BLACK (Ref. SKU: 5045A-BLACK). Acabado Negro Mate, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavaplatos-5045a-black</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_5045A-BLACK_1795874544717.jpeg</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_5045A-BLACK_1795874545332.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>890000 COP</g:price>
-      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
-      <g:product_type>Lavamanos</g:product_type>
+      <g:price>595000 COP</g:price>
+      <g:brand>Diseño Tu Espacio Kitchen Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Kitchen &amp; Utility Sinks</g:google_product_category>
+      <g:product_type>Lavaplatos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -1283,6 +1269,21 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>6045B-GOLD</g:id>
+      <g:title>Lavaplatos 6045B-GOLD</g:title>
+      <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 6045B-GOLD (Ref. SKU: 6045B-GOLD). Acabado Dorado Cepillado, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavaplatos-6045b-gold</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_6045B-GOLD_1795874243352.jpeg</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_6045B-GOLD_1795874244153.jpeg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>595000 COP</g:price>
+      <g:brand>Diseño Tu Espacio Kitchen Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Kitchen &amp; Utility Sinks</g:google_product_category>
+      <g:product_type>Lavaplatos</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>HP-120X90-0948</g:id>
       <g:title>Cuadros HP120X900948</g:title>
       <g:description>Pieza de autor Espejos y cuadros HP120X900948 referencia SKU HP120X900948. Acabados de lujo y garantía de 39 años.</g:description>
@@ -1298,18 +1299,18 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>6045B-GOLD</g:id>
-      <g:title>Lavaplatos 6045B-GOLD</g:title>
-      <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 6045B-GOLD (Ref. SKU: 6045B-GOLD). Acabado Dorado Cepillado, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavaplatos-6045b-gold</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_6045B-GOLD_1795874243352.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_6045B-GOLD_1795874244153.jpeg</g:additional_image_link>
+      <g:id>011-80-01</g:id>
+      <g:title>Lavamanos en Piedra 011-80-01</g:title>
+      <g:description>Lavamanos en Piedra 011-80-01 (Ref. SKU: 011-80-01). Acabado Piedra Natural Mármol Blanco. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavamanos-011-80-01</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_011-80-01_1796060394082.jpeg</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_011-80-01_1796060394519.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>595000 COP</g:price>
-      <g:brand>Diseño Tu Espacio Kitchen Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Kitchen &amp; Utility Sinks</g:google_product_category>
-      <g:product_type>Lavaplatos</g:product_type>
+      <g:price>890000 COP</g:price>
+      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
+      <g:product_type>Lavamanos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -1588,6 +1589,21 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>M11-60</g:id>
+      <g:title>Lavamanos en Piedra M11-60</g:title>
+      <g:description>Lavamanos en Piedra M11-60 (Ref. SKU: M11-60). Acabado Mármol Escultural. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavamanos-m11-60</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_M11-60_1796054502054.jpeg</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_M11-60_1796054503120.jpeg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>890000 COP</g:price>
+      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
+      <g:product_type>Lavamanos</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>A707-CUG20-M</g:id>
       <g:title>Lavamanos A707-CUG20-M</g:title>
       <g:description>Pieza de autor Lavamanos A707CUG20M referencia SKU A707CUG20M. Acabados de lujo y garantía de 6 años.</g:description>
@@ -1599,21 +1615,6 @@
       <g:availability>in_stock</g:availability>
       <g:price>628937 COP</g:price>
       <g:brand>Diseño Tu Espacio Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
-      <g:product_type>Lavamanos</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>M11-60</g:id>
-      <g:title>Lavamanos en Piedra M11-60</g:title>
-      <g:description>Lavamanos en Piedra M11-60 (Ref. SKU: M11-60). Acabado Mármol Escultural. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavamanos-m11-60</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_M11-60_1796054502054.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_M11-60_1796054503120.jpeg</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>890000 COP</g:price>
-      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
       <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
       <g:product_type>Lavamanos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
@@ -1758,6 +1759,21 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>M06-80</g:id>
+      <g:title>Lavamanos en Piedra M06-80</g:title>
+      <g:description>Lavamanos en Piedra M06-80 (Ref. SKU: M06-80). Acabado Mármol Natural Pulido. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavamanos-m06-80</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_M06-80_1796060721047.jpeg</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_M06-80_1796060721844.jpeg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>890000 COP</g:price>
+      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
+      <g:product_type>Lavamanos</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>AH60120040</g:id>
       <g:title>Espejos AH60120040</g:title>
       <g:description>Pieza de autor Espejos y cuadros AH60120040 referencia SKU AH60120040. Acabados de lujo y garantía de 60 años.</g:description>
@@ -1804,21 +1820,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>M06-80</g:id>
-      <g:title>Lavamanos en Piedra M06-80</g:title>
-      <g:description>Lavamanos en Piedra M06-80 (Ref. SKU: M06-80). Acabado Mármol Natural Pulido. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavamanos-m06-80</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_M06-80_1796060721047.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_M06-80_1796060721844.jpeg</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>890000 COP</g:price>
-      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
-      <g:product_type>Lavamanos</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>MD680209</g:id>
       <g:title>Papel de colgadura MD680209</g:title>
       <g:description>Exclusivo papel de colgadura en PVC, con delicados relieves ornamentales y acabado en tonos plateados y grises perlados. Su diseño sofisticado aporta textura, elegancia y lujo a cualquier espacio</g:description>
@@ -1850,21 +1851,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>026-80-08+90</g:id>
-      <g:title>Lavamanos en Piedra 026-80-08+90</g:title>
-      <g:description>Lavamanos en Piedra 026-80-08+90 (Ref. SKU: 026-80-08+90). Acabado Piedra Texturizada. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavamanos-026-80-08-90</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_026-80-08_90_1796058204378.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_026-80-08_90_1796058254916.jpeg</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>890000 COP</g:price>
-      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
-      <g:product_type>Lavamanos</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>MD680301</g:id>
       <g:title>Papel de colgadura MD680301</g:title>
       <g:description>Exclusivo papel de colgadura en PVC, con delicados relieves ornamentales y acabado en tonos plateados y grises perlados. Su diseño sofisticado aporta textura, elegancia y lujo a cualquier espacio</g:description>
@@ -1878,6 +1864,21 @@
       <g:brand>Diseño Tu Espacio Collection</g:brand>
       <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Wallpaper</g:google_product_category>
       <g:product_type>Papel de Colgadura</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>026-80-08+90</g:id>
+      <g:title>Lavamanos en Piedra 026-80-08+90</g:title>
+      <g:description>Lavamanos en Piedra 026-80-08+90 (Ref. SKU: 026-80-08+90). Acabado Piedra Texturizada. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavamanos-026-80-08-90</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_026-80-08_90_1796058204378.jpeg</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_026-80-08_90_1796058254916.jpeg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>890000 COP</g:price>
+      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
+      <g:product_type>Lavamanos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -1927,21 +1928,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>064-60-102</g:id>
-      <g:title>Lavamanos en Piedra 064-60-102</g:title>
-      <g:description>Lavamanos en Piedra 064-60-102 (Ref. SKU: 064-60-102). Acabado Piedra Grafito Esculpida. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavamanos-064-60-102</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_064-60-102_1796058398742.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_064-60-102_1796058537456.jpeg</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>890000 COP</g:price>
-      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
-      <g:product_type>Lavamanos</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>AHR80001</g:id>
       <g:title>Espejos AHR80001</g:title>
       <g:description>Pieza de autor Espejos y cuadros AHR80001 referencia SKU AHR80001. Acabados de lujo y garantía de 68 años.</g:description>
@@ -1970,6 +1956,21 @@
       <g:brand>Diseño Tu Espacio Collection</g:brand>
       <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Wallpaper</g:google_product_category>
       <g:product_type>Papel de Colgadura</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>064-60-102</g:id>
+      <g:title>Lavamanos en Piedra 064-60-102</g:title>
+      <g:description>Lavamanos en Piedra 064-60-102 (Ref. SKU: 064-60-102). Acabado Piedra Grafito Esculpida. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavamanos-064-60-102</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_064-60-102_1796058398742.jpeg</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_064-60-102_1796058537456.jpeg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>890000 COP</g:price>
+      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
+      <g:product_type>Lavamanos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -2084,7 +2085,7 @@
       <g:title>Lavamanos en Piedra 005-60-45</g:title>
       <g:description>Lavamanos en Piedra 005-60-45 (Ref. SKU: 005-60-45). Acabado Piedra Río Texturizada. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
       <g:link>https://disenotuespacio.com/product/lavamanos-005-60-45</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_005-60-45_1796058755001.jpeg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/studio_fcfbf8/005-60-45_studio_1796408793062.jpg</g:image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_005-60-45_1796058755919.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
@@ -2187,6 +2188,21 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>006-60-01</g:id>
+      <g:title>Lavamanos en Piedra 006-60-01</g:title>
+      <g:description>Lavamanos en Piedra 006-60-01 (Ref. SKU: 006-60-01). Acabado Piedra Caliza Blanca. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavamanos-006-60-01</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_006-60-01_1796058615089.jpeg</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_006-60-01_1796058615518.jpeg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>890000 COP</g:price>
+      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
+      <g:product_type>Lavamanos</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>HP-120X90-0964</g:id>
       <g:title>Cuadros HP120X900964</g:title>
       <g:description>Pieza de autor Espejos y cuadros HP120X900964 referencia SKU HP120X900964. Acabados de lujo y garantía de 41 años.</g:description>
@@ -2267,22 +2283,7 @@
       <g:title>Lavamanos 400A-ROSE</g:title>
       <g:description>Lavamanos 400A-ROSE (Ref. SKU: 400A-ROSE). Acabado Oro Rosa / Cobre. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.</g:description>
       <g:link>https://disenotuespacio.com/product/lavamanos-400a-rose</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_400A-ROSE_1795873421104.jpeg</g:image_link>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>890000 COP</g:price>
-      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
-      <g:product_type>Lavamanos</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>006-60-01</g:id>
-      <g:title>Lavamanos en Piedra 006-60-01</g:title>
-      <g:description>Lavamanos en Piedra 006-60-01 (Ref. SKU: 006-60-01). Acabado Piedra Caliza Blanca. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavamanos-006-60-01</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_006-60-01_1796058615089.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_006-60-01_1796058615518.jpeg</g:additional_image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/studio_fcfbf8/400A-ROSE_studio_1796408746045.jpg</g:image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
       <g:price>890000 COP</g:price>
@@ -2322,12 +2323,12 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>041-60-83</g:id>
-      <g:title>Lavamanos en Piedra 041-60-83</g:title>
-      <g:description>Lavamanos en Piedra 041-60-83 (Ref. SKU: 041-60-83). Acabado Piedra Natural Crema. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavamanos-041-60-83</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_041-60-83_1796058292386.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_041-60-83_1796058292935.jpeg</g:additional_image_link>
+      <g:id>400A-GOLD</g:id>
+      <g:title>Lavamanos 400A-GOLD</g:title>
+      <g:description>Lavamanos 400A-GOLD (Ref. SKU: 400A-GOLD). Acabado Dorado Cepillado. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavamanos-400a-gold</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/studio_fcfbf8/400A-GOLD_studio_1796408746045.jpg</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_400A-GOLD_1795881815152.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
       <g:price>890000 COP</g:price>
@@ -2382,12 +2383,12 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>400A-GOLD</g:id>
-      <g:title>Lavamanos 400A-GOLD</g:title>
-      <g:description>Lavamanos 400A-GOLD (Ref. SKU: 400A-GOLD). Acabado Dorado Cepillado. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavamanos-400a-gold</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_400A-GOLD_1795873470184.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_400A-GOLD_1795881815152.jpeg</g:additional_image_link>
+      <g:id>041-60-83</g:id>
+      <g:title>Lavamanos en Piedra 041-60-83</g:title>
+      <g:description>Lavamanos en Piedra 041-60-83 (Ref. SKU: 041-60-83). Acabado Piedra Natural Crema. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavamanos-041-60-83</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_041-60-83_1796058292386.jpeg</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_041-60-83_1796058292935.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
       <g:price>890000 COP</g:price>

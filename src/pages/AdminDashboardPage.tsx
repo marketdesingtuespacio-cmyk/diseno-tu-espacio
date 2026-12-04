@@ -1959,7 +1959,7 @@ export const AdminDashboardPage: React.FC = () => {
                 <Calendar className="w-4 h-4" />
               </button>
               <a 
-                href="https://wa.me/573000000000" 
+                href="https://wa.me/573000044784" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="w-9 h-9 rounded-full bg-white/80 hover:bg-white border border-white flex items-center justify-center text-neutral-800 shadow-2xs cursor-pointer transition-all active:scale-95"
