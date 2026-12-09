@@ -48,7 +48,7 @@ export const ProductQRModal: React.FC<ProductQRModalProps> = ({
           const shortIdentifier = (item.sku && item.sku.trim().length > 0) ? item.sku.trim() : (item.slug || item.id);
           const productUrl = `${origin}/p/${encodeURIComponent(shortIdentifier)}`;
           const dataUrl = await QRCode.toDataURL(productUrl, {
-            width: 360,
+            width: 800,
             margin: 1, // Margen compacto para maximizar los cuadros
             errorCorrectionLevel: 'L', // Nivel L (Low ~7%): Pocos cuadros, bloques grandes, ideal para escanear de lejos con cualquier cámara
             color: {
@@ -84,8 +84,169 @@ export const ProductQRModal: React.FC<ProductQRModalProps> = ({
     }).format(val);
   };
 
+  const escapeHtml = (str: string) =>
+    str
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+
   const handlePrint = () => {
-    window.print();
+    const printableItems = itemsToRender.filter((item) => Boolean(qrMap[item.id]));
+    if (printableItems.length === 0) return;
+
+    const sheetsHtml = printableItems
+      .map((item) => {
+        const refLabel = escapeHtml((item.sku && item.sku.trim().length > 0 ? item.sku.trim() : item.id).toUpperCase());
+        const qrSrc = qrMap[item.id];
+        return `
+          <div class="qr-sheet">
+            <div class="qr-box">
+              <img class="qr-img" src="${qrSrc}" alt="QR ${refLabel}" />
+            </div>
+            <div class="qr-divider"></div>
+            <div class="qr-ref">REF: ${refLabel}</div>
+            <div class="qr-brand">DISEÑO TU ESPACIO</div>
+          </div>
+        `;
+      })
+      .join('');
+
+    const printHtml = `<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Etiqueta QR - Diseño Tu Espacio</title>
+  <style>
+    @page {
+      margin: 8mm;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    html, body {
+      width: 100%;
+      background: #ffffff;
+      color: #000000;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .qr-sheet {
+      width: 100%;
+      height: calc(100vh - 2mm);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 4mm;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+    .qr-sheet:not(:last-child) {
+      page-break-after: always;
+      break-after: page;
+    }
+    .qr-box {
+      width: min(86vw, 72vh, 165mm);
+      aspect-ratio: 1 / 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .qr-img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: contain;
+      image-rendering: pixelated;
+      image-rendering: crisp-edges;
+    }
+    .qr-divider {
+      width: min(76vw, 140mm);
+      height: 1.5pt;
+      background: #000000;
+      margin: 6mm 0 5mm 0;
+    }
+    .qr-ref {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: clamp(20pt, 5vw, 34pt);
+      font-weight: 900;
+      letter-spacing: 0.04em;
+      color: #000000;
+      line-height: 1.15;
+      word-break: break-word;
+    }
+    .qr-brand {
+      margin-top: 3mm;
+      font-size: clamp(13pt, 3.2vw, 22pt);
+      font-weight: 800;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: #111111;
+      line-height: 1.2;
+    }
+  </style>
+</head>
+<body>
+  ${sheetsHtml}
+</body>
+</html>`;
+
+    // Imprimir en un iframe aislado para que salga EXACTAMENTE 1 página por QR (sin las 43 páginas del dashboard)
+    const iframe = document.createElement('iframe');
+    iframe.style.position = 'fixed';
+    iframe.style.right = '0';
+    iframe.style.bottom = '0';
+    iframe.style.width = '0';
+    iframe.style.height = '0';
+    iframe.style.border = '0';
+    iframe.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(iframe);
+
+    const iframeDoc = iframe.contentWindow?.document;
+    if (!iframeDoc || !iframe.contentWindow) {
+      document.body.removeChild(iframe);
+      return;
+    }
+
+    iframeDoc.open();
+    iframeDoc.write(printHtml);
+    iframeDoc.close();
+
+    const triggerPrint = () => {
+      try {
+        iframe.contentWindow?.focus();
+        iframe.contentWindow?.print();
+      } finally {
+        setTimeout(() => {
+          if (iframe.parentNode) {
+            iframe.parentNode.removeChild(iframe);
+          }
+        }, 1500);
+      }
+    };
+
+    const imgs = Array.from(iframeDoc.images);
+    if (imgs.every((img) => img.complete)) {
+      setTimeout(triggerPrint, 80);
+    } else {
+      let loaded = 0;
+      const onDone = () => {
+        loaded += 1;
+        if (loaded >= imgs.length) {
+          setTimeout(triggerPrint, 80);
+        }
+      };
+      imgs.forEach((img) => {
+        img.onload = onDone;
+        img.onerror = onDone;
+      });
+    }
   };
 
   const handleDownloadQR = (prod: Product) => {
@@ -168,33 +329,6 @@ export const ProductQRModal: React.FC<ProductQRModalProps> = ({
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-black/75 backdrop-blur-sm animate-fade-in">
-      {/* PRINT-ONLY STYLES: Optimizado para etiquetas adhesivas físicas (10cm x 6cm o térmicas) */}
-      <style>{`
-        @media print {
-          body * {
-            visibility: hidden;
-          }
-          #print-area-qr-labels, #print-area-qr-labels * {
-            visibility: visible;
-          }
-          #print-area-qr-labels {
-            position: absolute;
-            left: 0;
-            top: 0;
-            width: 100%;
-            margin: 0;
-            padding: 0;
-            background: white;
-          }
-          .print-label-item {
-            page-break-inside: avoid;
-            break-inside: avoid;
-            margin-bottom: 12mm;
-            border: 1.5px solid #000 !important;
-          }
-        }
-      `}</style>
-
       <div className="relative w-full max-w-4xl max-h-[92vh] flex flex-col bg-white rounded-2xl shadow-2xl border border-neutral-200 overflow-hidden font-sans">
         
         {/* Modal Header */}
@@ -390,7 +524,7 @@ export const ProductQRModal: React.FC<ProductQRModalProps> = ({
                 Instrucciones para Ruteo y Rotulado Físico:
               </strong>
               <p className="text-amber-900 leading-relaxed font-light">
-                Al imprimir, cada etiqueta física incluye el <strong>código QR de alta definición</strong>, el <strong>SKU</strong>, nombre y cantidades asignadas a Bodega y Tienda. Al escanear el QR con cualquier teléfono móvil o lector de inventario, se abrirá al instante la ficha pública del producto en la web para consultar stock y despachar pedidos.
+                Al hacer clic en <strong>Imprimir</strong>, se genera una hoja limpia exclusiva con el <strong>código QR en tamaño grande</strong>, el <strong>número de referencia (SKU)</strong> y el nombre <strong>DISEÑO TU ESPACIO</strong> debajo, en 1 sola página por producto lista para impresora normal o térmica.
               </p>
             </div>
           </div>

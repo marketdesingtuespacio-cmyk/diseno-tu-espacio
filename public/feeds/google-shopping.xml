@@ -5,21 +5,6 @@
     <link>https://disenotuespacio.com</link>
     <description>Catálogo de Mobiliario, Espejos de Autor, Cuadros, Lavamanos y Diseño de Interiores</description>
     <item>
-      <g:id>AH60160022GD</g:id>
-      <g:title>Espejos AH60160022GD</g:title>
-      <g:description>Pieza de autor Espejos y cuadros AH60160022GD referencia SKU AH60160022GD. Acabados de lujo y garantía de 72 años.</g:description>
-      <g:link>https://disenotuespacio.com/product/prod-93-ah60160022gd</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_AH60160022GD_1792100952999.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_AH60160022GD_1792100953864.jpeg</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>935821 COP</g:price>
-      <g:brand>Diseño Tu Espacio Collection</g:brand>
-      <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Mirrors</g:google_product_category>
-      <g:product_type>Espejos</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>MD681014</g:id>
       <g:title>Papel de colgadura MD681014</g:title>
       <g:description>Exclusivo papel de colgadura en PVC, con delicados relieves ornamentales y acabado en tonos plateados y grises perlados. Su diseño sofisticado aporta textura, elegancia y lujo a cualquier espacio</g:description>
@@ -65,6 +50,21 @@
       <g:brand>Diseño Tu Espacio Collection</g:brand>
       <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Wallpaper</g:google_product_category>
       <g:product_type>Papel de Colgadura</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>AH60160022GD</g:id>
+      <g:title>Espejos AH60160022GD</g:title>
+      <g:description>Pieza de autor Espejos y cuadros AH60160022GD referencia SKU AH60160022GD. Acabados de lujo y garantía de 72 años.</g:description>
+      <g:link>https://disenotuespacio.com/product/prod-93-ah60160022gd</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796789708_espejos_ah60160022gd_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_AH60160022GD_1792100953864.jpeg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>935821 COP</g:price>
+      <g:brand>Diseño Tu Espacio Collection</g:brand>
+      <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Mirrors</g:google_product_category>
+      <g:product_type>Espejos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -124,26 +124,13 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>GY-78X78-1606</g:id>
-      <g:title>Cuadros GY78X781606</g:title>
-      <g:description>Pieza de autor Espejos y cuadros GY78X781606 referencia SKU GY78X781606. Acabados de lujo y garantía de 50 años.</g:description>
-      <g:link>https://disenotuespacio.com/product/prod-71-gy78x781606</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_GY78X781606_1.jpg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_GY78X781606_2.jpg</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>495175 COP</g:price>
-      <g:brand>Diseño Tu Espacio Collection</g:brand>
-      <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Artwork &gt; Posters, Prints, &amp; Visual Artwork</g:google_product_category>
-      <g:product_type>Cuadros</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>A787-P45M</g:id>
       <g:title>Lavamanos A787-P45M</g:title>
       <g:description>Pieza de autor Lavamanos A787P45M referencia SKU A787P45M. Acabados de lujo y garantía de 9 años.</g:description>
       <g:link>https://disenotuespacio.com/product/prod-29-a787p45m</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A787P45M_1.jpg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796792822_lavamanos_a787-p45m_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796792756_lavamanos_a787-p45m_studio.webp</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A787P45M_1.jpg</g:additional_image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A787P45M_2.jpg</g:additional_image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A787P45M_3.jpg</g:additional_image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A787P45M_4.jpg</g:additional_image_link>
@@ -184,12 +171,13 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>090-60-72</g:id>
-      <g:title>Lavamanos en Piedra 090-60-72</g:title>
-      <g:description>Lavamanos en Piedra 090-60-72 (Ref. SKU: 090-60-72). Acabado Piedra Natural Ébano. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavamanos-090-60-72</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_090-60-72_1796054616201.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_090-60-72_1796054617096.jpeg</g:additional_image_link>
+      <g:id>4080A-BLACK</g:id>
+      <g:title>Lavamanos 4080A-BLACK</g:title>
+      <g:description>Lavamanos 4080A-BLACK (Ref. SKU: 4080A-BLACK). Acabado Negro Mate. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavamanos-4080a-black</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796792439_lavamanos_4080a-black_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/studio_fcfbf8/4080A-BLACK_studio_1796614723957.jpg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_4080A-BLACK_1795871509816.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
       <g:price>890000 COP</g:price>
@@ -213,26 +201,11 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>4080A-BLACK</g:id>
-      <g:title>Lavamanos 4080A-BLACK</g:title>
-      <g:description>Lavamanos 4080A-BLACK (Ref. SKU: 4080A-BLACK). Acabado Negro Mate. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavamanos-4080a-black</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_4080A-BLACK_1795873851288.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_4080A-BLACK_1795871509816.jpeg</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>890000 COP</g:price>
-      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
-      <g:product_type>Lavamanos</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>089-60-63</g:id>
       <g:title>Lavamanos en Piedra 089-60-63</g:title>
       <g:description>Lavamanos en Piedra 089-60-63 (Ref. SKU: 089-60-63). Acabado Piedra Basalto Natural. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
       <g:link>https://disenotuespacio.com/product/lavamanos-089-60-63</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_089-60-63_1796060068633.jpeg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796790779_lavamanos_en_piedra_089-60-63_studio.webp</g:image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_089-60-63_1796060069407.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
@@ -243,12 +216,28 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>400B-ROSE</g:id>
-      <g:title>Lavamanos 400B-ROSE</g:title>
-      <g:description>Lavamanos 400B-ROSE (Ref. SKU: 400B-ROSE). Acabado Oro Rosa / Cobre. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavamanos-400b-rose</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/studio_fcfbf8/400B-ROSE_studio_1796408793062.jpg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_400B-ROSE_1795881906203.jpeg</g:additional_image_link>
+      <g:id>GY-78X78-1606</g:id>
+      <g:title>Cuadros GY78X781606</g:title>
+      <g:description>Pieza de autor Espejos y cuadros GY78X781606 referencia SKU GY78X781606. Acabados de lujo y garantía de 50 años.</g:description>
+      <g:link>https://disenotuespacio.com/product/prod-71-gy78x781606</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796792973_cuadros_gy78x781606_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_GY78X781606_1.jpg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_GY78X781606_2.jpg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>495175 COP</g:price>
+      <g:brand>Diseño Tu Espacio Collection</g:brand>
+      <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Artwork &gt; Posters, Prints, &amp; Visual Artwork</g:google_product_category>
+      <g:product_type>Cuadros</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>090-60-72</g:id>
+      <g:title>Lavamanos en Piedra 090-60-72</g:title>
+      <g:description>Lavamanos en Piedra 090-60-72 (Ref. SKU: 090-60-72). Acabado Piedra Natural Ébano. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavamanos-090-60-72</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796790787_lavamanos_en_piedra_090-60-72_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_090-60-72_1796054617096.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
       <g:price>890000 COP</g:price>
@@ -258,18 +247,34 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>7046A-BLACK</g:id>
-      <g:title>Lavaplatos 7046A-BLACK</g:title>
-      <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 7046A-BLACK (Ref. SKU: 7046A-BLACK). Acabado Negro Mate, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavaplatos-7046a-black</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_7046A-BLACK_1795873552562.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_7046A-BLACK_1795873553148.jpeg</g:additional_image_link>
+      <g:id>400B-BLACK</g:id>
+      <g:title>Lavamanos 400B-BLACK</g:title>
+      <g:description>Lavamanos 400B-BLACK (Ref. SKU: 400B-BLACK). Acabado Negro Mate. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavamanos-400b-black</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796792520_lavamanos_400b-black_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/studio_fcfbf8/400B-BLACK_studio_1796408793062.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>714000 COP</g:price>
-      <g:brand>Diseño Tu Espacio Kitchen Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Kitchen &amp; Utility Sinks</g:google_product_category>
-      <g:product_type>Lavaplatos</g:product_type>
+      <g:price>890000 COP</g:price>
+      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
+      <g:product_type>Lavamanos</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>400A-BLACK</g:id>
+      <g:title>Lavamanos 400A-BLACK</g:title>
+      <g:description>Lavamanos 400A-BLACK (Ref. SKU: 400A-BLACK). Acabado Negro Mate. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavamanos-400a-black</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796792283_lavamanos_400a-black_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/studio_fcfbf8/400A-BLACK_studio_1796408746045.jpg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_400A-BLACK_1795881947962.jpeg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>890000 COP</g:price>
+      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
+      <g:product_type>Lavamanos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -304,11 +309,28 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>400B-ROSE</g:id>
+      <g:title>Lavamanos 400B-ROSE</g:title>
+      <g:description>Lavamanos 400B-ROSE (Ref. SKU: 400B-ROSE). Acabado Oro Rosa / Cobre. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavamanos-400b-rose</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796792406_lavamanos_400b-rose_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/studio_fcfbf8/400B-ROSE_studio_1796408793062.jpg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_400B-ROSE_1795881906203.jpeg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>890000 COP</g:price>
+      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
+      <g:product_type>Lavamanos</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>400B-GOLD</g:id>
       <g:title>Lavamanos 400B-GOLD</g:title>
       <g:description>Lavamanos 400B-GOLD (Ref. SKU: 400B-GOLD). Acabado Dorado Cepillado. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.</g:description>
       <g:link>https://disenotuespacio.com/product/lavamanos-400b-gold</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/studio_fcfbf8/400B-GOLD_studio_1796408793062.jpg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796792538_lavamanos_400b-gold_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/studio_fcfbf8/400B-GOLD_studio_1796408793062.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
       <g:price>890000 COP</g:price>
@@ -318,62 +340,19 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>400A-BLACK</g:id>
-      <g:title>Lavamanos 400A-BLACK</g:title>
-      <g:description>Lavamanos 400A-BLACK (Ref. SKU: 400A-BLACK). Acabado Negro Mate. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavamanos-400a-black</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/studio_fcfbf8/400A-BLACK_studio_1796408746045.jpg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_400A-BLACK_1795881947962.jpeg</g:additional_image_link>
+      <g:id>7046A-BLACK</g:id>
+      <g:title>Lavaplatos 7046A-BLACK</g:title>
+      <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 7046A-BLACK (Ref. SKU: 7046A-BLACK). Acabado Negro Mate, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavaplatos-7046a-black</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796791952_lavaplatos_7046a-black_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_7046A-BLACK_1795873552562.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_7046A-BLACK_1795873553148.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>890000 COP</g:price>
-      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
-      <g:product_type>Lavamanos</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>400B-BLACK</g:id>
-      <g:title>Lavamanos 400B-BLACK</g:title>
-      <g:description>Lavamanos 400B-BLACK (Ref. SKU: 400B-BLACK). Acabado Negro Mate. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavamanos-400b-black</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/studio_fcfbf8/400B-BLACK_studio_1796408793062.jpg</g:image_link>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>890000 COP</g:price>
-      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
-      <g:product_type>Lavamanos</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>400C-BLACK</g:id>
-      <g:title>Lavamanos 400C-BLACK</g:title>
-      <g:description>Lavamanos 400C-BLACK (Ref. SKU: 400C-BLACK). Acabado Negro Mate. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavamanos-400c-black</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_400C-BLACK_1795874097119.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_400C-BLACK_1795881877803.jpeg</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>890000 COP</g:price>
-      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
-      <g:product_type>Lavamanos</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>5519</g:id>
-      <g:title>Espejos modernos 5519</g:title>
-      <g:description>Pieza de autor Espejos modernos 5519 referencia SKU 5519. Acabados de lujo y garantía de 34 años.</g:description>
-      <g:link>https://disenotuespacio.com/product/prod-54-5519</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_5519_1792097900172.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_5519_1792098045462.jpeg</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>612640 COP</g:price>
-      <g:brand>Diseño Tu Espacio Collection</g:brand>
-      <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Mirrors</g:google_product_category>
-      <g:product_type>Espejos</g:product_type>
+      <g:price>714000 COP</g:price>
+      <g:brand>Diseño Tu Espacio Kitchen Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Kitchen &amp; Utility Sinks</g:google_product_category>
+      <g:product_type>Lavaplatos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -392,18 +371,19 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>010-60--03</g:id>
-      <g:title>Lavamanos en Piedra 010-60--03</g:title>
-      <g:description>Lavamanos en Piedra 010-60--03 (Ref. SKU: 010-60--03). Acabado Piedra Natural Antracita. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavamanos-010-60--03</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_010-60--03_1796051408659.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_010-60--03_1796051409116.jpeg</g:additional_image_link>
+      <g:id>5519</g:id>
+      <g:title>Espejos modernos 5519</g:title>
+      <g:description>Pieza de autor Espejos modernos 5519 referencia SKU 5519. Acabados de lujo y garantía de 34 años.</g:description>
+      <g:link>https://disenotuespacio.com/product/prod-54-5519</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796792741_espejos_modernos_5519_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_5519_1792097900172.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_5519_1792098045462.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>890000 COP</g:price>
-      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
-      <g:product_type>Lavamanos</g:product_type>
+      <g:price>612640 COP</g:price>
+      <g:brand>Diseño Tu Espacio Collection</g:brand>
+      <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Mirrors</g:google_product_category>
+      <g:product_type>Espejos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -439,11 +419,28 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>010-60--03</g:id>
+      <g:title>Lavamanos en Piedra 010-60--03</g:title>
+      <g:description>Lavamanos en Piedra 010-60--03 (Ref. SKU: 010-60--03). Acabado Piedra Natural Antracita. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavamanos-010-60--03</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796835333_lavamanos_en_piedra_010-60--03_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_010-60--03_1796051408659.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_010-60--03_1796051409116.jpeg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>890000 COP</g:price>
+      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
+      <g:product_type>Lavamanos</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>400C-ROSE</g:id>
       <g:title>Lavamanos 400C-ROSE</g:title>
       <g:description>Lavamanos 400C-ROSE (Ref. SKU: 400C-ROSE). Acabado Oro Rosa / Cobre. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.</g:description>
       <g:link>https://disenotuespacio.com/product/lavamanos-400c-rose</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_400C-ROSE_1795873981546.jpeg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796792461_lavamanos_400c-rose_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/studio_fcfbf8/400C-ROSE_studio_1796614723957.jpg</g:additional_image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_400C-ROSE_1795881845438.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
@@ -458,7 +455,8 @@
       <g:title>Lavaplatos 10046-BLACK</g:title>
       <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 10046-BLACK (Ref. SKU: 10046-BLACK). Acabado Negro Mate, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
       <g:link>https://disenotuespacio.com/product/lavaplatos-10046-black</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_10046-BLACK_1795882519699.jpeg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796792028_lavaplatos_10046-black_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_10046-BLACK_1795882519699.jpeg</g:additional_image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_10046-BLACK_1795882583114.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
@@ -580,7 +578,7 @@
       <g:title>Lavaplatos 5051A-GOLD</g:title>
       <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 5051A-GOLD (Ref. SKU: 5051A-GOLD). Acabado Dorado Cepillado, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
       <g:link>https://disenotuespacio.com/product/lavaplatos-5051a-gold</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_5051A-GOLD_1795873759397.jpeg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796790069_lavaplatos_5051a-gold_studio.webp</g:image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_5051A-GOLD_1795873759833.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
@@ -636,6 +634,22 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>7546E-BLACK</g:id>
+      <g:title>Lavaplatos 7546E-BLACK</g:title>
+      <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 7546E-BLACK (Ref. SKU: 7546E-BLACK). Acabado Negro Mate, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavaplatos-7546e-black</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796791962_lavaplatos_7546e-black_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_7546E-BLACK_1795814177089.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_7546E-BLACK_1795814178381.jpeg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>975800 COP</g:price>
+      <g:brand>Diseño Tu Espacio Kitchen Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Kitchen &amp; Utility Sinks</g:google_product_category>
+      <g:product_type>Lavaplatos</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>AA1010087</g:id>
       <g:title>Mesa AA1010087</g:title>
       <g:description>Mesa de diseño arquitectónico Mesa AA1010087 (Ref. SKU: AA1010087). Acabados de lujo, estructura robusta y estilo contemporáneo.</g:description>
@@ -648,6 +662,22 @@
       <g:brand>Diseño Tu Espacio Collection</g:brand>
       <g:google_product_category>Furniture &gt; Tables</g:google_product_category>
       <g:product_type>Mesas con Base</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>5051A-BLACK</g:id>
+      <g:title>Lavaplatos 5051A-BLACK</g:title>
+      <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 5051A-BLACK (Ref. SKU: 5051A-BLACK). Acabado Negro Mate, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavaplatos-5051a-black</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796791985_lavaplatos_5051a-black_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_5051A-BLACK_1795874725746.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_5051A-BLACK_1795874726876.jpeg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>749700 COP</g:price>
+      <g:brand>Diseño Tu Espacio Kitchen Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Kitchen &amp; Utility Sinks</g:google_product_category>
+      <g:product_type>Lavaplatos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -724,6 +754,22 @@
       <g:brand>Diseño Tu Espacio Collection</g:brand>
       <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Wallpaper</g:google_product_category>
       <g:product_type>Papel de Colgadura</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>400C-BLACK</g:id>
+      <g:title>Lavamanos 400C-BLACK</g:title>
+      <g:description>Lavamanos 400C-BLACK (Ref. SKU: 400C-BLACK). Acabado Negro Mate. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavamanos-400c-black</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796792422_lavamanos_400c-black_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/studio_fcfbf8/400C-BLACK_studio_1796614723957.jpg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_400C-BLACK_1795881877803.jpeg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>890000 COP</g:price>
+      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
+      <g:product_type>Lavamanos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -817,6 +863,21 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>400C-GOLD</g:id>
+      <g:title>Lavamanos 400C-GOLD</g:title>
+      <g:description>Lavamanos 400C-GOLD (Ref. SKU: 400C-GOLD). Acabado Dorado Cepillado. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavamanos-400c-gold</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796792503_lavamanos_400c-gold_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/studio_fcfbf8/400C-GOLD_studio_1796408793062.jpg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>890000 COP</g:price>
+      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
+      <g:product_type>Lavamanos</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>4085A-GOLD</g:id>
       <g:title>Lavamanos 4085A-GOLD</g:title>
       <g:description>Lavamanos 4085A-GOLD (Ref. SKU: 4085A-GOLD). Acabado Dorado Cepillado. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.</g:description>
@@ -835,7 +896,8 @@
       <g:title>Espejos modernos 5812</g:title>
       <g:description>Pieza de autor Espejos modernos 5812 referencia SKU 5812. Acabados de lujo y garantía de 24 años.</g:description>
       <g:link>https://disenotuespacio.com/product/prod-44-5812</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_5812_1792096183972.jpeg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796792701_espejos_modernos_5812_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_5812_1792096183972.jpeg</g:additional_image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_5812_1792096185035.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
@@ -843,6 +905,24 @@
       <g:brand>Diseño Tu Espacio Collection</g:brand>
       <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Mirrors</g:google_product_category>
       <g:product_type>Espejos</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>A712-CA52M</g:id>
+      <g:title>Lavamanos A712-CA52M</g:title>
+      <g:description>Pieza de autor Lavamanos A712CA52M referencia SKU A712CA52M. Acabados de lujo y garantía de 18 años.</g:description>
+      <g:link>https://disenotuespacio.com/product/prod-38-a712ca52m</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796792717_lavamanos_a712-ca52m_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/studio_fcfbf8/A712-CA52M_studio_1796614723957.jpg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A712CA52M_2.jpg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A712CA52M_3.jpg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A712CA52M_4.jpg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>662309 COP</g:price>
+      <g:brand>Diseño Tu Espacio Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
+      <g:product_type>Lavamanos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -861,20 +941,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>400C-GOLD</g:id>
-      <g:title>Lavamanos 400C-GOLD</g:title>
-      <g:description>Lavamanos 400C-GOLD (Ref. SKU: 400C-GOLD). Acabado Dorado Cepillado. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavamanos-400c-gold</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/studio_fcfbf8/400C-GOLD_studio_1796408793062.jpg</g:image_link>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>890000 COP</g:price>
-      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
-      <g:product_type>Lavamanos</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>4736A-ROSE</g:id>
       <g:title>Lavamanos 4736A-ROSE</g:title>
       <g:description>Lavamanos 4736A-ROSE (Ref. SKU: 4736A-ROSE). Acabado Oro Rosa / Cobre. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.</g:description>
@@ -889,18 +955,38 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>4080A-GOLD</g:id>
-      <g:title>Lavamanos 4080A-GOLD</g:title>
-      <g:description>Lavamanos 4080A-GOLD (Ref. SKU: 4080A-GOLD). Acabado Dorado Cepillado. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavamanos-4080a-gold</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_4080A-GOLD_1795873706901.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_4080A-GOLD_1795871464822.jpeg</g:additional_image_link>
+      <g:id>A544-GGCBK18</g:id>
+      <g:title>Lavamanos A544-GGCBK18</g:title>
+      <g:description>Pieza de autor Lavamanos A544GGCBK18 referencia SKU A544GGCBK18. Acabados de lujo y garantía de 13 años.</g:description>
+      <g:link>https://disenotuespacio.com/product/prod-33-a544ggcbk18</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796792809_lavamanos_a544-ggcbk18_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796792802_lavamanos_a544-ggcbk18_studio.webp</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A544GGCBK18_1.jpg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A544GGCBK18_2.jpg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A544GGCBK18_3.jpg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A544GGCBK18_4.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>890000 COP</g:price>
-      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
+      <g:price>744455 COP</g:price>
+      <g:brand>Diseño Tu Espacio Collection</g:brand>
       <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
       <g:product_type>Lavamanos</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>5512</g:id>
+      <g:title>Espejos modernos 5512</g:title>
+      <g:description>Pieza de autor Espejos modernos 5512 referencia SKU 5512. Acabados de lujo y garantía de 32 años.</g:description>
+      <g:link>https://disenotuespacio.com/product/prod-52-5512</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796793569_espejos_modernos_5512_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_5512_1792096566830.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_5512_1792096601764.jpeg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>597402 COP</g:price>
+      <g:brand>Diseño Tu Espacio Collection</g:brand>
+      <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Mirrors</g:google_product_category>
+      <g:product_type>Espejos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -916,21 +1002,6 @@
       <g:brand>Diseño Tu Espacio Collection</g:brand>
       <g:google_product_category>Furniture &gt; Tables</g:google_product_category>
       <g:product_type>Mesas con Base</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>5512</g:id>
-      <g:title>Espejos modernos 5512</g:title>
-      <g:description>Pieza de autor Espejos modernos 5512 referencia SKU 5512. Acabados de lujo y garantía de 32 años.</g:description>
-      <g:link>https://disenotuespacio.com/product/prod-52-5512</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_5512_1792096566830.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_5512_1792096601764.jpeg</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>597402 COP</g:price>
-      <g:brand>Diseño Tu Espacio Collection</g:brand>
-      <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Mirrors</g:google_product_category>
-      <g:product_type>Espejos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -950,21 +1021,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>4080A-ROSE</g:id>
-      <g:title>Lavamanos 4080A-ROSE</g:title>
-      <g:description>Lavamanos 4080A-ROSE (Ref. SKU: 4080A-ROSE). Acabado Oro Rosa / Cobre. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavamanos-4080a-rose</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_4080A-ROSE_1795873786290.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_4080A-ROSE_1795871573666.jpeg</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>890000 COP</g:price>
-      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
-      <g:product_type>Lavamanos</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>MD680402B</g:id>
       <g:title>Papel de colgadura MD680402B</g:title>
       <g:description>Exclusivo papel de colgadura en PVC, con delicados relieves ornamentales y acabado en tonos plateados y grises perlados. Su diseño sofisticado aporta textura, elegancia y lujo a cualquier espacio</g:description>
@@ -981,33 +1037,35 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>6846C-GOLD</g:id>
-      <g:title>Lavaplatos 6846C-GOLD</g:title>
-      <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 6846C-GOLD (Ref. SKU: 6846C-GOLD). Acabado Dorado Cepillado, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavaplatos-6846c-gold</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_6846C-GOLD_1795873415169.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_6846C-GOLD_1795873416231.jpeg</g:additional_image_link>
+      <g:id>4080A-ROSE</g:id>
+      <g:title>Lavamanos 4080A-ROSE</g:title>
+      <g:description>Lavamanos 4080A-ROSE (Ref. SKU: 4080A-ROSE). Acabado Oro Rosa / Cobre. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavamanos-4080a-rose</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796792552_lavamanos_4080a-rose_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_4080A-ROSE_1795873786290.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_4080A-ROSE_1795871573666.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>654500 COP</g:price>
-      <g:brand>Diseño Tu Espacio Kitchen Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Kitchen &amp; Utility Sinks</g:google_product_category>
-      <g:product_type>Lavaplatos</g:product_type>
+      <g:price>890000 COP</g:price>
+      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
+      <g:product_type>Lavamanos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>7546E-BLACK</g:id>
-      <g:title>Lavaplatos 7546E-BLACK</g:title>
-      <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 7546E-BLACK (Ref. SKU: 7546E-BLACK). Acabado Negro Mate, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavaplatos-7546e-black</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_7546E-BLACK_1795814177089.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_7546E-BLACK_1795814178381.jpeg</g:additional_image_link>
+      <g:id>4080A-GOLD</g:id>
+      <g:title>Lavamanos 4080A-GOLD</g:title>
+      <g:description>Lavamanos 4080A-GOLD (Ref. SKU: 4080A-GOLD). Acabado Dorado Cepillado. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavamanos-4080a-gold</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796792566_lavamanos_4080a-gold_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/studio_fcfbf8/4080A-GOLD_studio_1796614723957.jpg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_4080A-GOLD_1795871464822.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>975800 COP</g:price>
-      <g:brand>Diseño Tu Espacio Kitchen Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Kitchen &amp; Utility Sinks</g:google_product_category>
-      <g:product_type>Lavaplatos</g:product_type>
+      <g:price>890000 COP</g:price>
+      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
+      <g:product_type>Lavamanos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -1015,7 +1073,8 @@
       <g:title>Lavaplatos 6846C-BLACK</g:title>
       <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 6846C-BLACK (Ref. SKU: 6846C-BLACK). Acabado Negro Mate, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
       <g:link>https://disenotuespacio.com/product/lavaplatos-6846c-black</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_6846C-BLACK_1795873344240.jpeg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796791596_lavaplatos_6846c-black_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_6846C-BLACK_1795873344240.jpeg</g:additional_image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_6846C-BLACK_1795873345307.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
@@ -1030,7 +1089,7 @@
       <g:title>Lavaplatos 6045A-GOLD</g:title>
       <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 6045A-GOLD (Ref. SKU: 6045A-GOLD). Acabado Dorado Cepillado, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
       <g:link>https://disenotuespacio.com/product/lavaplatos-6045a-gold</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_6045A-GOLD_1795814365380.jpeg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796790043_lavaplatos_6045a-gold_studio.webp</g:image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_6045A-GOLD_1795814365958.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
@@ -1041,15 +1100,15 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>7546C-GOLD</g:id>
-      <g:title>Lavaplatos 7546C-GOLD</g:title>
-      <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 7546C-GOLD (Ref. SKU: 7546C-GOLD). Acabado Dorado Cepillado, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavaplatos-7546c-gold</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_7546C-GOLD_1795873498139.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_7546C-GOLD_1795873498626.jpeg</g:additional_image_link>
+      <g:id>6846C-GOLD</g:id>
+      <g:title>Lavaplatos 6846C-GOLD</g:title>
+      <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 6846C-GOLD (Ref. SKU: 6846C-GOLD). Acabado Dorado Cepillado, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavaplatos-6846c-gold</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796790058_lavaplatos_6846c-gold_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_6846C-GOLD_1795873416231.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>773500 COP</g:price>
+      <g:price>654500 COP</g:price>
       <g:brand>Diseño Tu Espacio Kitchen Collection</g:brand>
       <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Kitchen &amp; Utility Sinks</g:google_product_category>
       <g:product_type>Lavaplatos</g:product_type>
@@ -1060,7 +1119,8 @@
       <g:title>Espejos AH60160022BK</g:title>
       <g:description>Pieza de autor Espejos y cuadros AH60160022BK referencia SKU AH60160022BK. Acabados de lujo y garantía de 71 años.</g:description>
       <g:link>https://disenotuespacio.com/product/prod-92-ah60160022bk</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_AH60160022BK_1792009236314.jpeg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796792730_espejos_ah60160022bk_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_AH60160022BK_1792009236314.jpeg</g:additional_image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_AH60160022BK_1792009283171.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
@@ -1071,33 +1131,51 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>5051A-BLACK</g:id>
-      <g:title>Lavaplatos 5051A-BLACK</g:title>
-      <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 5051A-BLACK (Ref. SKU: 5051A-BLACK). Acabado Negro Mate, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavaplatos-5051a-black</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_5051A-BLACK_1795874725746.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_5051A-BLACK_1795874726876.jpeg</g:additional_image_link>
+      <g:id>077-80-112</g:id>
+      <g:title>Lavamanos en Piedra 077-80-112</g:title>
+      <g:description>Lavamanos en Piedra 077-80-112 (Ref. SKU: 077-80-112). Acabado Piedra Esculpida Gris Oxford. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavamanos-077-80-112</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796835316_lavamanos_en_piedra_077-80-112_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_077-80-112_1796054453911.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_077-80-112_1796054454540.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>749700 COP</g:price>
+      <g:price>890000 COP</g:price>
+      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
+      <g:product_type>Lavamanos</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>7546C-GOLD</g:id>
+      <g:title>Lavaplatos 7546C-GOLD</g:title>
+      <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 7546C-GOLD (Ref. SKU: 7546C-GOLD). Acabado Dorado Cepillado, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavaplatos-7546c-gold</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796791939_lavaplatos_7546c-gold_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_7546C-GOLD_1795873498139.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_7546C-GOLD_1795873498626.jpeg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>773500 COP</g:price>
       <g:brand>Diseño Tu Espacio Kitchen Collection</g:brand>
       <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Kitchen &amp; Utility Sinks</g:google_product_category>
       <g:product_type>Lavaplatos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>6045A-ROSE</g:id>
-      <g:title>Lavaplatos 6045A-ROSE</g:title>
-      <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 6045A-ROSE (Ref. SKU: 6045A-ROSE). Acabado Oro Rosa / Cobre, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavaplatos-6045a-rose</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_6045A-ROSE_1795814261592.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_6045A-ROSE_1795814262213.jpeg</g:additional_image_link>
+      <g:id>008-60-70</g:id>
+      <g:title>Lavamanos en Piedra 008-60-70</g:title>
+      <g:description>Lavamanos en Piedra 008-60-70 (Ref. SKU: 008-60-70). Acabado Piedra Natural Travertino. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavamanos-008-60-70</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796836098_lavamanos_en_piedra_008-60-70_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796790913_lavamanos_en_piedra_008-60-70_studio.webp</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_008-60-70_1796060575468.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>654500 COP</g:price>
-      <g:brand>Diseño Tu Espacio Kitchen Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Kitchen &amp; Utility Sinks</g:google_product_category>
-      <g:product_type>Lavaplatos</g:product_type>
+      <g:price>890000 COP</g:price>
+      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
+      <g:product_type>Lavamanos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -1121,7 +1199,7 @@
       <g:title>Lavaplatos 12050C-BLACK</g:title>
       <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 12050C-BLACK (Ref. SKU: 12050C-BLACK). Acabado Negro Mate Doble Pozo, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
       <g:link>https://disenotuespacio.com/product/lavaplatos-12050c-black</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_12050C-BLACK_1795874585200.jpeg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796790350_lavaplatos_12050c-black_studio.webp</g:image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_12050C-BLACK_1795874585762.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
@@ -1136,7 +1214,7 @@
       <g:title>Lavaplatos 5051A-SATIN</g:title>
       <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 5051A-SATIN (Ref. SKU: 5051A-SATIN). Acabado Acero Satinado, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
       <g:link>https://disenotuespacio.com/product/lavaplatos-5051a-satin</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_5051A-SATIN_1795874678224.jpeg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796790084_lavaplatos_5051a-satin_studio.webp</g:image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_5051A-SATIN_1795874679123.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
@@ -1147,18 +1225,19 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>011-80-03</g:id>
-      <g:title>Lavamanos en Piedra 011-80-03</g:title>
-      <g:description>Lavamanos en Piedra 011-80-03 (Ref. SKU: 011-80-03). Acabado Piedra Natural Gris. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavamanos-011-80-03</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_011-80-03_1796051284915.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_011-80-03_1796051285517.jpeg</g:additional_image_link>
+      <g:id>6045A-ROSE</g:id>
+      <g:title>Lavaplatos 6045A-ROSE</g:title>
+      <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 6045A-ROSE (Ref. SKU: 6045A-ROSE). Acabado Oro Rosa / Cobre, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavaplatos-6045a-rose</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796791928_lavaplatos_6045a-rose_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_6045A-ROSE_1795814261592.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_6045A-ROSE_1795814262213.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>890000 COP</g:price>
-      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
-      <g:product_type>Lavamanos</g:product_type>
+      <g:price>654500 COP</g:price>
+      <g:brand>Diseño Tu Espacio Kitchen Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Kitchen &amp; Utility Sinks</g:google_product_category>
+      <g:product_type>Lavaplatos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -1166,7 +1245,8 @@
       <g:title>Lavaplatos 8550A-BLACK</g:title>
       <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 8550A-BLACK (Ref. SKU: 8550A-BLACK). Acabado Negro Mate, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
       <g:link>https://disenotuespacio.com/product/lavaplatos-8550a-black</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_8550A-BLACK_1796403040147.jpeg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796791555_lavaplatos_8550a-black_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_8550A-BLACK_1796403040147.jpeg</g:additional_image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_8550A-BLACK_1796403041243.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
@@ -1177,15 +1257,16 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>9045A-BLACK</g:id>
-      <g:title>Lavaplatos 9045A-BLACK</g:title>
-      <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 9045A-BLACK (Ref. SKU: 9045A-BLACK). Acabado Negro Mate, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavaplatos-9045a-black</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_9045A-BLACK_1795873880311.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_9045A-BLACK_1795873880857.jpeg</g:additional_image_link>
+      <g:id>5045A-BLACK</g:id>
+      <g:title>Lavaplatos 5045A-BLACK</g:title>
+      <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 5045A-BLACK (Ref. SKU: 5045A-BLACK). Acabado Negro Mate, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavaplatos-5045a-black</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796791870_lavaplatos_5045a-black_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_5045A-BLACK_1795874544717.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_5045A-BLACK_1795874545332.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>1011500 COP</g:price>
+      <g:price>595000 COP</g:price>
       <g:brand>Diseño Tu Espacio Kitchen Collection</g:brand>
       <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Kitchen &amp; Utility Sinks</g:google_product_category>
       <g:product_type>Lavaplatos</g:product_type>
@@ -1196,7 +1277,8 @@
       <g:title>Lavaplatos 6045C-GRAY</g:title>
       <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 6045C-GRAY (Ref. SKU: 6045C-GRAY). Acabado Gris Grafito / Titanio, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
       <g:link>https://disenotuespacio.com/product/lavaplatos-6045c-gray</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_6045C-GRAY_1795874196730.jpeg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796791917_lavaplatos_6045c-gray_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_6045C-GRAY_1795874196730.jpeg</g:additional_image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_6045C-GRAY_1795874197372.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
@@ -1204,6 +1286,21 @@
       <g:brand>Diseño Tu Espacio Kitchen Collection</g:brand>
       <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Kitchen &amp; Utility Sinks</g:google_product_category>
       <g:product_type>Lavaplatos</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>011-80-03</g:id>
+      <g:title>Lavamanos en Piedra 011-80-03</g:title>
+      <g:description>Lavamanos en Piedra 011-80-03 (Ref. SKU: 011-80-03). Acabado Piedra Natural Gris. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavamanos-011-80-03</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796790406_lavamanos_en_piedra_011-80-03_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_011-80-03_1796051285517.jpeg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>890000 COP</g:price>
+      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
+      <g:product_type>Lavamanos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -1223,33 +1320,34 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>5045A-BLACK</g:id>
-      <g:title>Lavaplatos 5045A-BLACK</g:title>
-      <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 5045A-BLACK (Ref. SKU: 5045A-BLACK). Acabado Negro Mate, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavaplatos-5045a-black</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_5045A-BLACK_1795874544717.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_5045A-BLACK_1795874545332.jpeg</g:additional_image_link>
+      <g:id>9045A-BLACK</g:id>
+      <g:title>Lavaplatos 9045A-BLACK</g:title>
+      <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 9045A-BLACK (Ref. SKU: 9045A-BLACK). Acabado Negro Mate, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavaplatos-9045a-black</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796791973_lavaplatos_9045a-black_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_9045A-BLACK_1795873880311.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_9045A-BLACK_1795873880857.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>595000 COP</g:price>
+      <g:price>1011500 COP</g:price>
       <g:brand>Diseño Tu Espacio Kitchen Collection</g:brand>
       <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Kitchen &amp; Utility Sinks</g:google_product_category>
       <g:product_type>Lavaplatos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>6421</g:id>
-      <g:title>Espejos modernos 6421</g:title>
-      <g:description>Pieza de autor Espejos modernos 6421 referencia SKU 6421. Acabados de lujo y garantía de 36 años.</g:description>
-      <g:link>https://disenotuespacio.com/product/prod-56-6421</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_6421_1792010624176.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_6421_1792010625216.jpeg</g:additional_image_link>
+      <g:id>011-80-01</g:id>
+      <g:title>Lavamanos en Piedra 011-80-01</g:title>
+      <g:description>Lavamanos en Piedra 011-80-01 (Ref. SKU: 011-80-01). Acabado Piedra Natural Mármol Blanco. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavamanos-011-80-01</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796790664_lavamanos_en_piedra_011-80-01_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_011-80-01_1796060394519.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>670754 COP</g:price>
-      <g:brand>Diseño Tu Espacio Collection</g:brand>
-      <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Mirrors</g:google_product_category>
-      <g:product_type>Espejos</g:product_type>
+      <g:price>890000 COP</g:price>
+      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
+      <g:product_type>Lavamanos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -1273,7 +1371,8 @@
       <g:title>Lavaplatos 6045B-GOLD</g:title>
       <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 6045B-GOLD (Ref. SKU: 6045B-GOLD). Acabado Dorado Cepillado, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
       <g:link>https://disenotuespacio.com/product/lavaplatos-6045b-gold</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_6045B-GOLD_1795874243352.jpeg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796791859_lavaplatos_6045b-gold_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_6045B-GOLD_1795874243352.jpeg</g:additional_image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_6045B-GOLD_1795874244153.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
@@ -1299,33 +1398,34 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>011-80-01</g:id>
-      <g:title>Lavamanos en Piedra 011-80-01</g:title>
-      <g:description>Lavamanos en Piedra 011-80-01 (Ref. SKU: 011-80-01). Acabado Piedra Natural Mármol Blanco. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavamanos-011-80-01</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_011-80-01_1796060394082.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_011-80-01_1796060394519.jpeg</g:additional_image_link>
+      <g:id>6421</g:id>
+      <g:title>Espejos modernos 6421</g:title>
+      <g:description>Pieza de autor Espejos modernos 6421 referencia SKU 6421. Acabados de lujo y garantía de 36 años.</g:description>
+      <g:link>https://disenotuespacio.com/product/prod-56-6421</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796793556_espejos_modernos_6421_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_6421_1792010624176.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_6421_1792010625216.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>890000 COP</g:price>
-      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
-      <g:product_type>Lavamanos</g:product_type>
+      <g:price>670754 COP</g:price>
+      <g:brand>Diseño Tu Espacio Collection</g:brand>
+      <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Mirrors</g:google_product_category>
+      <g:product_type>Espejos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>GY-77X117-1593</g:id>
-      <g:title>Cuadros GY77X1171593</g:title>
-      <g:description>Pieza de autor Espejos y cuadros GY77X1171593 referencia SKU GY77X1171593. Acabados de lujo y garantía de 55 años.</g:description>
-      <g:link>https://disenotuespacio.com/product/prod-76-gy77x1171593</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_GY77X1171593_1.jpg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_GY77X1171593_2.jpg</g:additional_image_link>
+      <g:id>7546C-BLACK</g:id>
+      <g:title>Lavaplatos 7546C-BLACK</g:title>
+      <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 7546C-BLACK (Ref. SKU: 7546C-BLACK). Acabado Negro Mate, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavaplatos-7546c-black</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796790366_lavaplatos_7546c-black_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_7546C-BLACK_1795874822282.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>604685 COP</g:price>
-      <g:brand>Diseño Tu Espacio Collection</g:brand>
-      <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Artwork &gt; Posters, Prints, &amp; Visual Artwork</g:google_product_category>
-      <g:product_type>Cuadros</g:product_type>
+      <g:price>714000 COP</g:price>
+      <g:brand>Diseño Tu Espacio Kitchen Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Kitchen &amp; Utility Sinks</g:google_product_category>
+      <g:product_type>Lavaplatos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -1333,7 +1433,8 @@
       <g:title>Espejos modernos 5523</g:title>
       <g:description>Pieza de autor Espejos modernos 5523 referencia SKU 5523. Acabados de lujo y garantía de 19 años.</g:description>
       <g:link>https://disenotuespacio.com/product/prod-39-5523</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_5523_1792098149682.jpeg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796793799_espejos_modernos_5523_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_5523_1792098149682.jpeg</g:additional_image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_5523_1792098150211.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
@@ -1344,26 +1445,12 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>5822</g:id>
-      <g:title>Espejos modernos 5822</g:title>
-      <g:description>Pieza de autor Espejos modernos 5822 referencia SKU 5822. Acabados de lujo y garantía de 23 años.</g:description>
-      <g:link>https://disenotuespacio.com/product/prod-43-5822</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_5822_1792101588709.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_5822_1792101589571.jpeg</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>662910 COP</g:price>
-      <g:brand>Diseño Tu Espacio Collection</g:brand>
-      <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Mirrors</g:google_product_category>
-      <g:product_type>Espejos</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>A822-P04M</g:id>
       <g:title>Lavamanos A822-P04M</g:title>
       <g:description>Pieza de autor Lavamanos A822P04M referencia SKU A822P04M. Acabados de lujo y garantía de 12 años.</g:description>
       <g:link>https://disenotuespacio.com/product/prod-32-a822p04m</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A822P04M_1.jpg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796792888_lavamanos_a822-p04m_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/studio_fcfbf8/A822-P04M_studio_1796614723957.jpg</g:additional_image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A822P04M_2.jpg</g:additional_image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A822P04M_3.jpg</g:additional_image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A822P04M_4.jpg</g:additional_image_link>
@@ -1376,18 +1463,36 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>7546C-BLACK</g:id>
-      <g:title>Lavaplatos 7546C-BLACK</g:title>
-      <g:description>Lavaplatos de cocina arquitectónico Lavaplatos 7546C-BLACK (Ref. SKU: 7546C-BLACK). Acabado Negro Mate, acero inoxidable de alta resistencia, recubrimiento antirruido y diseño de vanguardia.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavaplatos-7546c-black</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_7546C-BLACK_1795874821445.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavaplatos_7546C-BLACK_1795874822282.jpeg</g:additional_image_link>
+      <g:id>GY-77X117-1593</g:id>
+      <g:title>Cuadros GY77X1171593</g:title>
+      <g:description>Pieza de autor Espejos y cuadros GY77X1171593 referencia SKU GY77X1171593. Acabados de lujo y garantía de 55 años.</g:description>
+      <g:link>https://disenotuespacio.com/product/prod-76-gy77x1171593</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796835744_cuadros_gy77x1171593_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_GY77X1171593_1.jpg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_GY77X1171593_2.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>714000 COP</g:price>
-      <g:brand>Diseño Tu Espacio Kitchen Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Kitchen &amp; Utility Sinks</g:google_product_category>
-      <g:product_type>Lavaplatos</g:product_type>
+      <g:price>604685 COP</g:price>
+      <g:brand>Diseño Tu Espacio Collection</g:brand>
+      <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Artwork &gt; Posters, Prints, &amp; Visual Artwork</g:google_product_category>
+      <g:product_type>Cuadros</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>5822</g:id>
+      <g:title>Espejos modernos 5822</g:title>
+      <g:description>Pieza de autor Espejos modernos 5822 referencia SKU 5822. Acabados de lujo y garantía de 23 años.</g:description>
+      <g:link>https://disenotuespacio.com/product/prod-43-5822</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796793690_espejos_modernos_5822_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796793660_espejos_modernos_5822_studio.webp</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_5822_1792101588709.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_5822_1792101589571.jpeg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>662910 COP</g:price>
+      <g:brand>Diseño Tu Espacio Collection</g:brand>
+      <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Mirrors</g:google_product_category>
+      <g:product_type>Espejos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -1421,18 +1526,34 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>AHR80006BK</g:id>
-      <g:title>Espejos  AHR80006BK</g:title>
-      <g:description>Pieza de autor Espejos y cuadros AHR80006BK referencia SKU AHR80006BK. Acabados de lujo y garantía de 70 años.</g:description>
-      <g:link>https://disenotuespacio.com/product/prod-91-ahr80006bk</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos__AHR80006BK_1792012152355.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos__AHR80006BK_1792012154280.jpeg</g:additional_image_link>
+      <g:id>077-60-112</g:id>
+      <g:title>Lavamanos en Piedra 077-60-112</g:title>
+      <g:description>Lavamanos en Piedra 077-60-112 (Ref. SKU: 077-60-112). Acabado Piedra Esculpida Gris Oxford. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavamanos-077-60-112</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796836058_lavamanos_en_piedra_077-60-112_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796790905_lavamanos_en_piedra_077-60-112_studio.webp</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_077-60-112_1796054407861.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>697287 COP</g:price>
-      <g:brand>Diseño Tu Espacio Collection</g:brand>
-      <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Mirrors</g:google_product_category>
-      <g:product_type>Espejos</g:product_type>
+      <g:price>890000 COP</g:price>
+      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
+      <g:product_type>Lavamanos</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>008-100-70</g:id>
+      <g:title>Lavamanos en Piedra 008-100-70</g:title>
+      <g:description>Lavamanos en Piedra 008-100-70 (Ref. SKU: 008-100-70). Acabado Piedra Natural Travertino. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavamanos-008-100-70</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796790625_lavamanos_en_piedra_008-100-70_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_008-100-70_1796054319686.jpeg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>890000 COP</g:price>
+      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
+      <g:product_type>Lavamanos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -1451,18 +1572,19 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>008-60-70</g:id>
-      <g:title>Lavamanos en Piedra 008-60-70</g:title>
-      <g:description>Lavamanos en Piedra 008-60-70 (Ref. SKU: 008-60-70). Acabado Piedra Natural Travertino. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavamanos-008-60-70</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_008-60-70_1796060574487.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_008-60-70_1796060575468.jpeg</g:additional_image_link>
+      <g:id>AHR80006BK</g:id>
+      <g:title>Espejos  AHR80006BK</g:title>
+      <g:description>Pieza de autor Espejos y cuadros AHR80006BK referencia SKU AHR80006BK. Acabados de lujo y garantía de 70 años.</g:description>
+      <g:link>https://disenotuespacio.com/product/prod-91-ahr80006bk</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796793210_espejos__ahr80006bk_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos__AHR80006BK_1792012152355.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos__AHR80006BK_1792012154280.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>890000 COP</g:price>
-      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
-      <g:product_type>Lavamanos</g:product_type>
+      <g:price>697287 COP</g:price>
+      <g:brand>Diseño Tu Espacio Collection</g:brand>
+      <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Mirrors</g:google_product_category>
+      <g:product_type>Espejos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -1481,31 +1603,19 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>077-60-112</g:id>
-      <g:title>Lavamanos en Piedra 077-60-112</g:title>
-      <g:description>Lavamanos en Piedra 077-60-112 (Ref. SKU: 077-60-112). Acabado Piedra Esculpida Gris Oxford. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavamanos-077-60-112</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_077-60-112_1796054407379.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_077-60-112_1796054407861.jpeg</g:additional_image_link>
+      <g:id>A706-CUG04-M</g:id>
+      <g:title>Lavamanos A706-CUG04-M</g:title>
+      <g:description>Pieza de autor Lavamanos A706CUG04M referencia SKU A706CUG04M. Acabados de lujo y garantía de 8 años.</g:description>
+      <g:link>https://disenotuespacio.com/product/prod-28-a706cug04m</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/studio_fcfbf8/A706-CUG04-M_studio_1796614723957.jpg</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A706CUG04M_2.jpg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A706CUG04M_3.jpg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A706CUG04M_4.jpg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A706CUG04M_5.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>890000 COP</g:price>
-      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
-      <g:product_type>Lavamanos</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>008-100-70</g:id>
-      <g:title>Lavamanos en Piedra 008-100-70</g:title>
-      <g:description>Lavamanos en Piedra 008-100-70 (Ref. SKU: 008-100-70). Acabado Piedra Natural Travertino. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavamanos-008-100-70</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_008-100-70_1796054318976.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_008-100-70_1796054319686.jpeg</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>890000 COP</g:price>
-      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
+      <g:price>662309 COP</g:price>
+      <g:brand>Diseño Tu Espacio Collection</g:brand>
       <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
       <g:product_type>Lavamanos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
@@ -1530,7 +1640,8 @@
       <g:title>Espejos modernos 5351</g:title>
       <g:description>Pieza de autor Espejos modernos 5351 referencia SKU 5351. Acabados de lujo y garantía de 38 años.</g:description>
       <g:link>https://disenotuespacio.com/product/prod-58-5351</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_5351_1792008862871.jpeg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796793462_espejos_modernos_5351_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_5351_1792008862871.jpeg</g:additional_image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_5351_1792008878290.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
@@ -1541,59 +1652,13 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>A706-CUG04-M</g:id>
-      <g:title>Lavamanos A706-CUG04-M</g:title>
-      <g:description>Pieza de autor Lavamanos A706CUG04M referencia SKU A706CUG04M. Acabados de lujo y garantía de 8 años.</g:description>
-      <g:link>https://disenotuespacio.com/product/prod-28-a706cug04m</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A706CUG04M_1.jpg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A706CUG04M_2.jpg</g:additional_image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A706CUG04M_3.jpg</g:additional_image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A706CUG04M_4.jpg</g:additional_image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A706CUG04M_5.jpg</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>662309 COP</g:price>
-      <g:brand>Diseño Tu Espacio Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
-      <g:product_type>Lavamanos</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>A01-80</g:id>
-      <g:title>Lavamanos en Piedra A01-80</g:title>
-      <g:description>Lavamanos en Piedra A01-80 (Ref. SKU: A01-80). Acabado Piedra Natural Caliza. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavamanos-a01-80</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_A01-80_1796054540300.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_A01-80_1796054540840.jpeg</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>890000 COP</g:price>
-      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
-      <g:product_type>Lavamanos</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>077-80-112</g:id>
-      <g:title>Lavamanos en Piedra 077-80-112</g:title>
-      <g:description>Lavamanos en Piedra 077-80-112 (Ref. SKU: 077-80-112). Acabado Piedra Esculpida Gris Oxford. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavamanos-077-80-112</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_077-80-112_1796054453911.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_077-80-112_1796054454540.jpeg</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>890000 COP</g:price>
-      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
-      <g:product_type>Lavamanos</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>M11-60</g:id>
       <g:title>Lavamanos en Piedra M11-60</g:title>
       <g:description>Lavamanos en Piedra M11-60 (Ref. SKU: M11-60). Acabado Mármol Escultural. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
       <g:link>https://disenotuespacio.com/product/lavamanos-m11-60</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_M11-60_1796054502054.jpeg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796835899_lavamanos_en_piedra_m11-60_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796835859_lavamanos_en_piedra_m11-60_studio.webp</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_M11-60_1796054502054.jpeg</g:additional_image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_M11-60_1796054503120.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
@@ -1608,7 +1673,9 @@
       <g:title>Lavamanos A707-CUG20-M</g:title>
       <g:description>Pieza de autor Lavamanos A707CUG20M referencia SKU A707CUG20M. Acabados de lujo y garantía de 6 años.</g:description>
       <g:link>https://disenotuespacio.com/product/prod-26-a707cug20m</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A707CUG20M_1.jpg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796792298_lavamanos_a707-cug20-m_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796792260_lavamanos_a707-cug20-m_studio.webp</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/studio_fcfbf8/A707-CUG20-M_studio_1796614723957.jpg</g:additional_image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A707CUG20M_2.jpg</g:additional_image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A707CUG20M_3.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
@@ -1620,12 +1687,12 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>A17-80</g:id>
-      <g:title>Lavamanos en Piedra A17-80</g:title>
-      <g:description>Lavamanos en Piedra A17-80 (Ref. SKU: A17-80). Acabado Piedra Arenisca Natural. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavamanos-a17-80</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_A17-80_1796054762690.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_A17-80_1796054763114.jpeg</g:additional_image_link>
+      <g:id>A01-80</g:id>
+      <g:title>Lavamanos en Piedra A01-80</g:title>
+      <g:description>Lavamanos en Piedra A01-80 (Ref. SKU: A01-80). Acabado Piedra Natural Caliza. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavamanos-a01-80</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796790850_lavamanos_en_piedra_a01-80_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_A01-80_1796054540840.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
       <g:price>890000 COP</g:price>
@@ -1635,18 +1702,17 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>A544-GGCBK18</g:id>
-      <g:title>Lavamanos A544-GGCBK18</g:title>
-      <g:description>Pieza de autor Lavamanos A544GGCBK18 referencia SKU A544GGCBK18. Acabados de lujo y garantía de 13 años.</g:description>
-      <g:link>https://disenotuespacio.com/product/prod-33-a544ggcbk18</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A544GGCBK18_1.jpg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A544GGCBK18_2.jpg</g:additional_image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A544GGCBK18_3.jpg</g:additional_image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A544GGCBK18_4.jpg</g:additional_image_link>
+      <g:id>A22-80</g:id>
+      <g:title>Lavamanos en Piedra A22-80</g:title>
+      <g:description>Lavamanos en Piedra A22-80 (Ref. SKU: A22-80). Acabado Mármol y Piedra Arquitectónica. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavamanos-a22-80</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796791489_lavamanos_en_piedra_a22-80_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_A22-80_1796054715011.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_A22-80_1796054715413.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>744455 COP</g:price>
-      <g:brand>Diseño Tu Espacio Collection</g:brand>
+      <g:price>890000 COP</g:price>
+      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
       <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
       <g:product_type>Lavamanos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
@@ -1656,26 +1722,12 @@
       <g:title>Espejos modernos 6411</g:title>
       <g:description>Pieza de autor Espejos modernos 6411 referencia SKU 6411. Acabados de lujo y garantía de 29 años.</g:description>
       <g:link>https://disenotuespacio.com/product/prod-49-6411</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_6411_1792009998729.jpeg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796793586_espejos_modernos_6411_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_6411_1792009998729.jpeg</g:additional_image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_6411_1792010001658.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
       <g:price>950084 COP</g:price>
-      <g:brand>Diseño Tu Espacio Collection</g:brand>
-      <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Mirrors</g:google_product_category>
-      <g:product_type>Espejos</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>5334</g:id>
-      <g:title>Espejos modernos 5334</g:title>
-      <g:description>Pieza de autor Espejos modernos 5334 referencia SKU 5334. Acabados de lujo y garantía de 28 años.</g:description>
-      <g:link>https://disenotuespacio.com/product/prod-48-5334</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_5334_1792158566282.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_5334_1792158567150.jpeg</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>624644 COP</g:price>
       <g:brand>Diseño Tu Espacio Collection</g:brand>
       <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Mirrors</g:google_product_category>
       <g:product_type>Espejos</g:product_type>
@@ -1714,11 +1766,44 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>5334</g:id>
+      <g:title>Espejos modernos 5334</g:title>
+      <g:description>Pieza de autor Espejos modernos 5334 referencia SKU 5334. Acabados de lujo y garantía de 28 años.</g:description>
+      <g:link>https://disenotuespacio.com/product/prod-48-5334</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796793646_espejos_modernos_5334_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_5334_1792158566282.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_5334_1792158567150.jpeg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>624644 COP</g:price>
+      <g:brand>Diseño Tu Espacio Collection</g:brand>
+      <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Mirrors</g:google_product_category>
+      <g:product_type>Espejos</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>A17-80</g:id>
+      <g:title>Lavamanos en Piedra A17-80</g:title>
+      <g:description>Lavamanos en Piedra A17-80 (Ref. SKU: A17-80). Acabado Piedra Arenisca Natural. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavamanos-a17-80</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796791475_lavamanos_en_piedra_a17-80_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_A17-80_1796054762690.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_A17-80_1796054763114.jpeg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>890000 COP</g:price>
+      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
+      <g:product_type>Lavamanos</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>5343</g:id>
       <g:title>Espejos modernos 5343</g:title>
       <g:description>Pieza de autor Espejos modernos 5343 referencia SKU 5343. Acabados de lujo y garantía de 26 años.</g:description>
       <g:link>https://disenotuespacio.com/product/prod-46-5343</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_5343_1792009823989.jpeg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796792661_espejos_modernos_5343_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_5343_1792009823989.jpeg</g:additional_image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_5343_1792009824818.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
@@ -1729,16 +1814,18 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>A22-80</g:id>
-      <g:title>Lavamanos en Piedra A22-80</g:title>
-      <g:description>Lavamanos en Piedra A22-80 (Ref. SKU: A22-80). Acabado Mármol y Piedra Arquitectónica. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavamanos-a22-80</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_A22-80_1796054715011.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_A22-80_1796054715413.jpeg</g:additional_image_link>
+      <g:id>RB033</g:id>
+      <g:title>Lavamanos RB033</g:title>
+      <g:description>Pieza de autor Lavamanos RB033 referencia SKU RB033. Acabados de lujo y garantía de 2 años.</g:description>
+      <g:link>https://disenotuespacio.com/product/prod-22-rb033</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796792898_lavamanos_rb033_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_RB033_1.jpg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_RB033_2.jpg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_RB033_3.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>890000 COP</g:price>
-      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
+      <g:price>730260 COP</g:price>
+      <g:brand>Diseño Tu Espacio Collection</g:brand>
       <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
       <g:product_type>Lavamanos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
@@ -1748,7 +1835,8 @@
       <g:title>Lavamanos en Piedra M13-80</g:title>
       <g:description>Lavamanos en Piedra M13-80 (Ref. SKU: M13-80). Acabado Mármol Negro Veteado. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
       <g:link>https://disenotuespacio.com/product/lavamanos-m13-80</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_M13-80_1796054835519.jpeg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796791532_lavamanos_en_piedra_m13-80_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_M13-80_1796054835519.jpeg</g:additional_image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_M13-80_1796054836030.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
@@ -1759,41 +1847,12 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>M06-80</g:id>
-      <g:title>Lavamanos en Piedra M06-80</g:title>
-      <g:description>Lavamanos en Piedra M06-80 (Ref. SKU: M06-80). Acabado Mármol Natural Pulido. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavamanos-m06-80</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_M06-80_1796060721047.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_M06-80_1796060721844.jpeg</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>890000 COP</g:price>
-      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
-      <g:product_type>Lavamanos</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>AH60120040</g:id>
-      <g:title>Espejos AH60120040</g:title>
-      <g:description>Pieza de autor Espejos y cuadros AH60120040 referencia SKU AH60120040. Acabados de lujo y garantía de 60 años.</g:description>
-      <g:link>https://disenotuespacio.com/product/prod-81-ah60120040</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_AH60120040_1792093847404.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_AH60120040_1792093847981.jpeg</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>920000 COP</g:price>
-      <g:brand>Diseño Tu Espacio Collection</g:brand>
-      <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Mirrors</g:google_product_category>
-      <g:product_type>Espejos</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>AH60120043</g:id>
       <g:title>Espejos  AH60120043</g:title>
       <g:description>Pieza de autor Espejos y cuadros AH60120043 referencia SKU AH60120043. Acabados de lujo y garantía de 61 años.</g:description>
       <g:link>https://disenotuespacio.com/product/prod-82-ah60120043</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos__AH60120043_1792094023949.jpeg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796793290_espejos__ah60120043_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos__AH60120043_1792094023949.jpeg</g:additional_image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos__AH60120043_1792094025019.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
@@ -1804,17 +1863,17 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>RB033</g:id>
-      <g:title>Lavamanos RB033</g:title>
-      <g:description>Pieza de autor Lavamanos RB033 referencia SKU RB033. Acabados de lujo y garantía de 2 años.</g:description>
-      <g:link>https://disenotuespacio.com/product/prod-22-rb033</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_RB033_1.jpg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_RB033_2.jpg</g:additional_image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_RB033_3.jpg</g:additional_image_link>
+      <g:id>M06-80</g:id>
+      <g:title>Lavamanos en Piedra M06-80</g:title>
+      <g:description>Lavamanos en Piedra M06-80 (Ref. SKU: M06-80). Acabado Mármol Natural Pulido. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavamanos-m06-80</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796791541_lavamanos_en_piedra_m06-80_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_M06-80_1796060721047.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_M06-80_1796060721844.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>730260 COP</g:price>
-      <g:brand>Diseño Tu Espacio Collection</g:brand>
+      <g:price>890000 COP</g:price>
+      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
       <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
       <g:product_type>Lavamanos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
@@ -1836,11 +1895,28 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>AH60120040</g:id>
+      <g:title>Espejos AH60120040</g:title>
+      <g:description>Pieza de autor Espejos y cuadros AH60120040 referencia SKU AH60120040. Acabados de lujo y garantía de 60 años.</g:description>
+      <g:link>https://disenotuespacio.com/product/prod-81-ah60120040</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796793448_espejos_ah60120040_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_AH60120040_1792093847404.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_AH60120040_1792093847981.jpeg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>920000 COP</g:price>
+      <g:brand>Diseño Tu Espacio Collection</g:brand>
+      <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Mirrors</g:google_product_category>
+      <g:product_type>Espejos</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>5322</g:id>
       <g:title>Espejos modernos 5322</g:title>
       <g:description>Pieza de autor Espejos modernos 5322 referencia SKU 5322. Acabados de lujo y garantía de 30 años.</g:description>
       <g:link>https://disenotuespacio.com/product/prod-50-5322</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_5322_1792094138093.jpeg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796792648_espejos_modernos_5322_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_5322_1792094138093.jpeg</g:additional_image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_modernos_5322_1792094257939.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
@@ -1848,6 +1924,22 @@
       <g:brand>Diseño Tu Espacio Collection</g:brand>
       <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Mirrors</g:google_product_category>
       <g:product_type>Espejos</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>026-80-08+90</g:id>
+      <g:title>Lavamanos en Piedra 026-80-08+90</g:title>
+      <g:description>Lavamanos en Piedra 026-80-08+90 (Ref. SKU: 026-80-08+90). Acabado Piedra Texturizada. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavamanos-026-80-08-90</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796837182_lavamanos_en_piedra_026-80-08_90_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796790722_lavamanos_en_piedra_026-80-08_90_studio.webp</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_026-80-08_90_1796058254916.jpeg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>890000 COP</g:price>
+      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
+      <g:product_type>Lavamanos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -1864,21 +1956,6 @@
       <g:brand>Diseño Tu Espacio Collection</g:brand>
       <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Wallpaper</g:google_product_category>
       <g:product_type>Papel de Colgadura</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>026-80-08+90</g:id>
-      <g:title>Lavamanos en Piedra 026-80-08+90</g:title>
-      <g:description>Lavamanos en Piedra 026-80-08+90 (Ref. SKU: 026-80-08+90). Acabado Piedra Texturizada. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavamanos-026-80-08-90</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_026-80-08_90_1796058204378.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_026-80-08_90_1796058254916.jpeg</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>890000 COP</g:price>
-      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
-      <g:product_type>Lavamanos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -1916,7 +1993,7 @@
       <g:title>Lavamanos A524B-CBKUG04-M</g:title>
       <g:description>Pieza de autor Lavamanos A524AP01M referencia SKU A524AP01M. Acabados de lujo y garantía de 4 años.</g:description>
       <g:link>https://disenotuespacio.com/product/prod-24-a524ap01m</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A524BCBKUG04M_1.jpg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/studio_fcfbf8/A524B-CBKUG04-M_studio_1796614723957.jpg</g:image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A524BCBKUG04M_2.jpg</g:additional_image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A524BCBKUG04M_3.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
@@ -1928,18 +2005,18 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>AHR80001</g:id>
-      <g:title>Espejos AHR80001</g:title>
-      <g:description>Pieza de autor Espejos y cuadros AHR80001 referencia SKU AHR80001. Acabados de lujo y garantía de 68 años.</g:description>
-      <g:link>https://disenotuespacio.com/product/prod-89-ahr80001</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_AHR80001_1792009018407.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_AHR80001_1792009019216.jpeg</g:additional_image_link>
+      <g:id>064-60-102</g:id>
+      <g:title>Lavamanos en Piedra 064-60-102</g:title>
+      <g:description>Lavamanos en Piedra 064-60-102 (Ref. SKU: 064-60-102). Acabado Piedra Grafito Esculpida. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavamanos-064-60-102</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796790678_lavamanos_en_piedra_064-60-102_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_064-60-102_1796058537456.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>887188 COP</g:price>
-      <g:brand>Diseño Tu Espacio Collection</g:brand>
-      <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Mirrors</g:google_product_category>
-      <g:product_type>Espejos</g:product_type>
+      <g:price>890000 COP</g:price>
+      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
+      <g:product_type>Lavamanos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -1959,45 +2036,16 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>064-60-102</g:id>
-      <g:title>Lavamanos en Piedra 064-60-102</g:title>
-      <g:description>Lavamanos en Piedra 064-60-102 (Ref. SKU: 064-60-102). Acabado Piedra Grafito Esculpida. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavamanos-064-60-102</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_064-60-102_1796058398742.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_064-60-102_1796058537456.jpeg</g:additional_image_link>
+      <g:id>AHR80001</g:id>
+      <g:title>Espejos AHR80001</g:title>
+      <g:description>Pieza de autor Espejos y cuadros AHR80001 referencia SKU AHR80001. Acabados de lujo y garantía de 68 años.</g:description>
+      <g:link>https://disenotuespacio.com/product/prod-89-ahr80001</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796792608_espejos_ahr80001_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_AHR80001_1792009018407.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_AHR80001_1792009019216.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>890000 COP</g:price>
-      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
-      <g:product_type>Lavamanos</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>SWR80070</g:id>
-      <g:title>Espejos SWR80070</g:title>
-      <g:description>Pieza de autor Espejos y cuadros SWR80070 referencia SKU SWR80070. Acabados de lujo y garantía de 59 años.</g:description>
-      <g:link>https://disenotuespacio.com/product/prod-80-swr80070</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_SWR80070_1792012098205.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_SWR80070_1792012098909.jpeg</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>855503 COP</g:price>
-      <g:brand>Diseño Tu Espacio Collection</g:brand>
-      <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Mirrors</g:google_product_category>
-      <g:product_type>Espejos</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>AH60160050BK</g:id>
-      <g:title>Espejos  AH60160050BK</g:title>
-      <g:description>Pieza de autor Espejos y cuadros AH60160050BK referencia SKU AH60160050BK. Acabados de lujo y garantía de 66 años.</g:description>
-      <g:link>https://disenotuespacio.com/product/prod-87-ah60160050bk</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos__AH60160050BK_1792093204184.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos__AH60160050BK_1792093283486.jpeg</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>982612 COP</g:price>
+      <g:price>887188 COP</g:price>
       <g:brand>Diseño Tu Espacio Collection</g:brand>
       <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Mirrors</g:google_product_category>
       <g:product_type>Espejos</g:product_type>
@@ -2020,19 +2068,18 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>A739-P429M</g:id>
-      <g:title>Lavamanos A739-P429M</g:title>
-      <g:description>Pieza de autor Lavamanos A739P429M referencia SKU A739P429M. Acabados de lujo y garantía de 10 años.</g:description>
-      <g:link>https://disenotuespacio.com/product/prod-30-a739p429m</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A739P429M_1.jpg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A739P429M_2.jpg</g:additional_image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A739P429M_3.jpg</g:additional_image_link>
+      <g:id>AH60160050GD</g:id>
+      <g:title>Espejos  AH60160050GD</g:title>
+      <g:description>Pieza de autor Espejos y cuadros AH60160050GD referencia SKU AH60160050GD. Acabados de lujo y garantía de 67 años.</g:description>
+      <g:link>https://disenotuespacio.com/product/prod-88-ah60160050gd</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos__AH60160050GD_1792093743900.jpeg</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos__AH60160050GD_1792093744537.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>641772 COP</g:price>
+      <g:price>982612 COP</g:price>
       <g:brand>Diseño Tu Espacio Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
-      <g:product_type>Lavamanos</g:product_type>
+      <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Mirrors</g:google_product_category>
+      <g:product_type>Espejos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -2040,12 +2087,45 @@
       <g:title>Lavamanos en Piedra 063-60-36</g:title>
       <g:description>Lavamanos en Piedra 063-60-36 (Ref. SKU: 063-60-36). Acabado Piedra Monolítica. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
       <g:link>https://disenotuespacio.com/product/lavamanos-063-60-36</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_063-60-36_1796058579091.jpeg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796791114_lavamanos_en_piedra_063-60-36_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_063-60-36_1796058579091.jpeg</g:additional_image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_063-60-36_1796058579568.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
       <g:price>890000 COP</g:price>
       <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
+      <g:product_type>Lavamanos</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>SWR80070</g:id>
+      <g:title>Espejos SWR80070</g:title>
+      <g:description>Pieza de autor Espejos y cuadros SWR80070 referencia SKU SWR80070. Acabados de lujo y garantía de 59 años.</g:description>
+      <g:link>https://disenotuespacio.com/product/prod-80-swr80070</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796792623_espejos_swr80070_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_SWR80070_1792012098205.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_SWR80070_1792012098909.jpeg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>855503 COP</g:price>
+      <g:brand>Diseño Tu Espacio Collection</g:brand>
+      <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Mirrors</g:google_product_category>
+      <g:product_type>Espejos</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>A739-P429M</g:id>
+      <g:title>Lavamanos A739-P429M</g:title>
+      <g:description>Pieza de autor Lavamanos A739P429M referencia SKU A739P429M. Acabados de lujo y garantía de 10 años.</g:description>
+      <g:link>https://disenotuespacio.com/product/prod-30-a739p429m</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/studio_fcfbf8/A739-P429M_studio_1796614723957.jpg</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A739P429M_2.jpg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A739P429M_3.jpg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>641772 COP</g:price>
+      <g:brand>Diseño Tu Espacio Collection</g:brand>
       <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
       <g:product_type>Lavamanos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
@@ -2066,12 +2146,13 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>AH60160050GD</g:id>
-      <g:title>Espejos  AH60160050GD</g:title>
-      <g:description>Pieza de autor Espejos y cuadros AH60160050GD referencia SKU AH60160050GD. Acabados de lujo y garantía de 67 años.</g:description>
-      <g:link>https://disenotuespacio.com/product/prod-88-ah60160050gd</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos__AH60160050GD_1792093743900.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos__AH60160050GD_1792093744537.jpeg</g:additional_image_link>
+      <g:id>AH60160050BK</g:id>
+      <g:title>Espejos  AH60160050BK</g:title>
+      <g:description>Pieza de autor Espejos y cuadros AH60160050BK referencia SKU AH60160050BK. Acabados de lujo y garantía de 66 años.</g:description>
+      <g:link>https://disenotuespacio.com/product/prod-87-ah60160050bk</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796793227_espejos__ah60160050bk_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos__AH60160050BK_1792093204184.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos__AH60160050BK_1792093283486.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
       <g:price>982612 COP</g:price>
@@ -2132,7 +2213,8 @@
       <g:title>Cuadros HP100X1400923</g:title>
       <g:description>Pieza de autor Espejos y cuadros HP100X1400923 referencia SKU HP100X1400923. Acabados de lujo y garantía de 49 años.</g:description>
       <g:link>https://disenotuespacio.com/product/prod-70-hp100x1400923</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_HP100X1400923_1.jpg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796793175_cuadros_hp100x1400923_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_HP100X1400923_1.jpg</g:additional_image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_HP100X1400923_2.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
@@ -2147,7 +2229,7 @@
       <g:title>Lavamanos en Piedra 068-60-01</g:title>
       <g:description>Lavamanos en Piedra 068-60-01 (Ref. SKU: 068-60-01). Acabado Piedra Mármol Gris. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
       <g:link>https://disenotuespacio.com/product/lavamanos-068-60-01</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_068-60-01_1796059848270.jpeg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796790742_lavamanos_en_piedra_068-60-01_studio.webp</g:image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_068-60-01_1796059856291.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
@@ -2177,7 +2259,8 @@
       <g:title>Cuadros GY50X1501601</g:title>
       <g:description>Pieza de autor Espejos y cuadros GY50X1501601 referencia SKU GY50X1501601. Acabados de lujo y garantía de 52 años.</g:description>
       <g:link>https://disenotuespacio.com/product/prod-73-gy50x1501601</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_GY50X1501601_1.jpg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796792960_cuadros_gy50x1501601_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_GY50X1501601_1.jpg</g:additional_image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_GY50X1501601_2.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
@@ -2192,7 +2275,7 @@
       <g:title>Lavamanos en Piedra 006-60-01</g:title>
       <g:description>Lavamanos en Piedra 006-60-01 (Ref. SKU: 006-60-01). Acabado Piedra Caliza Blanca. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
       <g:link>https://disenotuespacio.com/product/lavamanos-006-60-01</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_006-60-01_1796058615089.jpeg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796790892_lavamanos_en_piedra_006-60-01_studio.webp</g:image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_006-60-01_1796058615518.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
@@ -2249,21 +2332,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>AHR80006GD</g:id>
-      <g:title>Espejos  AHR80006GD</g:title>
-      <g:description>Pieza de autor Espejos y cuadros AHR80006GD referencia SKU AHR80006GD. Acabados de lujo y garantía de 69 años.</g:description>
-      <g:link>https://disenotuespacio.com/product/prod-90-ahr80006gd</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos__AHR80006GD_1792100214224.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos__AHR80006GD_1792100666334.jpeg</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>697287 COP</g:price>
-      <g:brand>Diseño Tu Espacio Collection</g:brand>
-      <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Mirrors</g:google_product_category>
-      <g:product_type>Espejos</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>GY-77X117-1589</g:id>
       <g:title>Cuadros GY77X1171589</g:title>
       <g:description>Pieza de autor Espejos y cuadros GY77X1171589 referencia SKU GY77X1171589. Acabados de lujo y garantía de 54 años.</g:description>
@@ -2279,11 +2347,28 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>AHR80006GD</g:id>
+      <g:title>Espejos  AHR80006GD</g:title>
+      <g:description>Pieza de autor Espejos y cuadros AHR80006GD referencia SKU AHR80006GD. Acabados de lujo y garantía de 69 años.</g:description>
+      <g:link>https://disenotuespacio.com/product/prod-90-ahr80006gd</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796792242_espejos__ahr80006gd_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos__AHR80006GD_1792100214224.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos__AHR80006GD_1792100666334.jpeg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>697287 COP</g:price>
+      <g:brand>Diseño Tu Espacio Collection</g:brand>
+      <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Mirrors</g:google_product_category>
+      <g:product_type>Espejos</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>400A-ROSE</g:id>
       <g:title>Lavamanos 400A-ROSE</g:title>
       <g:description>Lavamanos 400A-ROSE (Ref. SKU: 400A-ROSE). Acabado Oro Rosa / Cobre. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.</g:description>
       <g:link>https://disenotuespacio.com/product/lavamanos-400a-rose</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/studio_fcfbf8/400A-ROSE_studio_1796408746045.jpg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796792581_lavamanos_400a-rose_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/studio_fcfbf8/400A-ROSE_studio_1796408746045.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
       <g:price>890000 COP</g:price>
@@ -2297,7 +2382,8 @@
       <g:title>Espejos AH60160045BK</g:title>
       <g:description>Pieza de autor Espejos y cuadros AH60160045BK referencia SKU AH60160045BK. Acabados de lujo y garantía de 58 años.</g:description>
       <g:link>https://disenotuespacio.com/product/prod-79-ah60160045bk</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_AH60160045BK_1792159219367.jpeg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796793422_espejos_ah60160045bk_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_AH60160045BK_1792159219367.jpeg</g:additional_image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos_AH60160045BK_1792159220263.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
@@ -2305,36 +2391,6 @@
       <g:brand>Diseño Tu Espacio Collection</g:brand>
       <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Mirrors</g:google_product_category>
       <g:product_type>Espejos</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>GY-77X117-1594</g:id>
-      <g:title>Cuadros GY77X1171594</g:title>
-      <g:description>Pieza de autor Espejos y cuadros GY77X1171594 referencia SKU GY77X1171594. Acabados de lujo y garantía de 56 años.</g:description>
-      <g:link>https://disenotuespacio.com/product/prod-77-gy77x1171594</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_GY77X1171594_1.jpg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_GY77X1171594_2.jpg</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>604685 COP</g:price>
-      <g:brand>Diseño Tu Espacio Collection</g:brand>
-      <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Artwork &gt; Posters, Prints, &amp; Visual Artwork</g:google_product_category>
-      <g:product_type>Cuadros</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>400A-GOLD</g:id>
-      <g:title>Lavamanos 400A-GOLD</g:title>
-      <g:description>Lavamanos 400A-GOLD (Ref. SKU: 400A-GOLD). Acabado Dorado Cepillado. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.</g:description>
-      <g:link>https://disenotuespacio.com/product/lavamanos-400a-gold</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/studio_fcfbf8/400A-GOLD_studio_1796408746045.jpg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_400A-GOLD_1795881815152.jpeg</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>890000 COP</g:price>
-      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
-      <g:product_type>Lavamanos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -2387,7 +2443,8 @@
       <g:title>Lavamanos en Piedra 041-60-83</g:title>
       <g:description>Lavamanos en Piedra 041-60-83 (Ref. SKU: 041-60-83). Acabado Piedra Natural Crema. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.</g:description>
       <g:link>https://disenotuespacio.com/product/lavamanos-041-60-83</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_041-60-83_1796058292386.jpeg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796791099_lavamanos_en_piedra_041-60-83_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_041-60-83_1796058292386.jpeg</g:additional_image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_en_Piedra_041-60-83_1796058292935.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
@@ -2395,6 +2452,38 @@
       <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
       <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
       <g:product_type>Lavamanos</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>400A-GOLD</g:id>
+      <g:title>Lavamanos 400A-GOLD</g:title>
+      <g:description>Lavamanos 400A-GOLD (Ref. SKU: 400A-GOLD). Acabado Dorado Cepillado. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.</g:description>
+      <g:link>https://disenotuespacio.com/product/lavamanos-400a-gold</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796792318_lavamanos_400a-gold_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/studio_fcfbf8/400A-GOLD_studio_1796408746045.jpg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Lavamanos_400A-GOLD_1795881815152.jpeg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>890000 COP</g:price>
+      <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
+      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
+      <g:product_type>Lavamanos</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>GY-77X117-1594</g:id>
+      <g:title>Cuadros GY77X1171594</g:title>
+      <g:description>Pieza de autor Espejos y cuadros GY77X1171594 referencia SKU GY77X1171594. Acabados de lujo y garantía de 56 años.</g:description>
+      <g:link>https://disenotuespacio.com/product/prod-77-gy77x1171594</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796792948_cuadros_gy77x1171594_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_GY77X1171594_1.jpg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_GY77X1171594_2.jpg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>604685 COP</g:price>
+      <g:brand>Diseño Tu Espacio Collection</g:brand>
+      <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Artwork &gt; Posters, Prints, &amp; Visual Artwork</g:google_product_category>
+      <g:product_type>Cuadros</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -2413,17 +2502,18 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>A585A-P01M</g:id>
-      <g:title>Lavamanos A585A-P01M</g:title>
-      <g:description>Pieza de autor Lavamanos A585AP01M referencia SKU A585AP01M. Acabados de lujo y garantía de 3 años.</g:description>
-      <g:link>https://disenotuespacio.com/product/prod-23-a585ap01m</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A585AP01M_1.jpg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A585AP01M_2.jpg</g:additional_image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A585AP01M_3.jpg</g:additional_image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A585AP01M_4.jpg</g:additional_image_link>
+      <g:id>A787-GGCBK09</g:id>
+      <g:title>Lavamanos A787-GGCBK09</g:title>
+      <g:description>Pieza de autor Lavamanos A787GGCBK09 referencia SKU A787GGCBK09. Acabados de lujo y garantía de 14 años.</g:description>
+      <g:link>https://disenotuespacio.com/product/prod-34-a787ggcbk09</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796792834_lavamanos_a787-ggcbk09_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796792767_lavamanos_a787-ggcbk09_studio.webp</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A787GGCBK09_1.jpg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A787GGCBK09_2.jpg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A787GGCBK09_3.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>536888 COP</g:price>
+      <g:price>790663 COP</g:price>
       <g:brand>Diseño Tu Espacio Collection</g:brand>
       <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
       <g:product_type>Lavamanos</g:product_type>
@@ -2489,34 +2579,20 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>A787-GGCBK09</g:id>
-      <g:title>Lavamanos A787-GGCBK09</g:title>
-      <g:description>Pieza de autor Lavamanos A787GGCBK09 referencia SKU A787GGCBK09. Acabados de lujo y garantía de 14 años.</g:description>
-      <g:link>https://disenotuespacio.com/product/prod-34-a787ggcbk09</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A787GGCBK09_1.jpg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A787GGCBK09_2.jpg</g:additional_image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A787GGCBK09_3.jpg</g:additional_image_link>
+      <g:id>A585A-P01M</g:id>
+      <g:title>Lavamanos A585A-P01M</g:title>
+      <g:description>Pieza de autor Lavamanos A585AP01M referencia SKU A585AP01M. Acabados de lujo y garantía de 3 años.</g:description>
+      <g:link>https://disenotuespacio.com/product/prod-23-a585ap01m</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/studio_fcfbf8/A585A-P01M_studio_1796614723957.jpg</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A585AP01M_2.jpg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A585AP01M_3.jpg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A585AP01M_4.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>790663 COP</g:price>
+      <g:price>536888 COP</g:price>
       <g:brand>Diseño Tu Espacio Collection</g:brand>
       <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
       <g:product_type>Lavamanos</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>AH60160051GD</g:id>
-      <g:title>Espejos  AH60160051GD</g:title>
-      <g:description>Pieza de autor Espejos y cuadros AH60160051GD referencia SKU AH60160051GD. Acabados de lujo y garantía de 65 años.</g:description>
-      <g:link>https://disenotuespacio.com/product/prod-86-ah60160051gd</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos__AH60160051GD_1792009499521.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos__AH60160051GD_1792009500746.jpeg</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>982612 COP</g:price>
-      <g:brand>Diseño Tu Espacio Collection</g:brand>
-      <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Mirrors</g:google_product_category>
-      <g:product_type>Espejos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -2532,6 +2608,22 @@
       <g:brand>Diseño Tu Espacio Collection</g:brand>
       <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Wallpaper</g:google_product_category>
       <g:product_type>Revestimientos</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>AH60160051GD</g:id>
+      <g:title>Espejos  AH60160051GD</g:title>
+      <g:description>Pieza de autor Espejos y cuadros AH60160051GD referencia SKU AH60160051GD. Acabados de lujo y garantía de 65 años.</g:description>
+      <g:link>https://disenotuespacio.com/product/prod-86-ah60160051gd</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796793248_espejos__ah60160051gd_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos__AH60160051GD_1792009499521.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos__AH60160051GD_1792009500746.jpeg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>982612 COP</g:price>
+      <g:brand>Diseño Tu Espacio Collection</g:brand>
+      <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Mirrors</g:google_product_category>
+      <g:product_type>Espejos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -2599,7 +2691,7 @@
       <g:title>Lavamanos A787-CDGR-M</g:title>
       <g:description>Pieza de autor Lavamanos A787CDGRM referencia SKU A787CDGRM. Acabados de lujo y garantía de 17 años.</g:description>
       <g:link>https://disenotuespacio.com/product/prod-37-a787cdgrm</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A787CDGRM_1.jpg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/studio_fcfbf8/A787-CDGR-M_studio_1796614723957.jpg</g:image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A787CDGRM_2.jpg</g:additional_image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A787CDGRM_3.jpg</g:additional_image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A787CDGRM_4.jpg</g:additional_image_link>
@@ -2627,6 +2719,22 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>AH60120037BK</g:id>
+      <g:title>Espejos  AH60120037BK</g:title>
+      <g:description>Pieza de autor Espejos y cuadros AH60120037BK referencia SKU AH60120037BK. Acabados de lujo y garantía de 62 años.</g:description>
+      <g:link>https://disenotuespacio.com/product/prod-83-ah60120037bk</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796793268_espejos__ah60120037bk_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos__AH60120037BK_1792159353786.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos__AH60120037BK_1792159354317.jpeg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>920000 COP</g:price>
+      <g:brand>Diseño Tu Espacio Collection</g:brand>
+      <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Mirrors</g:google_product_category>
+      <g:product_type>Espejos</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>Espejo moderno SF021</g:id>
       <g:title>Espejo moderno SF021</g:title>
       <g:description>sf021</g:description>
@@ -2636,21 +2744,6 @@
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
       <g:price>944126 COP</g:price>
-      <g:brand>Diseño Tu Espacio Collection</g:brand>
-      <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Mirrors</g:google_product_category>
-      <g:product_type>Espejos</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>AH60120037BK</g:id>
-      <g:title>Espejos  AH60120037BK</g:title>
-      <g:description>Pieza de autor Espejos y cuadros AH60120037BK referencia SKU AH60120037BK. Acabados de lujo y garantía de 62 años.</g:description>
-      <g:link>https://disenotuespacio.com/product/prod-83-ah60120037bk</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos__AH60120037BK_1792159353786.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos__AH60120037BK_1792159354317.jpeg</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>920000 COP</g:price>
       <g:brand>Diseño Tu Espacio Collection</g:brand>
       <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Mirrors</g:google_product_category>
       <g:product_type>Espejos</g:product_type>
@@ -2716,17 +2809,17 @@ Garantía de 1 año: Ofrece respaldo durante el primer año de compra.</g:descri
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>A712-CA52M</g:id>
-      <g:title>Lavamanos A712-CA52M</g:title>
-      <g:description>Pieza de autor Lavamanos A712CA52M referencia SKU A712CA52M. Acabados de lujo y garantía de 18 años.</g:description>
-      <g:link>https://disenotuespacio.com/product/prod-38-a712ca52m</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A712CA52M_1.jpg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A712CA52M_2.jpg</g:additional_image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A712CA52M_3.jpg</g:additional_image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A712CA52M_4.jpg</g:additional_image_link>
+      <g:id>A725-CA42</g:id>
+      <g:title>Lavamanos A725-CA42</g:title>
+      <g:description>Pieza de autor Lavamanos A725CA42 referencia SKU A725CA42. Acabados de lujo y garantía de 1 años.</g:description>
+      <g:link>https://disenotuespacio.com/product/prod-21-a725ca42</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796792867_lavamanos_a725-ca42_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A725CA42_1.jpg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A725CA42_2.jpg</g:additional_image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A725CA42_3.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>662309 COP</g:price>
+      <g:price>705949 COP</g:price>
       <g:brand>Diseño Tu Espacio Collection</g:brand>
       <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
       <g:product_type>Lavamanos</g:product_type>
@@ -2737,7 +2830,8 @@ Garantía de 1 año: Ofrece respaldo durante el primer año de compra.</g:descri
       <g:title>Espejos  AH60160045GD</g:title>
       <g:description>Pieza de autor Espejos y cuadros AH60160045GD referencia SKU AH60160045GD. Acabados de lujo y garantía de 57 años.</g:description>
       <g:link>https://disenotuespacio.com/product/prod-78-ah60160045gd</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos__AH60160045GD_1792159317224.jpeg</g:image_link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/studio/1796792635_espejos__ah60160045gd_studio.webp</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos__AH60160045GD_1792159317224.jpeg</g:additional_image_link>
       <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Espejos__AH60160045GD_1792159318059.jpeg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
@@ -2759,22 +2853,6 @@ Garantía de 1 año: Ofrece respaldo durante el primer año de compra.</g:descri
       <g:brand>Diseño Tu Espacio Collection</g:brand>
       <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Mirrors</g:google_product_category>
       <g:product_type>Espejos</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>A725-CA42</g:id>
-      <g:title>Lavamanos A725-CA42</g:title>
-      <g:description>Pieza de autor Lavamanos A725CA42 referencia SKU A725CA42. Acabados de lujo y garantía de 1 años.</g:description>
-      <g:link>https://disenotuespacio.com/product/prod-21-a725ca42</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A725CA42_1.jpg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A725CA42_2.jpg</g:additional_image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/sync_A725CA42_3.jpg</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>705949 COP</g:price>
-      <g:brand>Diseño Tu Espacio Collection</g:brand>
-      <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
-      <g:product_type>Lavamanos</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
   </channel>
