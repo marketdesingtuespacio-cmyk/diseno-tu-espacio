@@ -604,450 +604,555 @@
     "name": "Lavamanos A725-CA42",
     "slug": "prod-21-a725ca42",
     "sku": "A725-CA42",
-    "brand_collection": "Diseño Tu Espacio Collection",
+    "brand_collection": "Diseño Tu Espacio Bath Collection",
     "category": "Lavamanos",
     "style": "Contemporáneo",
     "price": 705949,
-    "original_price": 400000,
+    "original_price": null,
     "stock": 15,
     "warehouse_stock": 5,
     "store_stock": 5,
     "web_stock": 5,
     "boxes_count": 2,
-    "warranty": "1 años",
+    "warranty": "6 meses",
     "inventory_status": "Disponible",
     "is_featured": false,
     "images": [
       "/images/cat_mesa_1787548081162.jpg",
       "/images/cat_mesa_portrait_1787589762766.jpg"
     ],
-    "colors": [],
-    "dimensions": "370x370x130 mm",
-    "materials": "Art Basin | Outside Glossy Black + 1/3 Gilding Gold, Inside Gold",
-    "description": "Pieza de autor Lavamanos A725CA42 referencia SKU A725CA42. Acabados de lujo y garantía de 1 años.",
+    "colors": [
+      {
+        "hex": "#B8972E",
+        "name": "Negro y Dorado"
+      }
+    ],
+    "dimensions": "370 x 370 x 130 mm",
+    "materials": "Cerámica Artística Vitrificada — Exterior Negro Brillante con Detalle Dorado, Interior Dorado",
+    "description": "Lavamanos A725-CA42 (Ref. SKU: A725-CA42). Acabado Negro Brillante y Dorado. Medidas: 370 x 370 x 130 mm. Lavamanos de sobreponer de diseño arquitectónico con alta durabilidad y fácil mantenimiento. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-09-16 10:00",
     "wholesale_price": 423569,
-    "wholesale_min_qty": 2
+    "wholesale_min_qty": 2,
+    "care_instructions": "Limpiar con paño de microfibra suave, agua tibia y jabón neutro. Evitar esponjas metálicas, polvos abrasivos, cloro concentrado o ácidos fuertes para preservar el esmalte y el acabado metálico/mate.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "prod-csv-22",
     "name": "Lavamanos RB033",
     "slug": "prod-22-rb033",
     "sku": "RB033",
-    "brand_collection": "Diseño Tu Espacio Collection",
+    "brand_collection": "Diseño Tu Espacio Bath Collection",
     "category": "Lavamanos",
     "style": "Contemporáneo",
     "price": 730260,
-    "original_price": 400000,
+    "original_price": null,
     "stock": 14,
     "warehouse_stock": 5,
     "store_stock": 5,
     "web_stock": 4,
     "boxes_count": 2,
-    "warranty": "2 años",
+    "warranty": "6 meses",
     "inventory_status": "Disponible",
     "is_featured": false,
     "images": [
       "/images/cat_mesa_1787548081162.jpg",
       "/images/cat_mesa_portrait_1787589762766.jpg"
     ],
-    "colors": [],
-    "dimensions": "395x395x140 mm",
-    "materials": "Resin Basin | Matt Marble",
-    "description": "Pieza de autor Lavamanos RB033 referencia SKU RB033. Acabados de lujo y garantía de 2 años.",
+    "colors": [
+      {
+        "hex": "#D9D6D0",
+        "name": "Mármol Mate"
+      }
+    ],
+    "dimensions": "395 x 395 x 140 mm",
+    "materials": "Resina Arquitectónica — Mármol Mate",
+    "description": "Lavamanos RB033 (Ref. SKU: RB033). Acabado Mármol Mate en Resina. Medidas: 395 x 395 x 140 mm. Lavamanos de sobreponer de diseño arquitectónico con alta durabilidad y fácil mantenimiento. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-09-16 10:00",
     "wholesale_price": 387038,
-    "wholesale_min_qty": 2
+    "wholesale_min_qty": 2,
+    "care_instructions": "Limpiar con paño de microfibra suave, agua tibia y jabón neutro. Evitar esponjas metálicas, polvos abrasivos, cloro concentrado o ácidos fuertes para preservar el esmalte y el acabado metálico/mate.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "prod-csv-23",
     "name": "Lavamanos A585A-P01M",
     "slug": "prod-23-a585ap01m",
     "sku": "A585A-P01M",
-    "brand_collection": "Diseño Tu Espacio Collection",
+    "brand_collection": "Diseño Tu Espacio Bath Collection",
     "category": "Lavamanos",
     "style": "Contemporáneo",
     "price": 536888,
-    "original_price": 400000,
+    "original_price": null,
     "stock": 15,
     "warehouse_stock": 5,
     "store_stock": 5,
     "web_stock": 5,
     "boxes_count": 2,
-    "warranty": "3 años",
+    "warranty": "6 meses",
     "inventory_status": "Disponible",
     "is_featured": false,
     "images": [
       "/images/cat_mesa_1787548081162.jpg",
       "/images/cat_mesa_portrait_1787589762766.jpg"
     ],
-    "colors": [],
-    "dimensions": "600x380x130 mm",
-    "materials": "Art Basin | Matt Marble Color P01M",
-    "description": "Pieza de autor Lavamanos A585AP01M referencia SKU A585AP01M. Acabados de lujo y garantía de 3 años.",
+    "colors": [
+      {
+        "hex": "#D6D3CD",
+        "name": "Mármol Mate"
+      }
+    ],
+    "dimensions": "600 x 380 x 130 mm",
+    "materials": "Cerámica Artística Vitrificada — Mármol Mate P01M",
+    "description": "Lavamanos A585A-P01M (Ref. SKU: A585A-P01M). Acabado Mármol Mate P01M. Medidas: 600 x 380 x 130 mm. Lavamanos de sobreponer de diseño arquitectónico con alta durabilidad y fácil mantenimiento. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-09-16 10:00",
     "wholesale_price": 322133,
-    "wholesale_min_qty": 2
+    "wholesale_min_qty": 2,
+    "care_instructions": "Limpiar con paño de microfibra suave, agua tibia y jabón neutro. Evitar esponjas metálicas, polvos abrasivos, cloro concentrado o ácidos fuertes para preservar el esmalte y el acabado metálico/mate.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "prod-csv-24",
     "name": "Lavamanos A524B-CBKUG04-M",
     "slug": "prod-24-a524ap01m",
     "sku": "A524B-CBKUG04-M",
-    "brand_collection": "Diseño Tu Espacio Collection",
+    "brand_collection": "Diseño Tu Espacio Bath Collection",
     "category": "Lavamanos",
     "style": "Contemporáneo",
     "price": 559055,
-    "original_price": 400000,
+    "original_price": null,
     "stock": 15,
     "warehouse_stock": 5,
     "store_stock": 5,
     "web_stock": 5,
     "boxes_count": 2,
-    "warranty": "4 años",
+    "warranty": "6 meses",
     "inventory_status": "Disponible",
     "is_featured": false,
     "images": [
       "/images/cat_mesa_1787548081162.jpg",
       "/images/cat_mesa_portrait_1787589762766.jpg"
     ],
-    "colors": [],
-    "dimensions": "360x360x125 mm",
-    "materials": "Art Basin | Matt Black With Underglaze",
-    "description": "Pieza de autor Lavamanos A524AP01M referencia SKU A524AP01M. Acabados de lujo y garantía de 4 años.",
+    "colors": [
+      {
+        "hex": "#1C1C1C",
+        "name": "Negro Mate"
+      }
+    ],
+    "dimensions": "360 x 360 x 125 mm",
+    "materials": "Cerámica Artística Vitrificada — Negro Mate con Bajo Esmalte",
+    "description": "Lavamanos A524B-CBKUG04-M (Ref. SKU: A524B-CBKUG04-M). Acabado Negro Mate con Bajo Esmalte. Medidas: 360 x 360 x 125 mm. Lavamanos de sobreponer de diseño arquitectónico con alta durabilidad y fácil mantenimiento. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-09-16 10:00",
     "wholesale_price": 335433,
-    "wholesale_min_qty": 2
+    "wholesale_min_qty": 2,
+    "care_instructions": "Limpiar con paño de microfibra suave, agua tibia y jabón neutro. Evitar esponjas metálicas, polvos abrasivos, cloro concentrado o ácidos fuertes para preservar el esmalte y el acabado metálico/mate.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "prod-csv-25",
     "name": "Lavamanos A691-CBKUG04-M",
     "slug": "prod-25-a691cbkug04m",
     "sku": "A691-CBKUG04-M",
-    "brand_collection": "Diseño Tu Espacio Collection",
+    "brand_collection": "Diseño Tu Espacio Bath Collection",
     "category": "Lavamanos",
     "style": "Contemporáneo",
     "price": 739321,
-    "original_price": 400000,
+    "original_price": null,
     "stock": 15,
     "warehouse_stock": 5,
     "store_stock": 5,
     "web_stock": 5,
     "boxes_count": 2,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Disponible",
     "is_featured": false,
     "images": [
       "/images/cat_mesa_1787548081162.jpg",
       "/images/cat_mesa_portrait_1787589762766.jpg"
     ],
-    "colors": [],
-    "dimensions": "500x360x140 mm",
-    "materials": "Art Basin | Matt Black With Underglaze",
-    "description": "Pieza de autor Lavamanos A691CBKUG04M referencia SKU A691CBKUG04M. Acabados de lujo y garantía de 5 años.",
+    "colors": [
+      {
+        "hex": "#1C1C1C",
+        "name": "Negro Mate"
+      }
+    ],
+    "dimensions": "500 x 360 x 140 mm",
+    "materials": "Cerámica Artística Vitrificada — Negro Mate con Bajo Esmalte",
+    "description": "Lavamanos A691-CBKUG04-M (Ref. SKU: A691-CBKUG04-M). Acabado Negro Mate con Bajo Esmalte. Medidas: 500 x 360 x 140 mm. Lavamanos de sobreponer de diseño arquitectónico con alta durabilidad y fácil mantenimiento. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-09-16 10:00",
     "wholesale_price": 443593,
-    "wholesale_min_qty": 2
+    "wholesale_min_qty": 2,
+    "care_instructions": "Limpiar con paño de microfibra suave, agua tibia y jabón neutro. Evitar esponjas metálicas, polvos abrasivos, cloro concentrado o ácidos fuertes para preservar el esmalte y el acabado metálico/mate.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "prod-csv-26",
     "name": "Lavamanos A707-CUG20-M",
     "slug": "prod-26-a707cug20m",
     "sku": "A707-CUG20-M",
-    "brand_collection": "Diseño Tu Espacio Collection",
+    "brand_collection": "Diseño Tu Espacio Bath Collection",
     "category": "Lavamanos",
     "style": "Contemporáneo",
     "price": 628937,
-    "original_price": 400000,
+    "original_price": null,
     "stock": 15,
     "warehouse_stock": 5,
     "store_stock": 5,
     "web_stock": 5,
     "boxes_count": 2,
-    "warranty": "6 años",
+    "warranty": "6 meses",
     "inventory_status": "Disponible",
     "is_featured": false,
     "images": [
       "/images/cat_mesa_1787548081162.jpg",
       "/images/cat_mesa_portrait_1787589762766.jpg"
     ],
-    "colors": [],
-    "dimensions": "370x370x135 mm",
-    "materials": "Art Basin | Matt White With Underglaze",
-    "description": "Pieza de autor Lavamanos A707CUG20M referencia SKU A707CUG20M. Acabados de lujo y garantía de 6 años.",
+    "colors": [
+      {
+        "hex": "#F3F2EE",
+        "name": "Blanco Mate"
+      }
+    ],
+    "dimensions": "370 x 370 x 135 mm",
+    "materials": "Cerámica Artística Vitrificada — Blanco Mate con Bajo Esmalte",
+    "description": "Lavamanos A707-CUG20-M (Ref. SKU: A707-CUG20-M). Acabado Blanco Mate con Bajo Esmalte. Medidas: 370 x 370 x 135 mm. Lavamanos de sobreponer de diseño arquitectónico con alta durabilidad y fácil mantenimiento. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-09-15 10:00",
     "wholesale_price": 377362,
-    "wholesale_min_qty": 2
+    "wholesale_min_qty": 2,
+    "care_instructions": "Limpiar con paño de microfibra suave, agua tibia y jabón neutro. Evitar esponjas metálicas, polvos abrasivos, cloro concentrado o ácidos fuertes para preservar el esmalte y el acabado metálico/mate.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "prod-csv-27",
     "name": "Lavamanos A709-CUG01-M",
     "slug": "prod-27-a709cug01m",
     "sku": "A709-CUG01-M",
-    "brand_collection": "Diseño Tu Espacio Collection",
+    "brand_collection": "Diseño Tu Espacio Bath Collection",
     "category": "Lavamanos",
     "style": "Contemporáneo",
     "price": 680278,
-    "original_price": 400000,
+    "original_price": null,
     "stock": 15,
     "warehouse_stock": 5,
     "store_stock": 5,
     "web_stock": 5,
     "boxes_count": 2,
-    "warranty": "7 años",
+    "warranty": "6 meses",
     "inventory_status": "Disponible",
     "is_featured": false,
     "images": [
       "/images/cat_mesa_1787548081162.jpg",
       "/images/cat_mesa_portrait_1787589762766.jpg"
     ],
-    "colors": [],
-    "dimensions": "500x370x135 mm",
-    "materials": "Art Basin | Matt White With Underglaze",
-    "description": "Pieza de autor Lavamanos A709CUG01M referencia SKU A709CUG01M. Acabados de lujo y garantía de 7 años.",
+    "colors": [
+      {
+        "hex": "#F3F2EE",
+        "name": "Blanco Mate"
+      }
+    ],
+    "dimensions": "500 x 370 x 135 mm",
+    "materials": "Cerámica Artística Vitrificada — Blanco Mate con Bajo Esmalte",
+    "description": "Lavamanos A709-CUG01-M (Ref. SKU: A709-CUG01-M). Acabado Blanco Mate con Bajo Esmalte. Medidas: 500 x 370 x 135 mm. Lavamanos de sobreponer de diseño arquitectónico con alta durabilidad y fácil mantenimiento. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-09-15 10:00",
     "wholesale_price": 408167,
-    "wholesale_min_qty": 2
+    "wholesale_min_qty": 2,
+    "care_instructions": "Limpiar con paño de microfibra suave, agua tibia y jabón neutro. Evitar esponjas metálicas, polvos abrasivos, cloro concentrado o ácidos fuertes para preservar el esmalte y el acabado metálico/mate.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "prod-csv-28",
     "name": "Lavamanos A706-CUG04-M",
     "slug": "prod-28-a706cug04m",
     "sku": "A706-CUG04-M",
-    "brand_collection": "Diseño Tu Espacio Collection",
+    "brand_collection": "Diseño Tu Espacio Bath Collection",
     "category": "Lavamanos",
     "style": "Contemporáneo",
     "price": 662309,
-    "original_price": 400000,
+    "original_price": null,
     "stock": 15,
     "warehouse_stock": 5,
     "store_stock": 5,
     "web_stock": 5,
     "boxes_count": 2,
-    "warranty": "8 años",
+    "warranty": "6 meses",
     "inventory_status": "Disponible",
     "is_featured": false,
     "images": [
       "/images/cat_mesa_1787548081162.jpg",
       "/images/cat_mesa_portrait_1787589762766.jpg"
     ],
-    "colors": [],
-    "dimensions": "500x370x135 mm",
-    "materials": "Art Basin | Matt White With Underglaze",
-    "description": "Pieza de autor Lavamanos A706CUG04M referencia SKU A706CUG04M. Acabados de lujo y garantía de 8 años.",
+    "colors": [
+      {
+        "hex": "#F3F2EE",
+        "name": "Blanco Mate"
+      }
+    ],
+    "dimensions": "500 x 370 x 135 mm",
+    "materials": "Cerámica Artística Vitrificada — Blanco Mate con Bajo Esmalte",
+    "description": "Lavamanos A706-CUG04-M (Ref. SKU: A706-CUG04-M). Acabado Blanco Mate con Bajo Esmalte. Medidas: 500 x 370 x 135 mm. Lavamanos de sobreponer de diseño arquitectónico con alta durabilidad y fácil mantenimiento. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-09-15 10:00",
     "wholesale_price": 397385,
-    "wholesale_min_qty": 2
+    "wholesale_min_qty": 2,
+    "care_instructions": "Limpiar con paño de microfibra suave, agua tibia y jabón neutro. Evitar esponjas metálicas, polvos abrasivos, cloro concentrado o ácidos fuertes para preservar el esmalte y el acabado metálico/mate.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "prod-csv-29",
     "name": "Lavamanos A787-P45M",
     "slug": "prod-29-a787p45m",
     "sku": "A787-P45M",
-    "brand_collection": "Diseño Tu Espacio Collection",
+    "brand_collection": "Diseño Tu Espacio Bath Collection",
     "category": "Lavamanos",
     "style": "Contemporáneo",
     "price": 603266,
-    "original_price": 400000,
+    "original_price": null,
     "stock": 14,
     "warehouse_stock": 5,
     "store_stock": 5,
     "web_stock": 4,
     "boxes_count": 2,
-    "warranty": "9 años",
+    "warranty": "6 meses",
     "inventory_status": "Disponible",
     "is_featured": false,
     "images": [
       "/images/cat_mesa_1787548081162.jpg",
       "/images/cat_mesa_portrait_1787589762766.jpg"
     ],
-    "colors": [],
-    "dimensions": "380x380x145 mm",
-    "materials": "Art Basin | Matt Marble Color P45M",
-    "description": "Pieza de autor Lavamanos A787P45M referencia SKU A787P45M. Acabados de lujo y garantía de 9 años.",
+    "colors": [
+      {
+        "hex": "#CFCAC2",
+        "name": "Mármol Mate"
+      }
+    ],
+    "dimensions": "380 x 380 x 145 mm",
+    "materials": "Cerámica Artística Vitrificada — Mármol Mate P45M",
+    "description": "Lavamanos A787-P45M (Ref. SKU: A787-P45M). Acabado Mármol Mate P45M. Medidas: 380 x 380 x 145 mm. Lavamanos de sobreponer de diseño arquitectónico con alta durabilidad y fácil mantenimiento. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-09-15 10:00",
     "wholesale_price": 361959,
-    "wholesale_min_qty": 2
+    "wholesale_min_qty": 2,
+    "care_instructions": "Limpiar con paño de microfibra suave, agua tibia y jabón neutro. Evitar esponjas metálicas, polvos abrasivos, cloro concentrado o ácidos fuertes para preservar el esmalte y el acabado metálico/mate.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "prod-csv-30",
     "name": "Lavamanos A739-P429M",
     "slug": "prod-30-a739p429m",
     "sku": "A739-P429M",
-    "brand_collection": "Diseño Tu Espacio Collection",
+    "brand_collection": "Diseño Tu Espacio Bath Collection",
     "category": "Lavamanos",
     "style": "Contemporáneo",
     "price": 641772,
-    "original_price": 400000,
+    "original_price": null,
     "stock": 15,
     "warehouse_stock": 5,
     "store_stock": 5,
     "web_stock": 5,
     "boxes_count": 2,
-    "warranty": "10 años",
+    "warranty": "6 meses",
     "inventory_status": "Disponible",
     "is_featured": false,
     "images": [
       "/images/cat_mesa_1787548081162.jpg",
       "/images/cat_mesa_portrait_1787589762766.jpg"
     ],
-    "colors": [],
-    "dimensions": "500x340x145 mm",
-    "materials": "Art Basin | Matt Marble Color P429M",
-    "description": "Pieza de autor Lavamanos A739P429M referencia SKU A739P429M. Acabados de lujo y garantía de 10 años.",
+    "colors": [
+      {
+        "hex": "#C8C3BA",
+        "name": "Mármol Mate"
+      }
+    ],
+    "dimensions": "500 x 340 x 145 mm",
+    "materials": "Cerámica Artística Vitrificada — Mármol Mate P429M",
+    "description": "Lavamanos A739-P429M (Ref. SKU: A739-P429M). Acabado Mármol Mate P429M. Medidas: 500 x 340 x 145 mm. Lavamanos de sobreponer de diseño arquitectónico con alta durabilidad y fácil mantenimiento. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-09-15 10:00",
     "wholesale_price": 385063,
-    "wholesale_min_qty": 2
+    "wholesale_min_qty": 2,
+    "care_instructions": "Limpiar con paño de microfibra suave, agua tibia y jabón neutro. Evitar esponjas metálicas, polvos abrasivos, cloro concentrado o ácidos fuertes para preservar el esmalte y el acabado metálico/mate.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "prod-csv-31",
     "name": "Lavamanos A723-P04M",
     "slug": "prod-31-a723p04m",
     "sku": "A723-P04M",
-    "brand_collection": "Diseño Tu Espacio Collection",
+    "brand_collection": "Diseño Tu Espacio Bath Collection",
     "category": "Lavamanos",
     "style": "Contemporáneo",
     "price": 500582,
-    "original_price": 400000,
+    "original_price": null,
     "stock": 14,
     "warehouse_stock": 5,
     "store_stock": 5,
     "web_stock": 4,
     "boxes_count": 2,
-    "warranty": "11 años",
+    "warranty": "6 meses",
     "inventory_status": "Disponible",
     "is_featured": false,
     "images": [
       "/images/cat_mesa_1787548081162.jpg",
       "/images/cat_mesa_portrait_1787589762766.jpg"
     ],
-    "colors": [],
-    "dimensions": "500x340x130 mm",
-    "materials": "Art Basin | Matt Marble P04",
-    "description": "Pieza de autor Lavamanos A723P04M referencia SKU A723P04M. Acabados de lujo y garantía de 11 años.",
+    "colors": [
+      {
+        "hex": "#D6D3CD",
+        "name": "Mármol Mate"
+      }
+    ],
+    "dimensions": "Estándar Sobreponer",
+    "materials": "Cerámica Artística Vitrificada — Mármol Mate P04M",
+    "description": "Lavamanos A723-P04M (Ref. SKU: A723-P04M). Acabado Mármol Mate P04M. Lavamanos de sobreponer de diseño arquitectónico con alta durabilidad y fácil mantenimiento. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-09-14 10:00",
     "wholesale_price": 300349,
-    "wholesale_min_qty": 2
+    "wholesale_min_qty": 2,
+    "care_instructions": "Limpiar con paño de microfibra suave, agua tibia y jabón neutro. Evitar esponjas metálicas, polvos abrasivos, cloro concentrado o ácidos fuertes para preservar el esmalte y el acabado metálico/mate.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "prod-csv-32",
     "name": "Lavamanos A822-P04M",
     "slug": "prod-32-a822p04m",
     "sku": "A822-P04M",
-    "brand_collection": "Diseño Tu Espacio Collection",
+    "brand_collection": "Diseño Tu Espacio Bath Collection",
     "category": "Lavamanos",
     "style": "Contemporáneo",
     "price": 603266,
-    "original_price": 400000,
+    "original_price": null,
     "stock": 15,
     "warehouse_stock": 5,
     "store_stock": 5,
     "web_stock": 5,
     "boxes_count": 2,
-    "warranty": "12 años",
+    "warranty": "6 meses",
     "inventory_status": "Disponible",
     "is_featured": false,
     "images": [
       "/images/cat_mesa_1787548081162.jpg",
       "/images/cat_mesa_portrait_1787589762766.jpg"
     ],
-    "colors": [],
-    "dimensions": "380x380x130 mm",
-    "materials": "Art Basin | Matt Marble P04",
-    "description": "Pieza de autor Lavamanos A822P04M referencia SKU A822P04M. Acabados de lujo y garantía de 12 años.",
+    "colors": [
+      {
+        "hex": "#D6D3CD",
+        "name": "Mármol Mate"
+      }
+    ],
+    "dimensions": "380 x 380 x 130 mm",
+    "materials": "Cerámica Artística Vitrificada — Mármol Mate P04",
+    "description": "Lavamanos A822-P04M (Ref. SKU: A822-P04M). Acabado Mármol Mate P04. Medidas: 380 x 380 x 130 mm. Lavamanos de sobreponer de diseño arquitectónico con alta durabilidad y fácil mantenimiento. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-09-14 10:00",
     "wholesale_price": 361959,
-    "wholesale_min_qty": 2
+    "wholesale_min_qty": 2,
+    "care_instructions": "Limpiar con paño de microfibra suave, agua tibia y jabón neutro. Evitar esponjas metálicas, polvos abrasivos, cloro concentrado o ácidos fuertes para preservar el esmalte y el acabado metálico/mate.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "prod-csv-33",
     "name": "Lavamanos A544-GGCBK18",
     "slug": "prod-33-a544ggcbk18",
     "sku": "A544-GGCBK18",
-    "brand_collection": "Diseño Tu Espacio Collection",
+    "brand_collection": "Diseño Tu Espacio Bath Collection",
     "category": "Lavamanos",
     "style": "Contemporáneo",
     "price": 744455,
-    "original_price": 400000,
+    "original_price": null,
     "stock": 15,
     "warehouse_stock": 5,
     "store_stock": 5,
     "web_stock": 5,
     "boxes_count": 2,
-    "warranty": "13 años",
+    "warranty": "6 meses",
     "inventory_status": "Disponible",
     "is_featured": false,
     "images": [
       "/images/cat_mesa_1787548081162.jpg",
       "/images/cat_mesa_portrait_1787589762766.jpg"
     ],
-    "colors": [],
-    "dimensions": "420x420x125 mm",
-    "materials": "Art Basin | Outside Gold, Inside Glossy Black With Gold Decal K18",
-    "description": "Pieza de autor Lavamanos A544GGCBK18 referencia SKU A544GGCBK18. Acabados de lujo y garantía de 13 años.",
+    "colors": [
+      {
+        "hex": "#C9A227",
+        "name": "Dorado y Negro"
+      }
+    ],
+    "dimensions": "420 x 420 x 125 mm",
+    "materials": "Cerámica Artística Vitrificada — Exterior Dorado, Interior Negro Brillante con Aplique Dorado K18",
+    "description": "Lavamanos A544-GGCBK18 (Ref. SKU: A544-GGCBK18). Acabado Dorado Exterior / Negro Brillante Interior. Medidas: 420 x 420 x 125 mm. Lavamanos de sobreponer de diseño arquitectónico con alta durabilidad y fácil mantenimiento. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-09-14 10:00",
     "wholesale_price": 446673,
-    "wholesale_min_qty": 2
+    "wholesale_min_qty": 2,
+    "care_instructions": "Limpiar con paño de microfibra suave, agua tibia y jabón neutro. Evitar esponjas metálicas, polvos abrasivos, cloro concentrado o ácidos fuertes para preservar el esmalte y el acabado metálico/mate.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "prod-csv-34",
     "name": "Lavamanos A787-GGCBK09",
     "slug": "prod-34-a787ggcbk09",
     "sku": "A787-GGCBK09",
-    "brand_collection": "Diseño Tu Espacio Collection",
+    "brand_collection": "Diseño Tu Espacio Bath Collection",
     "category": "Lavamanos",
     "style": "Contemporáneo",
     "price": 790663,
-    "original_price": 400000,
+    "original_price": null,
     "stock": 14,
     "warehouse_stock": 5,
     "store_stock": 5,
     "web_stock": 4,
     "boxes_count": 2,
-    "warranty": "14 años",
+    "warranty": "6 meses",
     "inventory_status": "Disponible",
     "is_featured": false,
     "images": [
       "/images/cat_mesa_1787548081162.jpg",
       "/images/cat_mesa_portrait_1787589762766.jpg"
     ],
-    "colors": [],
-    "dimensions": "380x380x145 mm",
-    "materials": "Art Basin | Outside Gold, Inside Glossy Black With Gold Decal K09",
-    "description": "Pieza de autor Lavamanos A787GGCBK09 referencia SKU A787GGCBK09. Acabados de lujo y garantía de 14 años.",
+    "colors": [
+      {
+        "hex": "#C9A227",
+        "name": "Dorado y Negro"
+      }
+    ],
+    "dimensions": "380 x 380 x 145 mm",
+    "materials": "Cerámica Artística Vitrificada — Exterior Dorado, Interior Negro Brillante con Aplique Dorado K09",
+    "description": "Lavamanos A787-GGCBK09 (Ref. SKU: A787-GGCBK09). Acabado Dorado Exterior / Negro Brillante Interior. Medidas: 380 x 380 x 145 mm. Lavamanos de sobreponer de diseño arquitectónico con alta durabilidad y fácil mantenimiento. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-09-14 10:00",
     "wholesale_price": 474398,
-    "wholesale_min_qty": 2
+    "wholesale_min_qty": 2,
+    "care_instructions": "Limpiar con paño de microfibra suave, agua tibia y jabón neutro. Evitar esponjas metálicas, polvos abrasivos, cloro concentrado o ácidos fuertes para preservar el esmalte y el acabado metálico/mate.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "prod-csv-35",
     "name": "Lavamanos A787-CMC-M",
     "slug": "prod-35-a787cmcm",
     "sku": "A787-CMC-M",
-    "brand_collection": "Diseño Tu Espacio Collection",
+    "brand_collection": "Diseño Tu Espacio Bath Collection",
     "category": "Lavamanos",
     "style": "Contemporáneo",
     "price": 641772,
-    "original_price": 400000,
+    "original_price": null,
     "stock": 15,
     "warehouse_stock": 5,
     "store_stock": 5,
     "web_stock": 5,
     "boxes_count": 2,
-    "warranty": "15 años",
+    "warranty": "6 meses",
     "inventory_status": "Disponible",
     "is_featured": false,
     "images": [
       "/images/cat_mesa_1787548081162.jpg",
       "/images/cat_mesa_portrait_1787589762766.jpg"
     ],
-    "colors": [],
-    "dimensions": "380x380x145 mm",
-    "materials": "Art Basin | Matt Milk Coffee",
-    "description": "Pieza de autor Lavamanos A787CMCM referencia SKU A787CMCM. Acabados de lujo y garantía de 15 años.",
+    "colors": [
+      {
+        "hex": "#A68B75",
+        "name": "Café con Leche Mate"
+      }
+    ],
+    "dimensions": "380 x 380 x 145 mm",
+    "materials": "Cerámica Artística Vitrificada — Café con Leche Mate",
+    "description": "Lavamanos A787-CMC-M (Ref. SKU: A787-CMC-M). Acabado Café con Leche Mate. Medidas: 380 x 380 x 145 mm. Lavamanos de sobreponer de diseño arquitectónico con alta durabilidad y fácil mantenimiento. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-09-14 10:00",
     "wholesale_price": 385063,
-    "wholesale_min_qty": 2
+    "wholesale_min_qty": 2,
+    "care_instructions": "Limpiar con paño de microfibra suave, agua tibia y jabón neutro. Evitar esponjas metálicas, polvos abrasivos, cloro concentrado o ácidos fuertes para preservar el esmalte y el acabado metálico/mate.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "prod-csv-36",
@@ -1084,60 +1189,74 @@
     "name": "Lavamanos A787-CDGR-M",
     "slug": "prod-37-a787cdgrm",
     "sku": "A787-CDGR-M",
-    "brand_collection": "Diseño Tu Espacio Collection",
+    "brand_collection": "Diseño Tu Espacio Bath Collection",
     "category": "Lavamanos",
     "style": "Contemporáneo",
     "price": 654607,
-    "original_price": 400000,
+    "original_price": null,
     "stock": 15,
     "warehouse_stock": 5,
     "store_stock": 5,
     "web_stock": 5,
     "boxes_count": 2,
-    "warranty": "17 años",
+    "warranty": "6 meses",
     "inventory_status": "Disponible",
     "is_featured": false,
     "images": [
       "/images/cat_mesa_1787548081162.jpg",
       "/images/cat_mesa_portrait_1787589762766.jpg"
     ],
-    "colors": [],
-    "dimensions": "380x380x145 mm",
-    "materials": "Art Basin | Matt Dark Grey",
-    "description": "Pieza de autor Lavamanos A787CDGRM referencia SKU A787CDGRM. Acabados de lujo y garantía de 17 años.",
+    "colors": [
+      {
+        "hex": "#4A4D50",
+        "name": "Gris Oscuro Mate"
+      }
+    ],
+    "dimensions": "380 x 380 x 145 mm",
+    "materials": "Cerámica Artística Vitrificada — Gris Oscuro Mate",
+    "description": "Lavamanos A787-CDGR-M (Ref. SKU: A787-CDGR-M). Acabado Gris Oscuro Mate. Medidas: 380 x 380 x 145 mm. Lavamanos de sobreponer de diseño arquitectónico con alta durabilidad y fácil mantenimiento. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-09-13 10:00",
     "wholesale_price": 392764,
-    "wholesale_min_qty": 2
+    "wholesale_min_qty": 2,
+    "care_instructions": "Limpiar con paño de microfibra suave, agua tibia y jabón neutro. Evitar esponjas metálicas, polvos abrasivos, cloro concentrado o ácidos fuertes para preservar el esmalte y el acabado metálico/mate.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "prod-csv-38",
     "name": "Lavamanos A712-CA52M",
     "slug": "prod-38-a712ca52m",
     "sku": "A712-CA52M",
-    "brand_collection": "Diseño Tu Espacio Collection",
+    "brand_collection": "Diseño Tu Espacio Bath Collection",
     "category": "Lavamanos",
     "style": "Contemporáneo",
     "price": 662309,
-    "original_price": 400000,
+    "original_price": null,
     "stock": 15,
     "warehouse_stock": 5,
     "store_stock": 5,
     "web_stock": 5,
     "boxes_count": 2,
-    "warranty": "18 años",
+    "warranty": "6 meses",
     "inventory_status": "Disponible",
     "is_featured": false,
     "images": [
       "/images/cat_mesa_1787548081162.jpg",
       "/images/cat_mesa_portrait_1787589762766.jpg"
     ],
-    "colors": [],
-    "dimensions": "375x375x135 mm",
-    "materials": "Art Basin | Outside Matt Rough White Mix Matt Coffee, Inside Matt Coffee (1804)",
-    "description": "Pieza de autor Lavamanos A712CA52M referencia SKU A712CA52M. Acabados de lujo y garantía de 18 años.",
+    "colors": [
+      {
+        "hex": "#6F4E37",
+        "name": "Café Mate"
+      }
+    ],
+    "dimensions": "375 x 375 x 135 mm",
+    "materials": "Cerámica Artística Vitrificada — Exterior Blanco Mate Texturizado y Café, Interior Café Mate",
+    "description": "Lavamanos A712-CA52M (Ref. SKU: A712-CA52M). Acabado Blanco Texturizado / Café Mate. Medidas: 375 x 375 x 135 mm. Lavamanos de sobreponer de diseño arquitectónico con alta durabilidad y fácil mantenimiento. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-09-13 10:00",
     "wholesale_price": 397385,
-    "wholesale_min_qty": 2
+    "wholesale_min_qty": 2,
+    "care_instructions": "Limpiar con paño de microfibra suave, agua tibia y jabón neutro. Evitar esponjas metálicas, polvos abrasivos, cloro concentrado o ácidos fuertes para preservar el esmalte y el acabado metálico/mate.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "prod-csv-39",
@@ -4130,17 +4249,24 @@
     "store_stock": 3,
     "web_stock": 3,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#1C1C1C",
+        "name": "Negro Mate"
+      }
+    ],
     "dimensions": "Estándar Sobreponer",
     "materials": "Cerámica Vitrificada de Alta Densidad",
-    "description": "Lavamanos 400A-BLACK (Ref. SKU: 400A-BLACK). Acabado Negro Mate. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.",
+    "description": "Lavamanos 400A-BLACK (Ref. SKU: 400A-BLACK). Acabado Negro Mate. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar con paño de microfibra suave, agua tibia y jabón neutro. Evitar esponjas metálicas, polvos abrasivos, cloro concentrado o ácidos fuertes para preservar el esmalte y el acabado metálico/mate.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "fbc7b804-2dd1-4087-965a-2309c4ae6639",
@@ -4157,17 +4283,24 @@
     "store_stock": 3,
     "web_stock": 5,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#B76E79",
+        "name": "Oro Rosa / Cobre"
+      }
+    ],
     "dimensions": "Estándar Sobreponer",
     "materials": "Cerámica Vitrificada de Alta Densidad",
-    "description": "Lavamanos 400A-ROSE (Ref. SKU: 400A-ROSE). Acabado Oro Rosa / Cobre. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.",
+    "description": "Lavamanos 400A-ROSE (Ref. SKU: 400A-ROSE). Acabado Oro Rosa / Cobre. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar con paño de microfibra suave, agua tibia y jabón neutro. Evitar esponjas metálicas, polvos abrasivos, cloro concentrado o ácidos fuertes para preservar el esmalte y el acabado metálico/mate.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "cfccbf7e-c99b-493b-a8ba-20a2a197ca3a",
@@ -4184,17 +4317,24 @@
     "store_stock": 3,
     "web_stock": 3,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#D4AF37",
+        "name": "Dorado Cepillado"
+      }
+    ],
     "dimensions": "Estándar Sobreponer",
     "materials": "Cerámica Vitrificada de Alta Densidad",
-    "description": "Lavamanos 400A-GOLD (Ref. SKU: 400A-GOLD). Acabado Dorado Cepillado. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.",
+    "description": "Lavamanos 400A-GOLD (Ref. SKU: 400A-GOLD). Acabado Dorado Cepillado. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar con paño de microfibra suave, agua tibia y jabón neutro. Evitar esponjas metálicas, polvos abrasivos, cloro concentrado o ácidos fuertes para preservar el esmalte y el acabado metálico/mate.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "ef04ee63-57cf-42ca-ad85-2c3470e3c6d8",
@@ -4211,17 +4351,24 @@
     "store_stock": 3,
     "web_stock": 5,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#1C1C1C",
+        "name": "Negro Mate"
+      }
+    ],
     "dimensions": "Estándar Sobreponer",
     "materials": "Cerámica Vitrificada de Alta Densidad",
-    "description": "Lavamanos 400B-BLACK (Ref. SKU: 400B-BLACK). Acabado Negro Mate. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.",
+    "description": "Lavamanos 400B-BLACK (Ref. SKU: 400B-BLACK). Acabado Negro Mate. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar con paño de microfibra suave, agua tibia y jabón neutro. Evitar esponjas metálicas, polvos abrasivos, cloro concentrado o ácidos fuertes para preservar el esmalte y el acabado metálico/mate.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "e341c667-7ad2-443c-9361-324d8bf4fd73",
@@ -4238,17 +4385,24 @@
     "store_stock": 3,
     "web_stock": 5,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#B76E79",
+        "name": "Oro Rosa / Cobre"
+      }
+    ],
     "dimensions": "Estándar Sobreponer",
     "materials": "Cerámica Vitrificada de Alta Densidad",
-    "description": "Lavamanos 400B-ROSE (Ref. SKU: 400B-ROSE). Acabado Oro Rosa / Cobre. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.",
+    "description": "Lavamanos 400B-ROSE (Ref. SKU: 400B-ROSE). Acabado Oro Rosa / Cobre. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar con paño de microfibra suave, agua tibia y jabón neutro. Evitar esponjas metálicas, polvos abrasivos, cloro concentrado o ácidos fuertes para preservar el esmalte y el acabado metálico/mate.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "6c80d8b4-98f9-4d8e-b2f9-cf449388b0e1",
@@ -4265,17 +4419,24 @@
     "store_stock": 3,
     "web_stock": 5,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#D4AF37",
+        "name": "Dorado Cepillado"
+      }
+    ],
     "dimensions": "Estándar Sobreponer",
     "materials": "Cerámica Vitrificada de Alta Densidad",
-    "description": "Lavamanos 400B-GOLD (Ref. SKU: 400B-GOLD). Acabado Dorado Cepillado. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.",
+    "description": "Lavamanos 400B-GOLD (Ref. SKU: 400B-GOLD). Acabado Dorado Cepillado. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar con paño de microfibra suave, agua tibia y jabón neutro. Evitar esponjas metálicas, polvos abrasivos, cloro concentrado o ácidos fuertes para preservar el esmalte y el acabado metálico/mate.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "124e87f9-12d0-424a-871d-b7f131559279",
@@ -4292,17 +4453,24 @@
     "store_stock": 2,
     "web_stock": 4,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#1C1C1C",
+        "name": "Negro Mate"
+      }
+    ],
     "dimensions": "Estándar Sobreponer",
     "materials": "Cerámica Vitrificada de Alta Densidad",
-    "description": "Lavamanos 400C-BLACK (Ref. SKU: 400C-BLACK). Acabado Negro Mate. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.",
+    "description": "Lavamanos 400C-BLACK (Ref. SKU: 400C-BLACK). Acabado Negro Mate. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar con paño de microfibra suave, agua tibia y jabón neutro. Evitar esponjas metálicas, polvos abrasivos, cloro concentrado o ácidos fuertes para preservar el esmalte y el acabado metálico/mate.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "d297e38d-fe78-43a3-b569-daf2a6818f61",
@@ -4319,17 +4487,24 @@
     "store_stock": 3,
     "web_stock": 5,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#B76E79",
+        "name": "Oro Rosa / Cobre"
+      }
+    ],
     "dimensions": "Estándar Sobreponer",
     "materials": "Cerámica Vitrificada de Alta Densidad",
-    "description": "Lavamanos 400C-ROSE (Ref. SKU: 400C-ROSE). Acabado Oro Rosa / Cobre. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.",
+    "description": "Lavamanos 400C-ROSE (Ref. SKU: 400C-ROSE). Acabado Oro Rosa / Cobre. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar con paño de microfibra suave, agua tibia y jabón neutro. Evitar esponjas metálicas, polvos abrasivos, cloro concentrado o ácidos fuertes para preservar el esmalte y el acabado metálico/mate.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "d4e4e062-4022-405e-bbd7-9bc78b7d1537",
@@ -4346,17 +4521,24 @@
     "store_stock": 3,
     "web_stock": 5,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#D4AF37",
+        "name": "Dorado Cepillado"
+      }
+    ],
     "dimensions": "Estándar Sobreponer",
     "materials": "Cerámica Vitrificada de Alta Densidad",
-    "description": "Lavamanos 400C-GOLD (Ref. SKU: 400C-GOLD). Acabado Dorado Cepillado. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.",
+    "description": "Lavamanos 400C-GOLD (Ref. SKU: 400C-GOLD). Acabado Dorado Cepillado. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar con paño de microfibra suave, agua tibia y jabón neutro. Evitar esponjas metálicas, polvos abrasivos, cloro concentrado o ácidos fuertes para preservar el esmalte y el acabado metálico/mate.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "714c6d1c-521b-4c7e-bc4b-d856feb0710c",
@@ -4373,17 +4555,24 @@
     "store_stock": 3,
     "web_stock": 5,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#1C1C1C",
+        "name": "Negro Mate"
+      }
+    ],
     "dimensions": "Estándar Sobreponer",
     "materials": "Cerámica Vitrificada de Alta Densidad",
-    "description": "Lavamanos 4736A-BLACK (Ref. SKU: 4736A-BLACK). Acabado Negro Mate. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.",
+    "description": "Lavamanos 4736A-BLACK (Ref. SKU: 4736A-BLACK). Acabado Negro Mate. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar con paño de microfibra suave, agua tibia y jabón neutro. Evitar esponjas metálicas, polvos abrasivos, cloro concentrado o ácidos fuertes para preservar el esmalte y el acabado metálico/mate.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "3b1220a9-8762-4d33-a228-0fb66c6bf3e4",
@@ -4400,17 +4589,24 @@
     "store_stock": 3,
     "web_stock": 5,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#B76E79",
+        "name": "Oro Rosa / Cobre"
+      }
+    ],
     "dimensions": "Estándar Sobreponer",
     "materials": "Cerámica Vitrificada de Alta Densidad",
-    "description": "Lavamanos 4736A-ROSE (Ref. SKU: 4736A-ROSE). Acabado Oro Rosa / Cobre. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.",
+    "description": "Lavamanos 4736A-ROSE (Ref. SKU: 4736A-ROSE). Acabado Oro Rosa / Cobre. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar con paño de microfibra suave, agua tibia y jabón neutro. Evitar esponjas metálicas, polvos abrasivos, cloro concentrado o ácidos fuertes para preservar el esmalte y el acabado metálico/mate.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "ec4fb071-1e48-4ebe-a3ca-543073ad2646",
@@ -4427,17 +4623,24 @@
     "store_stock": 3,
     "web_stock": 5,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#D4AF37",
+        "name": "Dorado Cepillado"
+      }
+    ],
     "dimensions": "Estándar Sobreponer",
     "materials": "Cerámica Vitrificada de Alta Densidad",
-    "description": "Lavamanos 4736A-GOLD (Ref. SKU: 4736A-GOLD). Acabado Dorado Cepillado. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.",
+    "description": "Lavamanos 4736A-GOLD (Ref. SKU: 4736A-GOLD). Acabado Dorado Cepillado. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar con paño de microfibra suave, agua tibia y jabón neutro. Evitar esponjas metálicas, polvos abrasivos, cloro concentrado o ácidos fuertes para preservar el esmalte y el acabado metálico/mate.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "abc6ca28-12e9-41ce-a8fc-5ea412bb5681",
@@ -4454,17 +4657,24 @@
     "store_stock": 0,
     "web_stock": 3,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#1C1C1C",
+        "name": "Negro Mate"
+      }
+    ],
     "dimensions": "Estándar Sobreponer",
     "materials": "Cerámica Vitrificada de Alta Densidad",
-    "description": "Lavamanos 4085A-BLACK (Ref. SKU: 4085A-BLACK). Acabado Negro Mate. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.",
+    "description": "Lavamanos 4085A-BLACK (Ref. SKU: 4085A-BLACK). Acabado Negro Mate. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar con paño de microfibra suave, agua tibia y jabón neutro. Evitar esponjas metálicas, polvos abrasivos, cloro concentrado o ácidos fuertes para preservar el esmalte y el acabado metálico/mate.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "408a19ed-fab9-446c-83ea-fbcfbe08b16d",
@@ -4481,17 +4691,24 @@
     "store_stock": 0,
     "web_stock": 2,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#D4AF37",
+        "name": "Dorado Cepillado"
+      }
+    ],
     "dimensions": "Estándar Sobreponer",
     "materials": "Cerámica Vitrificada de Alta Densidad",
-    "description": "Lavamanos 4085A-GOLD (Ref. SKU: 4085A-GOLD). Acabado Dorado Cepillado. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.",
+    "description": "Lavamanos 4085A-GOLD (Ref. SKU: 4085A-GOLD). Acabado Dorado Cepillado. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar con paño de microfibra suave, agua tibia y jabón neutro. Evitar esponjas metálicas, polvos abrasivos, cloro concentrado o ácidos fuertes para preservar el esmalte y el acabado metálico/mate.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "da0b624c-bcf5-49c7-856f-a75763e23822",
@@ -4508,17 +4725,24 @@
     "store_stock": 0,
     "web_stock": 4,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#B76E79",
+        "name": "Oro Rosa / Cobre"
+      }
+    ],
     "dimensions": "Estándar Sobreponer",
     "materials": "Cerámica Vitrificada de Alta Densidad",
-    "description": "Lavamanos 4085A-ROSE (Ref. SKU: 4085A-ROSE). Acabado Oro Rosa / Cobre. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.",
+    "description": "Lavamanos 4085A-ROSE (Ref. SKU: 4085A-ROSE). Acabado Oro Rosa / Cobre. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar con paño de microfibra suave, agua tibia y jabón neutro. Evitar esponjas metálicas, polvos abrasivos, cloro concentrado o ácidos fuertes para preservar el esmalte y el acabado metálico/mate.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "6e6f0e9b-7f7e-446b-9af9-df50fcb14497",
@@ -4535,17 +4759,24 @@
     "store_stock": 0,
     "web_stock": 4,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#1C1C1C",
+        "name": "Negro Mate"
+      }
+    ],
     "dimensions": "Estándar Sobreponer",
     "materials": "Cerámica Vitrificada de Alta Densidad",
-    "description": "Lavamanos 4080A-BLACK (Ref. SKU: 4080A-BLACK). Acabado Negro Mate. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.",
+    "description": "Lavamanos 4080A-BLACK (Ref. SKU: 4080A-BLACK). Acabado Negro Mate. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar con paño de microfibra suave, agua tibia y jabón neutro. Evitar esponjas metálicas, polvos abrasivos, cloro concentrado o ácidos fuertes para preservar el esmalte y el acabado metálico/mate.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "b15d1071-b56d-482a-8685-f540e47d70bd",
@@ -4562,17 +4793,24 @@
     "store_stock": 0,
     "web_stock": 4,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#D4AF37",
+        "name": "Dorado Cepillado"
+      }
+    ],
     "dimensions": "Estándar Sobreponer",
     "materials": "Cerámica Vitrificada de Alta Densidad",
-    "description": "Lavamanos 4080A-GOLD (Ref. SKU: 4080A-GOLD). Acabado Dorado Cepillado. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.",
+    "description": "Lavamanos 4080A-GOLD (Ref. SKU: 4080A-GOLD). Acabado Dorado Cepillado. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar con paño de microfibra suave, agua tibia y jabón neutro. Evitar esponjas metálicas, polvos abrasivos, cloro concentrado o ácidos fuertes para preservar el esmalte y el acabado metálico/mate.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "012b8507-22a9-44ee-b37c-32008c916d02",
@@ -4589,17 +4827,24 @@
     "store_stock": 0,
     "web_stock": 4,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#B76E79",
+        "name": "Oro Rosa / Cobre"
+      }
+    ],
     "dimensions": "Estándar Sobreponer",
     "materials": "Cerámica Vitrificada de Alta Densidad",
-    "description": "Lavamanos 4080A-ROSE (Ref. SKU: 4080A-ROSE). Acabado Oro Rosa / Cobre. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo.",
+    "description": "Lavamanos 4080A-ROSE (Ref. SKU: 4080A-ROSE). Acabado Oro Rosa / Cobre. Lavamanos de sobreponer en cerámica vitrificada de alta densidad y acabado contemporáneo. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar con paño de microfibra suave, agua tibia y jabón neutro. Evitar esponjas metálicas, polvos abrasivos, cloro concentrado o ácidos fuertes para preservar el esmalte y el acabado metálico/mate.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "55048951-41f3-4d3c-97a6-32b09b0ee2c2",
@@ -4616,17 +4861,24 @@
     "store_stock": 1,
     "web_stock": 4,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#78716C",
+        "name": "Piedra Natural Gris"
+      }
+    ],
     "dimensions": "Diseño Escultural en Piedra",
     "materials": "Piedra Natural y Mármol Arquitectónico",
-    "description": "Lavamanos en Piedra 011-80-03 (Ref. SKU: 011-80-03). Acabado Piedra Natural Gris. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.",
+    "description": "Lavamanos en Piedra 011-80-03 (Ref. SKU: 011-80-03). Acabado Piedra Natural Gris. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar regularmente con paño húmedo y jabón pH neutro. Secar después del uso para evitar acumulación de cal. No aplicar ácidos, vinagre ni limpiadores abrasivos; se recomienda sellador para piedra natural periódicamente.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "3f046ac8-0f5c-4f9b-ad3a-224998c8478a",
@@ -4643,21 +4895,28 @@
     "store_stock": 3,
     "web_stock": 5,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#E7E5E4",
+        "name": "Piedra Natural Mármol Blanco"
+      }
+    ],
     "dimensions": "Diseño Escultural en Piedra",
     "materials": "Piedra Natural y Mármol Arquitectónico",
-    "description": "Lavamanos en Piedra 011-80-01 (Ref. SKU: 011-80-01). Acabado Piedra Natural Mármol Blanco. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.",
+    "description": "Lavamanos en Piedra 011-80-01 (Ref. SKU: 011-80-01). Acabado Piedra Natural Mármol Blanco. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar regularmente con paño húmedo y jabón pH neutro. Secar después del uso para evitar acumulación de cal. No aplicar ácidos, vinagre ni limpiadores abrasivos; se recomienda sellador para piedra natural periódicamente.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "80fd9da0-b336-43be-ae60-25596f40977a",
-    "name": "Lavamanos en Piedra 010-60--03",
+    "name": "Lavamanos en Piedra 010-60-03",
     "slug": "lavamanos-010-60--03",
     "sku": "010-60--03",
     "brand_collection": "Diseño Tu Espacio Bath Collection",
@@ -4670,17 +4929,24 @@
     "store_stock": 1,
     "web_stock": 2,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#3B3A39",
+        "name": "Piedra Natural Antracita"
+      }
+    ],
     "dimensions": "Diseño Escultural en Piedra",
     "materials": "Piedra Natural y Mármol Arquitectónico",
-    "description": "Lavamanos en Piedra 010-60--03 (Ref. SKU: 010-60--03). Acabado Piedra Natural Antracita. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.",
+    "description": "Lavamanos en Piedra 010-60-03 (Ref. SKU: 010-60--03). Acabado Piedra Natural Antracita. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar regularmente con paño húmedo y jabón pH neutro. Secar después del uso para evitar acumulación de cal. No aplicar ácidos, vinagre ni limpiadores abrasivos; se recomienda sellador para piedra natural periódicamente.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "9d4de581-0197-48dc-9efc-53ec9aa924f5",
@@ -4697,17 +4963,24 @@
     "store_stock": 3,
     "web_stock": 3,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#D6C7B2",
+        "name": "Piedra Natural Travertino"
+      }
+    ],
     "dimensions": "Diseño Escultural en Piedra",
     "materials": "Piedra Natural y Mármol Arquitectónico",
-    "description": "Lavamanos en Piedra 008-60-70 (Ref. SKU: 008-60-70). Acabado Piedra Natural Travertino. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.",
+    "description": "Lavamanos en Piedra 008-60-70 (Ref. SKU: 008-60-70). Acabado Piedra Natural Travertino. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar regularmente con paño húmedo y jabón pH neutro. Secar después del uso para evitar acumulación de cal. No aplicar ácidos, vinagre ni limpiadores abrasivos; se recomienda sellador para piedra natural periódicamente.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "71e36d11-d26c-4314-b639-1d69da959ec3",
@@ -4724,17 +4997,24 @@
     "store_stock": 3,
     "web_stock": 3,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#D6C7B2",
+        "name": "Piedra Natural Travertino"
+      }
+    ],
     "dimensions": "Diseño Escultural en Piedra",
     "materials": "Piedra Natural y Mármol Arquitectónico",
-    "description": "Lavamanos en Piedra 008-100-70 (Ref. SKU: 008-100-70). Acabado Piedra Natural Travertino. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.",
+    "description": "Lavamanos en Piedra 008-100-70 (Ref. SKU: 008-100-70). Acabado Piedra Natural Travertino. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar regularmente con paño húmedo y jabón pH neutro. Secar después del uso para evitar acumulación de cal. No aplicar ácidos, vinagre ni limpiadores abrasivos; se recomienda sellador para piedra natural periódicamente.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "d2238adc-17c0-4990-949f-5cac22dc4f5b",
@@ -4751,17 +5031,24 @@
     "store_stock": 3,
     "web_stock": 5,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#78716C",
+        "name": "Piedra Esculpida Gris Oxford"
+      }
+    ],
     "dimensions": "Diseño Escultural en Piedra",
     "materials": "Piedra Natural y Mármol Arquitectónico",
-    "description": "Lavamanos en Piedra 077-60-112 (Ref. SKU: 077-60-112). Acabado Piedra Esculpida Gris Oxford. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.",
+    "description": "Lavamanos en Piedra 077-60-112 (Ref. SKU: 077-60-112). Acabado Piedra Esculpida Gris Oxford. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar regularmente con paño húmedo y jabón pH neutro. Secar después del uso para evitar acumulación de cal. No aplicar ácidos, vinagre ni limpiadores abrasivos; se recomienda sellador para piedra natural periódicamente.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "9bc669fe-9b38-4f70-b367-21bac62410a7",
@@ -4778,17 +5065,24 @@
     "store_stock": 3,
     "web_stock": 5,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#78716C",
+        "name": "Piedra Esculpida Gris Oxford"
+      }
+    ],
     "dimensions": "Diseño Escultural en Piedra",
     "materials": "Piedra Natural y Mármol Arquitectónico",
-    "description": "Lavamanos en Piedra 077-80-112 (Ref. SKU: 077-80-112). Acabado Piedra Esculpida Gris Oxford. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.",
+    "description": "Lavamanos en Piedra 077-80-112 (Ref. SKU: 077-80-112). Acabado Piedra Esculpida Gris Oxford. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar regularmente con paño húmedo y jabón pH neutro. Secar después del uso para evitar acumulación de cal. No aplicar ácidos, vinagre ni limpiadores abrasivos; se recomienda sellador para piedra natural periódicamente.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "b0ae5ca0-25f8-4770-9fdf-4bfff616d5eb",
@@ -4805,17 +5099,24 @@
     "store_stock": 0,
     "web_stock": 5,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#78716C",
+        "name": "Mármol Escultural"
+      }
+    ],
     "dimensions": "Diseño Escultural en Piedra",
     "materials": "Piedra Natural y Mármol Arquitectónico",
-    "description": "Lavamanos en Piedra M11-60 (Ref. SKU: M11-60). Acabado Mármol Escultural. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.",
+    "description": "Lavamanos en Piedra M11-60 (Ref. SKU: M11-60). Acabado Mármol Escultural. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar regularmente con paño húmedo y jabón pH neutro. Secar después del uso para evitar acumulación de cal. No aplicar ácidos, vinagre ni limpiadores abrasivos; se recomienda sellador para piedra natural periódicamente.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "9a6405e2-6f75-43c8-a2b1-669e017d4a9e",
@@ -4832,17 +5133,24 @@
     "store_stock": 3,
     "web_stock": 5,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#D6C7B2",
+        "name": "Piedra Natural Caliza"
+      }
+    ],
     "dimensions": "Diseño Escultural en Piedra",
     "materials": "Piedra Natural y Mármol Arquitectónico",
-    "description": "Lavamanos en Piedra A01-80 (Ref. SKU: A01-80). Acabado Piedra Natural Caliza. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.",
+    "description": "Lavamanos en Piedra A01-80 (Ref. SKU: A01-80). Acabado Piedra Natural Caliza. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar regularmente con paño húmedo y jabón pH neutro. Secar después del uso para evitar acumulación de cal. No aplicar ácidos, vinagre ni limpiadores abrasivos; se recomienda sellador para piedra natural periódicamente.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "5e13daad-f9c0-4458-b1f1-0f3bdf19810b",
@@ -4859,17 +5167,24 @@
     "store_stock": 0,
     "web_stock": 5,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#3B3A39",
+        "name": "Piedra Natural Ébano"
+      }
+    ],
     "dimensions": "Diseño Escultural en Piedra",
     "materials": "Piedra Natural y Mármol Arquitectónico",
-    "description": "Lavamanos en Piedra 090-60-72 (Ref. SKU: 090-60-72). Acabado Piedra Natural Ébano. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.",
+    "description": "Lavamanos en Piedra 090-60-72 (Ref. SKU: 090-60-72). Acabado Piedra Natural Ébano. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar regularmente con paño húmedo y jabón pH neutro. Secar después del uso para evitar acumulación de cal. No aplicar ácidos, vinagre ni limpiadores abrasivos; se recomienda sellador para piedra natural periódicamente.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "0c8e5c97-e86a-4005-b0dd-2bae118d3d1e",
@@ -4886,17 +5201,24 @@
     "store_stock": 3,
     "web_stock": 5,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#78716C",
+        "name": "Mármol y Piedra Arquitectónica"
+      }
+    ],
     "dimensions": "Diseño Escultural en Piedra",
     "materials": "Piedra Natural y Mármol Arquitectónico",
-    "description": "Lavamanos en Piedra A22-80 (Ref. SKU: A22-80). Acabado Mármol y Piedra Arquitectónica. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.",
+    "description": "Lavamanos en Piedra A22-80 (Ref. SKU: A22-80). Acabado Mármol y Piedra Arquitectónica. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar regularmente con paño húmedo y jabón pH neutro. Secar después del uso para evitar acumulación de cal. No aplicar ácidos, vinagre ni limpiadores abrasivos; se recomienda sellador para piedra natural periódicamente.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "0a1f6d35-38e7-4556-9084-0da116bea3dc",
@@ -4913,17 +5235,24 @@
     "store_stock": 3,
     "web_stock": 5,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#D6C7B2",
+        "name": "Piedra Arenisca Natural"
+      }
+    ],
     "dimensions": "Diseño Escultural en Piedra",
     "materials": "Piedra Natural y Mármol Arquitectónico",
-    "description": "Lavamanos en Piedra A17-80 (Ref. SKU: A17-80). Acabado Piedra Arenisca Natural. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.",
+    "description": "Lavamanos en Piedra A17-80 (Ref. SKU: A17-80). Acabado Piedra Arenisca Natural. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar regularmente con paño húmedo y jabón pH neutro. Secar después del uso para evitar acumulación de cal. No aplicar ácidos, vinagre ni limpiadores abrasivos; se recomienda sellador para piedra natural periódicamente.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "59d0c367-51d0-4a38-bc2f-f8f744a6c9a9",
@@ -4940,17 +5269,24 @@
     "store_stock": 0,
     "web_stock": 5,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#78716C",
+        "name": "Mármol Natural Pulido"
+      }
+    ],
     "dimensions": "Diseño Escultural en Piedra",
     "materials": "Piedra Natural y Mármol Arquitectónico",
-    "description": "Lavamanos en Piedra M06-80 (Ref. SKU: M06-80). Acabado Mármol Natural Pulido. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.",
+    "description": "Lavamanos en Piedra M06-80 (Ref. SKU: M06-80). Acabado Mármol Natural Pulido. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar regularmente con paño húmedo y jabón pH neutro. Secar después del uso para evitar acumulación de cal. No aplicar ácidos, vinagre ni limpiadores abrasivos; se recomienda sellador para piedra natural periódicamente.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "77dd76ba-51c8-4694-aa5e-64f9db6873da",
@@ -4967,17 +5303,24 @@
     "store_stock": 0,
     "web_stock": 5,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#3B3A39",
+        "name": "Mármol Negro Veteado"
+      }
+    ],
     "dimensions": "Diseño Escultural en Piedra",
     "materials": "Piedra Natural y Mármol Arquitectónico",
-    "description": "Lavamanos en Piedra M13-80 (Ref. SKU: M13-80). Acabado Mármol Negro Veteado. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.",
+    "description": "Lavamanos en Piedra M13-80 (Ref. SKU: M13-80). Acabado Mármol Negro Veteado. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar regularmente con paño húmedo y jabón pH neutro. Secar después del uso para evitar acumulación de cal. No aplicar ácidos, vinagre ni limpiadores abrasivos; se recomienda sellador para piedra natural periódicamente.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "3a5dde28-a5b0-4a21-b566-6a36a880f686",
@@ -4994,17 +5337,24 @@
     "store_stock": 0,
     "web_stock": 4,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#3B3A39",
+        "name": "Piedra Basalto Natural"
+      }
+    ],
     "dimensions": "Diseño Escultural en Piedra",
     "materials": "Piedra Natural y Mármol Arquitectónico",
-    "description": "Lavamanos en Piedra 089-60-63 (Ref. SKU: 089-60-63). Acabado Piedra Basalto Natural. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.",
+    "description": "Lavamanos en Piedra 089-60-63 (Ref. SKU: 089-60-63). Acabado Piedra Basalto Natural. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar regularmente con paño húmedo y jabón pH neutro. Secar después del uso para evitar acumulación de cal. No aplicar ácidos, vinagre ni limpiadores abrasivos; se recomienda sellador para piedra natural periódicamente.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "ea74aa31-2242-4a4d-8c2e-d89010d491f4",
@@ -5021,17 +5371,24 @@
     "store_stock": 3,
     "web_stock": 5,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#78716C",
+        "name": "Piedra Texturizada"
+      }
+    ],
     "dimensions": "Diseño Escultural en Piedra",
     "materials": "Piedra Natural y Mármol Arquitectónico",
-    "description": "Lavamanos en Piedra 026-80-08+90 (Ref. SKU: 026-80-08+90). Acabado Piedra Texturizada. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.",
+    "description": "Lavamanos en Piedra 026-80-08+90 (Ref. SKU: 026-80-08+90). Acabado Piedra Texturizada. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar regularmente con paño húmedo y jabón pH neutro. Secar después del uso para evitar acumulación de cal. No aplicar ácidos, vinagre ni limpiadores abrasivos; se recomienda sellador para piedra natural periódicamente.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "01643fcc-8f5c-497a-8d32-945e8a17461d",
@@ -5048,17 +5405,24 @@
     "store_stock": 2,
     "web_stock": 4,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#D6C7B2",
+        "name": "Piedra Natural Crema"
+      }
+    ],
     "dimensions": "Diseño Escultural en Piedra",
     "materials": "Piedra Natural y Mármol Arquitectónico",
-    "description": "Lavamanos en Piedra 041-60-83 (Ref. SKU: 041-60-83). Acabado Piedra Natural Crema. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.",
+    "description": "Lavamanos en Piedra 041-60-83 (Ref. SKU: 041-60-83). Acabado Piedra Natural Crema. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar regularmente con paño húmedo y jabón pH neutro. Secar después del uso para evitar acumulación de cal. No aplicar ácidos, vinagre ni limpiadores abrasivos; se recomienda sellador para piedra natural periódicamente.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "f8112d4c-dbb0-4eb1-ad89-0d57932669ce",
@@ -5075,17 +5439,24 @@
     "store_stock": 3,
     "web_stock": 5,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#3B3A39",
+        "name": "Piedra Grafito Esculpida"
+      }
+    ],
     "dimensions": "Diseño Escultural en Piedra",
     "materials": "Piedra Natural y Mármol Arquitectónico",
-    "description": "Lavamanos en Piedra 064-60-102 (Ref. SKU: 064-60-102). Acabado Piedra Grafito Esculpida. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.",
+    "description": "Lavamanos en Piedra 064-60-102 (Ref. SKU: 064-60-102). Acabado Piedra Grafito Esculpida. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar regularmente con paño húmedo y jabón pH neutro. Secar después del uso para evitar acumulación de cal. No aplicar ácidos, vinagre ni limpiadores abrasivos; se recomienda sellador para piedra natural periódicamente.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "895da28e-9ff0-4d46-a3c6-634f1d63dc03",
@@ -5102,17 +5473,24 @@
     "store_stock": 3,
     "web_stock": 5,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#78716C",
+        "name": "Piedra Monolítica"
+      }
+    ],
     "dimensions": "Diseño Escultural en Piedra",
     "materials": "Piedra Natural y Mármol Arquitectónico",
-    "description": "Lavamanos en Piedra 063-60-36 (Ref. SKU: 063-60-36). Acabado Piedra Monolítica. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.",
+    "description": "Lavamanos en Piedra 063-60-36 (Ref. SKU: 063-60-36). Acabado Piedra Monolítica. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar regularmente con paño húmedo y jabón pH neutro. Secar después del uso para evitar acumulación de cal. No aplicar ácidos, vinagre ni limpiadores abrasivos; se recomienda sellador para piedra natural periódicamente.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "ec1c84f8-3169-4caf-83c9-0c4bc17b346d",
@@ -5129,17 +5507,24 @@
     "store_stock": 0,
     "web_stock": 5,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#E7E5E4",
+        "name": "Piedra Caliza Blanca"
+      }
+    ],
     "dimensions": "Diseño Escultural en Piedra",
     "materials": "Piedra Natural y Mármol Arquitectónico",
-    "description": "Lavamanos en Piedra 006-60-01 (Ref. SKU: 006-60-01). Acabado Piedra Caliza Blanca. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.",
+    "description": "Lavamanos en Piedra 006-60-01 (Ref. SKU: 006-60-01). Acabado Piedra Caliza Blanca. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar regularmente con paño húmedo y jabón pH neutro. Secar después del uso para evitar acumulación de cal. No aplicar ácidos, vinagre ni limpiadores abrasivos; se recomienda sellador para piedra natural periódicamente.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "edf5077a-7d16-4465-9a38-b40837dda8db",
@@ -5156,17 +5541,24 @@
     "store_stock": 3,
     "web_stock": 5,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#78716C",
+        "name": "Piedra Río Texturizada"
+      }
+    ],
     "dimensions": "Diseño Escultural en Piedra",
     "materials": "Piedra Natural y Mármol Arquitectónico",
-    "description": "Lavamanos en Piedra 005-60-45 (Ref. SKU: 005-60-45). Acabado Piedra Río Texturizada. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.",
+    "description": "Lavamanos en Piedra 005-60-45 (Ref. SKU: 005-60-45). Acabado Piedra Río Texturizada. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar regularmente con paño húmedo y jabón pH neutro. Secar después del uso para evitar acumulación de cal. No aplicar ácidos, vinagre ni limpiadores abrasivos; se recomienda sellador para piedra natural periódicamente.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   },
   {
     "id": "c7c14fef-e3f7-4428-922d-92fc4b2923b0",
@@ -5183,16 +5575,23 @@
     "store_stock": 3,
     "web_stock": 5,
     "boxes_count": 1,
-    "warranty": "5 años",
+    "warranty": "6 meses",
     "inventory_status": "Privado",
     "is_featured": false,
     "images": [],
-    "colors": [],
+    "colors": [
+      {
+        "hex": "#78716C",
+        "name": "Piedra Mármol Gris"
+      }
+    ],
     "dimensions": "Diseño Escultural en Piedra",
     "materials": "Piedra Natural y Mármol Arquitectónico",
-    "description": "Lavamanos en Piedra 068-60-01 (Ref. SKU: 068-60-01). Acabado Piedra Mármol Gris. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva.",
+    "description": "Lavamanos en Piedra 068-60-01 (Ref. SKU: 068-60-01). Acabado Piedra Mármol Gris. Pieza escultórica tallada en piedra arquitectónica con alta durabilidad y textura táctil exclusiva. Garantía de 6 meses por defectos de fabricación.",
     "created_at": "2026-11-17T18:16:44.123401+00:00",
     "wholesale_price": null,
-    "wholesale_min_qty": 5
+    "wholesale_min_qty": 5,
+    "care_instructions": "Limpiar regularmente con paño húmedo y jabón pH neutro. Secar después del uso para evitar acumulación de cal. No aplicar ácidos, vinagre ni limpiadores abrasivos; se recomienda sellador para piedra natural periódicamente.",
+    "shipping_returns_info": "Envío asegurado a todo el país con embalaje reforzado contra roturas de transporte. Garantía directa de 6 meses por defectos de fabricación."
   }
 ]
