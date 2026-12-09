@@ -58,7 +58,16 @@ export const InventoryQRScannerModal: React.FC<InventoryQRScannerModalProps> = (
   const [saveSuccessMessage, setSaveSuccessMessage] = useState<string | null>(null);
 
   const html5QrCodeRef = useRef<Html5Qrcode | null>(null);
+  const isRunningRef = useRef(false);
+  const isStartingRef = useRef(false);
+  const isProcessingScanRef = useRef(false);
+  const lastFailedScanRef = useRef<{ text: string; at: number }>({ text: '', at: 0 });
+  const productsRef = useRef<Product[]>(products);
   const readerElementId = 'inventory-qr-reader-region';
+
+  useEffect(() => {
+    productsRef.current = products;
+  }, [products]);
 
   // Pleasant auditory beep on successful scan
   const playScanBeep = () => {
@@ -91,54 +100,159 @@ export const InventoryQRScannerModal: React.FC<InventoryQRScannerModalProps> = (
     }
   };
 
+  // Helper: normalize SKU/ID for forgiving fallback matching
+  const normalizeCode = (val?: string | null) =>
+    (val || '').toLowerCase().trim().replace(/[^a-z0-9]/g, '');
+
+  const isUuid = (val: string) =>
+    /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(val);
+
+  // Stop camera safely using refs (never relies on stale React state)
+  const stopScanner = async () => {
+    const instance = html5QrCodeRef.current;
+    if (!instance) {
+      isRunningRef.current = false;
+      setIsScanning(false);
+      setIsTorchOn(false);
+      return;
+    }
+
+    try {
+      if (isRunningRef.current) {
+        await instance.stop();
+      }
+    } catch {
+      // Ignore if already stopped
+    }
+    try {
+      instance.clear();
+    } catch {
+      // Ignore DOM clear errors
+    }
+
+    isRunningRef.current = false;
+    setIsScanning(false);
+    setIsTorchOn(false);
+  };
+
   // Find product by parsed text (URL, SKU, ID, or slug)
   const resolveProductFromText = async (decodedText: string) => {
+    // Mutex: ignorar frames duplicados mientras se procesa un escaneo
+    if (isProcessingScanRef.current) return;
+
+    const rawTrimmed = (decodedText || '').trim();
+    if (!rawTrimmed) return;
+
+    // Evitar spam de errores repetidos sobre el mismo código fallido durante 2.5s
+    const now = Date.now();
+    if (
+      lastFailedScanRef.current.text === rawTrimmed &&
+      now - lastFailedScanRef.current.at < 2500
+    ) {
+      return;
+    }
+
+    isProcessingScanRef.current = true;
     setIsResolving(true);
     setScannerError(null);
 
-    let query = decodedText.trim();
+    let query = rawTrimmed;
 
-    // Check if it's a URL
+    // 1. Extraer identificador si viene en URL (/p/SKU o /product/slug)
     try {
-      if (query.startsWith('http://') || query.startsWith('https://')) {
+      if (/^https?:\/\//i.test(query)) {
         const parsedUrl = new URL(query);
         const match = parsedUrl.pathname.match(/\/(?:product|p)\/([^/?#]+)/i);
         if (match && match[1]) {
-          query = decodeURIComponent(match[1]);
+          query = decodeURIComponent(match[1]).trim();
         }
+      } else {
+        // Quitar prefijos comunes como "REF:" o "SKU:" si los hubiera
+        query = query.replace(/^(?:ref|sku)\s*:\s*/i, '').trim();
       }
     } catch {
-      // Not a valid URL, treat as raw SKU / ID
+      // Tratar como SKU / ID directo
     }
 
-    // 1. Check in local products prop first
     const cleanLower = query.toLowerCase();
-    let found = products.find(p => 
-      p.id?.toLowerCase() === cleanLower ||
-      p.sku?.toLowerCase() === cleanLower ||
-      p.slug?.toLowerCase() === cleanLower
-    );
+    const cleanNorm = normalizeCode(query);
 
-    // 2. Fetch fresh real-time data from Supabase Cloud
+    const matchInList = (list: Product[]): Product | undefined => {
+      // Primero coincidencia exacta (id, sku, slug)
+      const exact = list.find(
+        (p) =>
+          p.id?.toLowerCase().trim() === cleanLower ||
+          p.sku?.toLowerCase().trim() === cleanLower ||
+          p.slug?.toLowerCase().trim() === cleanLower
+      );
+      if (exact) return exact;
+
+      // Segundo: coincidencia normalizada sin guiones/espacios
+      if (cleanNorm.length >= 3) {
+        return list.find(
+          (p) =>
+            normalizeCode(p.sku) === cleanNorm ||
+            normalizeCode(p.slug) === cleanNorm ||
+            normalizeCode(p.slug).endsWith(cleanNorm)
+        );
+      }
+      return undefined;
+    };
+
+    // 2. Buscar en el listado en memoria (prop actualizado vía ref)
+    let found: Product | undefined = matchInList(productsRef.current);
+
+    // 3. Consultar datos frescos en Supabase (SIN pasar strings no-UUID a id.eq)
     if (isSupabaseConfigured()) {
       try {
-        const { data } = await supabase
-          .from('products')
-          .select('*')
-          .or(`id.eq.${query},sku.ilike.${query},slug.ilike.${query}`)
-          .limit(1);
-
-        if (data && data.length > 0) {
-          found = data[0] as Product;
+        if (isUuid(query)) {
+          const { data } = await supabase
+            .from('products')
+            .select('*')
+            .eq('id', query)
+            .limit(1);
+          if (data && data.length > 0) found = data[0] as Product;
+        } else {
+          // Buscar primero por SKU exacto (case-insensitive)
+          const { data: bySku } = await supabase
+            .from('products')
+            .select('*')
+            .ilike('sku', query)
+            .limit(1);
+          if (bySku && bySku.length > 0) {
+            found = bySku[0] as Product;
+          } else {
+            // Buscar por slug
+            const { data: bySlug } = await supabase
+              .from('products')
+              .select('*')
+              .ilike('slug', query)
+              .limit(1);
+            if (bySlug && bySlug.length > 0) {
+              found = bySlug[0] as Product;
+            }
+          }
         }
       } catch (err) {
         console.warn('Error consultando Supabase por QR:', err);
       }
     }
 
+    // 4. Respaldo final: consultar catálogo completo (incluyendo Privados) desde productService
+    if (!found) {
+      try {
+        const allProducts = await productService.getProducts(undefined, true, false);
+        found = matchInList(allProducts);
+      } catch (err) {
+        console.warn('Error en búsqueda de respaldo por QR:', err);
+      }
+    }
+
     setIsResolving(false);
 
     if (found) {
+      // Detener cámara inmediatamente antes de mostrar la ficha
+      await stopScanner();
       playScanBeep();
       vibratePhone();
       setScannedProduct(found);
@@ -146,34 +260,45 @@ export const InventoryQRScannerModal: React.FC<InventoryQRScannerModalProps> = (
       setEditStoreStock(found.store_stock ?? 0);
       setEditWebStock(found.web_stock ?? 0);
       setSaveSuccessMessage(null);
-      // Stop scanner while inspecting product
-      stopScanner();
     } else {
-      setScannerError(`No se encontró ningún producto con el código o enlace: "${query}"`);
+      lastFailedScanRef.current = { text: rawTrimmed, at: Date.now() };
+      setScannerError(`No se encontró ningún producto en el inventario con el código: "${query}"`);
+      // Liberar mutex después de una breve pausa para no saturar la pantalla
+      setTimeout(() => {
+        isProcessingScanRef.current = false;
+      }, 1200);
+      return;
     }
+
+    isProcessingScanRef.current = false;
   };
 
   // Start live camera stream
   const startScanner = async () => {
-    if (!canScan || !isOpen) return;
+    if (!canScan || !isOpen || isStartingRef.current) return;
+    isStartingRef.current = true;
+    isProcessingScanRef.current = false;
     setScannerError(null);
     setScannedProduct(null);
 
     try {
-      if (html5QrCodeRef.current) {
-        try {
-          await html5QrCodeRef.current.stop();
-        } catch {
-          // ignore
-        }
+      await stopScanner();
+
+      const container = document.getElementById(readerElementId);
+      if (!container) {
+        isStartingRef.current = false;
+        return;
       }
 
       const qrScanner = new Html5Qrcode(readerElementId);
       html5QrCodeRef.current = qrScanner;
 
       const config = {
-        fps: 15,
-        qrbox: { width: 250, height: 250 },
+        fps: 10,
+        qrbox: (viewfinderWidth: number, viewfinderHeight: number) => {
+          const size = Math.max(180, Math.floor(Math.min(viewfinderWidth, viewfinderHeight) * 0.72));
+          return { width: size, height: size };
+        },
         aspectRatio: 1.0,
       };
 
@@ -188,6 +313,7 @@ export const InventoryQRScannerModal: React.FC<InventoryQRScannerModalProps> = (
         }
       );
 
+      isRunningRef.current = true;
       setIsScanning(true);
 
       // Check if torch/flashlight is supported
@@ -201,48 +327,46 @@ export const InventoryQRScannerModal: React.FC<InventoryQRScannerModalProps> = (
       }
     } catch (err: any) {
       console.error('Error al iniciar cámara para QR:', err);
+      isRunningRef.current = false;
       setIsScanning(false);
       setScannerError(
         'No se pudo acceder a la cámara. Asegúrate de otorgar permisos de cámara en tu navegador, o utiliza la opción de subir una foto del código.'
       );
-    }
-  };
-
-  // Stop camera
-  const stopScanner = async () => {
-    if (html5QrCodeRef.current && isScanning) {
-      try {
-        await html5QrCodeRef.current.stop();
-        html5QrCodeRef.current.clear();
-      } catch (err) {
-        console.warn('Error al detener cámara:', err);
-      }
-      setIsScanning(false);
-      setIsTorchOn(false);
+    } finally {
+      isStartingRef.current = false;
     }
   };
 
   // Handle uploading or snapping photo from phone gallery/shutter
   const handleFileScan = async (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
+    e.target.value = '';
     if (!file) return;
 
     setScannerError(null);
     setIsResolving(true);
+    isProcessingScanRef.current = false;
+
+    // Usar un contenedor temporal oculto para que scanFile funcione aunque la vista de cámara esté desmontada
+    const tempId = `qr-file-scan-${Date.now()}`;
+    const tempEl = document.createElement('div');
+    tempEl.id = tempId;
+    tempEl.style.display = 'none';
+    document.body.appendChild(tempEl);
 
     try {
-      let qrScanner = html5QrCodeRef.current;
-      if (!qrScanner) {
-        qrScanner = new Html5Qrcode(readerElementId);
-        html5QrCodeRef.current = qrScanner;
-      }
-
-      const decodedText = await qrScanner.scanFile(file, true);
+      const fileScanner = new Html5Qrcode(tempId);
+      const decodedText = await fileScanner.scanFile(file, false);
+      fileScanner.clear();
       await resolveProductFromText(decodedText);
     } catch (err) {
       console.warn('No se detectó QR en la foto:', err);
       setIsResolving(false);
       setScannerError('No se detectó un código QR nítido en la imagen seleccionada. Intenta con una toma más cercana o con mejor luz.');
+    } finally {
+      if (tempEl.parentNode) {
+        tempEl.parentNode.removeChild(tempEl);
+      }
     }
   };
 
@@ -537,15 +661,17 @@ export const InventoryQRScannerModal: React.FC<InventoryQRScannerModalProps> = (
               
               {/* Product Badge Card */}
               <div className="bg-white border border-neutral-200 rounded-2xl p-4 shadow-sm flex items-start gap-3.5">
-                <img
-                  src={
-                    (scannedProduct.images && scannedProduct.images.length > 0)
-                      ? scannedProduct.images[0]
-                      : 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=400'
-                  }
-                  alt={scannedProduct.name}
-                  className="w-16 h-16 sm:w-20 sm:h-20 object-cover rounded-xl border border-neutral-200 bg-neutral-50 shrink-0"
-                />
+                {scannedProduct.images && scannedProduct.images.length > 0 ? (
+                  <img
+                    src={scannedProduct.images[0]}
+                    alt={scannedProduct.name}
+                    className="w-16 h-16 sm:w-20 sm:h-20 object-cover rounded-xl border border-neutral-200 bg-neutral-50 shrink-0"
+                  />
+                ) : (
+                  <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-xl border border-neutral-200 bg-neutral-100 shrink-0 flex items-center justify-center text-neutral-400">
+                    <Camera className="w-6 h-6" />
+                  </div>
+                )}
                 <div className="min-w-0 flex-1 space-y-1">
                   <div className="flex items-center justify-between gap-2">
                     <span className="text-[10px] font-mono font-black text-amber-900 bg-amber-100 border border-amber-300 px-2 py-0.5 rounded uppercase">
