@@ -899,22 +899,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>MD680402B</g:id>
-      <g:title>Papel de colgadura MD680402B</g:title>
-      <g:description>Exclusivo papel de colgadura en PVC, con delicados relieves ornamentales y acabado en tonos plateados y grises perlados. Su diseño sofisticado aporta textura, elegancia y lujo a cualquier espacio</g:description>
-      <g:link>https://disenotuespacio.com/product/prod-6-md680402b</g:link>
-      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/papel_oficial_MD680402B_1.jpeg</g:image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/papel_oficial_MD680402B_2.jpeg</g:additional_image_link>
-      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/papel_MD680402B_ecommerce.jpg</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>670000 COP</g:price>
-      <g:brand>Diseño Tu Espacio Collection</g:brand>
-      <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Wallpaper</g:google_product_category>
-      <g:product_type>Papel de Colgadura</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>AA1010068</g:id>
       <g:title>Mesa AA1010068</g:title>
       <g:description>Mesa de diseño arquitectónico Mesa AA1010068 (Ref. SKU: AA1010068). Acabados de lujo, estructura robusta y estilo contemporáneo.</g:description>
@@ -946,6 +930,21 @@
       <g:brand>Diseño Tu Espacio Bath Collection</g:brand>
       <g:google_product_category>Hardware &gt; Plumbing &gt; Plumbing Fixtures &gt; Sinks &gt; Bathroom Sinks</g:google_product_category>
       <g:product_type>Lavamanos</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>MD680402B</g:id>
+      <g:title>Papel de colgadura MD680402B</g:title>
+      <g:description>Exclusivo papel de colgadura en PVC, con delicados relieves ornamentales y acabado en tonos plateados y grises perlados. Su diseño sofisticado aporta textura, elegancia y lujo a cualquier espacio</g:description>
+      <g:link>https://disenotuespacio.com/product/prod-6-md680402b</g:link>
+      <g:image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/products/Papel_de_colgadura_MD680402B_1797391966916.jpeg</g:image_link>
+      <g:additional_image_link>https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/papel_oficial_MD680402B_2.jpeg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>670000 COP</g:price>
+      <g:brand>Diseño Tu Espacio Collection</g:brand>
+      <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Wallpaper</g:google_product_category>
+      <g:product_type>Papel de Colgadura</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>

@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { Html5Qrcode } from 'html5-qrcode';
 import {
   X,
@@ -457,8 +458,8 @@ export const InventoryQRScannerModal: React.FC<InventoryQRScannerModalProps> = (
     }).format(val);
   };
 
-  return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-black/85 backdrop-blur-md animate-fade-in font-sans">
+  const scannerContent = (
+    <div className="fixed inset-0 z-[9999] flex items-center justify-center p-3 sm:p-4 bg-black/75 font-sans">
       <div className="relative w-full max-w-lg bg-white rounded-3xl shadow-2xl border border-neutral-200 overflow-hidden flex flex-col max-h-[94vh]">
         
         {/* Header */}
@@ -881,4 +882,8 @@ export const InventoryQRScannerModal: React.FC<InventoryQRScannerModalProps> = (
       </div>
     </div>
   );
+
+  return typeof document !== 'undefined'
+    ? createPortal(scannerContent, document.body)
+    : scannerContent;
 };

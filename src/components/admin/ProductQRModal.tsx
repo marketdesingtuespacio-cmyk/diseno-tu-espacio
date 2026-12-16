@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { createPortal } from 'react-dom';
 import QRCode from 'qrcode';
 import {
   X,
@@ -48,8 +49,8 @@ export const ProductQRModal: React.FC<ProductQRModalProps> = ({
           const shortIdentifier = (item.sku && item.sku.trim().length > 0) ? item.sku.trim() : (item.slug || item.id);
           const productUrl = `${origin}/p/${encodeURIComponent(shortIdentifier)}`;
           const dataUrl = await QRCode.toDataURL(productUrl, {
-            width: 800,
-            margin: 1, // Margen compacto para maximizar los cuadros
+            width: 320,
+            margin: 1, // Margen compacto para maximizar los cuadros (nítido al imprimir con image-rendering: pixelated)
             errorCorrectionLevel: 'L', // Nivel L (Low ~7%): Pocos cuadros, bloques grandes, ideal para escanear de lejos con cualquier cámara
             color: {
               dark: '#000000',
@@ -71,7 +72,24 @@ export const ProductQRModal: React.FC<ProductQRModalProps> = ({
     return () => {
       isMounted = false;
     };
-  }, [isOpen, itemsToRender.length]);
+  }, [isOpen, itemsToRender.length, product?.id]);
+
+  // Bloquear scroll del fondo y cerrar con Escape mientras el modal está abierto
+  useEffect(() => {
+    if (!isOpen) return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', handleKeyDown);
+
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener('keydown', handleKeyDown);
+    };
+  }, [isOpen, onClose]);
 
   if (!isOpen || itemsToRender.length === 0) return null;
 
@@ -327,9 +345,16 @@ export const ProductQRModal: React.FC<ProductQRModalProps> = ({
 
   const isMultiple = itemsToRender.length > 1;
 
-  return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-black/75 backdrop-blur-sm animate-fade-in">
-      <div className="relative w-full max-w-4xl max-h-[92vh] flex flex-col bg-white rounded-2xl shadow-2xl border border-neutral-200 overflow-hidden font-sans">
+  const modalContent = (
+    <div
+      className="fixed inset-0 z-[9999] flex items-center justify-center p-3 sm:p-5 bg-black/65"
+      onClick={(e) => {
+        if (e.target === e.currentTarget) onClose();
+      }}
+    >
+      <div
+        className={`relative w-full ${isMultiple ? 'max-w-4xl' : 'max-w-lg'} max-h-[90vh] flex flex-col bg-white rounded-2xl shadow-2xl border border-neutral-200 overflow-hidden font-sans`}
+      >
         
         {/* Modal Header */}
         <div className="flex items-center justify-between px-6 py-4 border-b border-neutral-200 bg-neutral-900 text-white">
@@ -375,7 +400,7 @@ export const ProductQRModal: React.FC<ProductQRModalProps> = ({
         <div className="flex-1 overflow-y-auto p-4 sm:p-6 bg-neutral-50/70 space-y-6">
           
           {/* Print Container ID */}
-          <div id="print-area-qr-labels" className="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <div id="print-area-qr-labels" className={`grid grid-cols-1 ${isMultiple ? 'md:grid-cols-2' : ''} gap-5`}>
             {itemsToRender.map((item) => {
               const qrImage = qrMap[item.id];
               const wStock = item.warehouse_stock ?? 0;
@@ -558,4 +583,8 @@ export const ProductQRModal: React.FC<ProductQRModalProps> = ({
       </div>
     </div>
   );
+
+  return typeof document !== 'undefined'
+    ? createPortal(modalContent, document.body)
+    : modalContent;
 };
