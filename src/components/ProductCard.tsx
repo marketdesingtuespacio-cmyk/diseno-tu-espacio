@@ -22,6 +22,17 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
   const [isWishlisted, setIsWishlisted] = useState(false);
   const [activeColorIndex, setActiveColorIndex] = useState(0);
   const [isQRModalOpen, setIsQRModalOpen] = useState(false);
+  const [secondaryFailed, setSecondaryFailed] = useState(false);
+
+  const primaryImage = product.images && product.images[0] ? product.images[0] : null;
+  const secondaryImage =
+    !secondaryFailed &&
+    product.images &&
+    product.images.length > 1 &&
+    product.images[1] &&
+    product.images[1] !== product.images[0]
+      ? product.images[1]
+      : null;
 
   const colorSwatches = (product.colors && product.colors.length > 0) ? product.colors : [];
 
@@ -64,19 +75,33 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
           />
         </button>
 
-        {/* High Resolution Product Photograph */}
-        <Link to={`/product/${product.slug}`} className="w-full h-full block relative bg-neutral-100">
-          {product.images && product.images[0] ? (
-            <img 
-              src={product.images[0]} 
-              alt={product.name} 
-              loading="lazy"
-              decoding="async"
-              onLoad={(e) => (e.currentTarget.style.opacity = '1')}
-              className={`w-full h-full object-cover object-center group-hover:scale-105 opacity-0 transition-all duration-500 ease-out ${
-                isAgotado ? 'grayscale-[20%]' : ''
-              }`}
-            />
+        {/* High Resolution Product Photograph with Secondary Image Hover Crossfade */}
+        <Link to={`/product/${product.slug}`} className="w-full h-full block relative bg-neutral-100 overflow-hidden">
+          {primaryImage ? (
+            <>
+              <img 
+                src={primaryImage} 
+                alt={product.name} 
+                loading="lazy"
+                decoding="async"
+                onLoad={(e) => (e.currentTarget.style.opacity = '1')}
+                className={`w-full h-full object-cover object-center opacity-0 transition-all duration-500 ease-out ${
+                  secondaryImage ? 'group-hover:scale-[1.03]' : 'group-hover:scale-105'
+                } ${isAgotado ? 'grayscale-[20%]' : ''}`}
+              />
+              {secondaryImage && (
+                <img
+                  src={secondaryImage}
+                  alt={`${product.name} - vista alternativa`}
+                  loading="lazy"
+                  decoding="async"
+                  onError={() => setSecondaryFailed(true)}
+                  className={`absolute inset-0 w-full h-full object-cover object-center opacity-0 group-hover:opacity-100 scale-100 group-hover:scale-105 transition-all duration-500 ease-out ${
+                    isAgotado ? 'grayscale-[20%]' : ''
+                  }`}
+                />
+              )}
+            </>
           ) : (
             <div className="w-full h-full flex flex-col items-center justify-center p-6 text-center bg-[#F7F6F3] text-neutral-400 group-hover:bg-neutral-100 transition-colors">
               <div className="w-12 h-12 rounded-full bg-neutral-200/60 flex items-center justify-center text-neutral-400 mb-2">
