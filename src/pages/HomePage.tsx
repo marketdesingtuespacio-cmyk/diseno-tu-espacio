@@ -100,7 +100,7 @@ export const HomePage: React.FC = () => {
 
           <Link to="/catalog?category=Papel de Colgadura" className="group relative h-96 overflow-hidden bg-neutral-900">
             <img 
-              src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80" 
+              src="/images/cat_papel_colgadura.jpg" 
               alt="Papel de Colgadura"
               className="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-all duration-700"
             />

@@ -30,7 +30,7 @@ const CURATED_CATEGORIES: CategoryItem[] = [
     id: 'cat-papel',
     name: 'PAPEL DE COLGADURA',
     categoryFilter: 'Papel de Colgadura',
-    image: 'https://ukvoqxsmrpicnpelkhex.supabase.co/storage/v1/object/public/product-images/papel_oficial_MD680209_1.jpeg'
+    image: '/images/cat_papel_colgadura.jpg'
   },
   {
     id: 'cat-lavamanos',
